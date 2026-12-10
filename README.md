@@ -9,3 +9,7 @@
 ![AI营销价值场景专家使用流程](skills/ai-marketing-value-scenario-expert/assets/guide-workflow.png)
 
 打开技能页，即可查看介绍、成品说明，以及可直接复制到 **WorkBuddy** 的安装和使用提示词。
+
+## 成品示例
+
+[星辰汇（智能）科技：查看一张代表卡与完整5卡报告](examples/starlink-scenario-cards/)
