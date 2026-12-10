@@ -68,5 +68,15 @@
     "archive": "ai-marketing-website-architecture-expert-v3.5.4.zip",
     "files": 63,
     "sha256": "46ce25ef0c11755215fca707d0d4da93184d272d944392702c55243854ad4760"
+  },
+  {
+    "step": "08",
+    "id": "ai-marketing-miniapp-architecture-expert",
+    "title": "08Brand Miniapp",
+    "description": "AI营销小程序架构专讲：把品牌资料做成有辨识度、可交互的小程序 Demo，按需交付微信原生工程。",
+    "version": "1.0.0",
+    "archive": "ai-marketing-miniapp-architecture-expert-v1.0.0.zip",
+    "files": 13,
+    "sha256": "1db5254bdc641d0b632fbc594eaf6906404f3efeac86f2fb1a4bbf516d6792ca"
   }
 ]

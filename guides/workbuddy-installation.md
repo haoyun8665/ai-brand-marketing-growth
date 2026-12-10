@@ -11,6 +11,7 @@
 | AI营销内容策划专家 | [05Brand Create](../skills/official-geo-article/) | 把一个客户问题写成供审核的官方号 GEO 稿件。 |
 | AI营销阶段监测专家 | [06Brand Tracker](../skills/ai-marketing-stage-monitor-expert/) | 将分期豆包原答和发布台账核对，定位被引用的作品。 |
 | AI营销官网架构专家 | [07Brand Website](../skills/ai-marketing-website-architecture-expert/) | 把品牌资料做成可预览、可部署的官网文件和 AI 可读资料。 |
+| AI营销小程序架构专讲 | [08Brand Miniapp](../skills/ai-marketing-miniapp-architecture-expert/) | 把品牌资料与视觉参考做成有辨识度、可点击的小程序 Demo；按需交付微信原生工程。 |
 
 ## 第一次安装
 
@@ -31,7 +32,7 @@
 
 先备份同一技能的旧目录到技能扫描范围外，再导入新版 ZIP 或完整换包。安装后从「已安装」核对是否启用了正确的 Skill。升级时保留旧报告、账号授权和采集浏览器配置。
 
-原有的 `1-chang-jing-dong-cha-zhuan-jia-skill`、`geo-intent-discovery`、`brandchecker` 等名称可用于识别旧安装或内部标识。已有同一个 Skill 时，按上面的方法升级。
+原有的 `1-chang-jing-dong-cha-zhuan-jia-skill`、`geo-intent-discovery`、`brandchecker`、`brand-miniapp-demo` 等名称可用于识别旧安装或内部标识。已有同一个 Skill 时，按上面的方法升级。
 
 <details>
 <summary>安装异常怎么排查</summary>

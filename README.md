@@ -1,6 +1,6 @@
 # AI品牌营销增长系统（2027）
 
-**一套给品牌团队使用的 AI 搜索营销（GEO）技能包，包含 7 个可单独安装的 Skill。**
+**一套给品牌团队使用的 AI 搜索营销（GEO）技能包，包含 8 个可单独安装的 Skill。**
 
 客户向 AI 问「怎么选」时，先用原题实测平台怎样回答、推荐谁、引用什么。根据初监发现补齐品牌事实、官方内容和官网页面。内容发布后，用同一批核心问题复测，按原答和引用核对变化。
 
@@ -8,7 +8,7 @@
 
 [WorkBuddy 安装与升级](guides/workbuddy-installation.md) · [跟做三题同题示例](examples/first-project/) · [完整工作流程和验收](guides/workflow.md)
 
-## 七个 Skill 一览
+## 八个 Skill 一览
 
 | 角色 | Skill | 要准备什么 | 会交付什么 |
 | --- | --- | --- | --- |
@@ -19,15 +19,16 @@
 | AI营销内容策划专家 | [05Brand Create](skills/official-geo-article/) | 优先回答的客户问题和经核实的品牌证据 | 内容选型、官方号审阅稿、标题、信源和 FAQ |
 | AI营销阶段监测专家 | [06Brand Tracker](skills/ai-marketing-stage-monitor-expert/) | 分阶段的豆包原答、原题和实际发布台账 | 阶段监测报告、引用与作品 CSV、下一轮内容动作 |
 | AI营销官网架构专家 | [07Brand Website](skills/ai-marketing-website-architecture-expert/) | 经审核的品牌、服务、证据和联系资料 | 可预览、可部署的官网文件、`llms.txt`、`schema.jsonld` |
+| AI营销小程序架构专讲 | [08Brand Miniapp](skills/ai-marketing-miniapp-architecture-expert/) | 品牌与业务资料、视觉参考、关键操作和交付要求 | 可交互的小程序 Demo、源码与素材；按需交付微信原生工程 |
 
-## 七个 Skill 怎么串起来
+## 八个 Skill 怎么串起来
 
 1. **01 → 02，确定要测什么。** 先找到客户会在哪些购买场景比较方案，再把客户的问法整理成监测题单。
 2. **03 → 04，做首次实测和诊断。** 保存各平台的完整原答和引用，核对品牌是否被看见、是否进入前三推荐，以及点名查品牌时缺哪些资料。
 3. **04 → 05、07，补上内容和官网资料。** 用 05 回答一个优先的客户问题，用 07 补齐官网可查的服务、资质、案例和 FAQ。两项可以并行。审阅并发布后，把链接、时间和发布主体记入台账。
 4. **03 同题复测 → 06，核对发布后的引用。** 保留固定核心题，将后续豆包原答与发布台账逐条匹配，据此决定哪些作品要维护、哪些问题要补证据，再交给 **05** 和 **07** 做下一轮更新。新问题可以另建题组。
 
-已有题单，可从 **03** 开始。已有首次监测原答，可直接用 **04**。手上已有分期豆包原答和发布台账，可直接用 **06**。也可以带着经核实的品牌、服务和联系资料单独用 **07** 制作官网。
+已有题单，可从 **03** 开始。已有首次监测原答，可直接用 **04**。手上已有分期豆包原答和发布台账，可直接用 **06**。也可以带着经核实的品牌、服务和联系资料单独用 **07** 制作官网。需要预约、选型、商品选择等手机操作体验时，单独用 **08** 制作小程序 Demo；它与官网可并行，不把小程序演示当作可公开检索的官网资料。
 
 ## 专家使用流程
 
@@ -103,3 +104,11 @@
 ![提供品牌资料，梳理页面重点，设计适配移动端的官网，交付网页与结构化资料](skills/ai-marketing-website-architecture-expert/assets/guide-workflow.png)
 
 [安装与用法](skills/ai-marketing-website-architecture-expert/) · [查看虚构品牌官网样站和结构化资料](examples/website-architecture-example/)
+
+### 08 · AI营销小程序架构专讲
+
+需要把品牌展示接到具体操作时，从品牌资料、视觉参考和用户任务出发，设计有辨识度的小程序体验。审美、素材元素与关键交互共同验收，按需继续交付微信原生工程与真实后台代码。
+
+![读懂品牌任务，确定视觉元素，跑通关键交互，交付并实际检查](skills/ai-marketing-miniapp-architecture-expert/assets/guide-workflow.png)
+
+[安装与用法](skills/ai-marketing-miniapp-architecture-expert/) · [查看民宿与花店交互示例（虚构品牌）](examples/miniapp-architecture-example/)
