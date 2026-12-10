@@ -1,108 +1,105 @@
 # AI品牌营销增长
 
-**客户向 AI 问“怎么选”时，你的品牌凭什么进入候选名单？**
+**一套给品牌团队使用的 AI 搜索营销（GEO）技能包，包含 7 个可单独安装的 Skill。**
 
-从客户的购买决策出发，用原题实测 AI 怎样回答、为什么推荐、引用了谁。用初监发现决定先补哪些事实、文章和官网页面。发布后用同一批核心问题复测，团队可以按原答和引用逐条复查变化，决定下一轮投入。
+客户向 AI 问「怎么选」时，先用原题实测平台怎样回答、推荐谁、引用什么。根据初监发现补齐品牌事实、官方内容和官网页面。内容发布后，用同一批核心问题复测，按原答和引用核对变化。
 
-| 中文名称 | 系列名称 | 做什么 | 交付什么 |
-| --- | --- | --- | --- |
-| [AI营销价值场景专家](skills/ai-marketing-value-scenario-expert/) | [01Brand Value](skills/ai-marketing-value-scenario-expert/) | 从品牌和业务资料拆解购买场景、客户取舍与品牌入围理由。 | 品牌价值场景卡 |
-| [AI营销意图洞察专家](skills/geo-intent-discovery/) | [02Brand Discover](skills/geo-intent-discovery/) | 把购买场景拆成客户会搜、会问、会比较的问题。 | 意图地图、AI 监测题单 |
-| [AI营销平台监测专家](skills/ai-marketing-platform-monitor-expert/) | [03Brand Checker](skills/ai-marketing-platform-monitor-expert/) | 按选定平台逐题采样，支持豆包、DeepSeek、腾讯元宝和通义千问。正式采集先看报价。 | 平台原答、逐次引用、任务与结算回执 |
-| [AI营销声誉评估专家](skills/ai-marketing-reputation-evaluation-expert/) | [04Brand Assessment](skills/ai-marketing-reputation-evaluation-expert/) | 用首次实测核对品牌可见度、推荐、用户背调和竞品信源，找出认知缺口。 | 品牌声誉初监报告、优化重点 |
-| [AI营销内容策划专家](skills/official-geo-article/) | [05Brand Create](skills/official-geo-article/) | 从重点问题和品牌证据出发，选择文章角度，写出供品牌审阅的官方号 GEO 稿件。 | 内容选型、成稿、信源说明与 FAQ |
-| [AI营销阶段监测专家](skills/ai-marketing-stage-monitor-expert/) | [06Brand Tracker](skills/ai-marketing-stage-monitor-expert/) | 将后续豆包监测原答和发布台账逐条核对，追踪哪些作品被引用、哪些问题还要补。 | 阶段监测报告、引用底稿、下一轮内容动作 |
-| [AI营销官网架构专家](skills/ai-marketing-website-architecture-expert/) | [07Brand Website](skills/ai-marketing-website-architecture-expert/) | 将已核实的品牌事实、客户问题和证据组织成响应式官网，并提供 AI 可读取的结构化资料。 | 网页、`llms.txt` 与 `schema.jsonld` |
+每个 Skill 页面都提供 WorkBuddy 安装包和可复制的提示词。安装后，在 WorkBuddy 技能列表里按下表的系列名称查找。
 
-点击系列名称可查看对应 Skill、完整安装包和使用示例。使用本系列配置或安装包，技能列表以系列名称识别，每项保留中文用途说明。 [WorkBuddy 安装与升级](guides/workbuddy-installation.md)
+[WorkBuddy 安装与升级](guides/workbuddy-installation.md) · [查看完整工作流程和验收](guides/workflow.md)
+
+## 七个 Skill 一览
+
+| Skill（WorkBuddy 系列名称） | 要准备什么 | 会交付什么 |
+| --- | --- | --- |
+| [01Brand Value](skills/ai-marketing-value-scenario-expert/) | 品牌、业务和服务资料 | 品牌价值场景卡 |
+| [02Brand Discover](skills/geo-intent-discovery/) | 购买场景、业务范围和已有客户问法 | 意图地图、AI 监测题单 |
+| [03Brand Checker](skills/ai-marketing-platform-monitor-expert/) | 品牌、监测题单和目标平台 | 平台原答、逐次引用、任务与结算回执 |
+| [04Brand Assessment](skills/ai-marketing-reputation-evaluation-expert/) | 首次监测的原题、完整回答和逐次引用 | 品牌声誉初监报告、六项后续工作 |
+| [05Brand Create](skills/official-geo-article/) | 优先回答的客户问题和经核实的品牌证据 | 内容选型、官方号审阅稿、标题、信源和 FAQ |
+| [06Brand Tracker](skills/ai-marketing-stage-monitor-expert/) | 分阶段的豆包原答、原题和实际发布台账 | 阶段监测报告、引用与作品 CSV、下一轮内容动作 |
+| [07Brand Website](skills/ai-marketing-website-architecture-expert/) | 经审核的品牌、服务、证据和联系资料 | 响应式官网、`llms.txt`、`schema.jsonld` |
 
 ## 七个 Skill 怎么串起来
 
-**找购买场景 → 定监测题单 → 留 AI 原答 → 诊断缺口 → 补内容和官网 → 用原题复测**
+1. **01 → 02，确定要测什么。** 先找到客户会在哪些购买场景比较方案，再把客户的问法整理成监测题单。
+2. **03 → 04，做首次实测和诊断。** 保存各平台的完整原答和引用，核对品牌是否被看见、是否进入前三推荐，以及点名查品牌时缺哪些资料。
+3. **04 → 05、07，补上内容和官网资料。** 用 05 回答一个优先的客户问题，用 07 补齐官网可查的服务、资质、案例和 FAQ。两项可以并行。审阅并发布后，把链接、时间和发布主体记入台账。
+4. **03 同题复测 → 06，核对发布后的引用。** 保留固定核心题，将后续豆包原答与发布台账逐条匹配，据此决定哪些作品要维护、哪些问题要补证据，再交给 **05** 和 **07** 做下一轮更新。新问题可以另建题组。
 
-1. **01 → 02 → 03** 用品牌资料找出客户的购买任务，把它们转成监测题单。确认原题、平台与报价后采样，保留每份原答和逐次引用。
-2. **03 → 04** 用原答建立初监基线，判断品牌在哪些泛需求下被看见或推荐、被点名时有哪些背调问题、哪些竞品信源反复出现。把发现落到具体原题和证据缺口。
-3. **04 → 05、07** 根据缺口选实施路径。需要把某个决策问题讲透，就用 **05** 出官方号稿件。需要补服务、资质、案例或 FAQ 等长期可查的官方资料，就用 **07** 做官网页面。可以并行。审阅并实际发布后，将 URL、时间和发布主体登记到台账。
-4. **03 同题复测 → 06 → 下一轮 05、07** 用固定核心题采集后续豆包原答，再与发布台账逐条匹配。用阶段报告决定哪些内容值得维护、哪些问题需要补证据。需要新增问题时另存题组，保留原题组做对照。
-
-**已有题单**可从 03 采样，**已有合格原答**可从 04 诊断，**已有分期豆包原答和发布台账**可直接做 06。已有经确认的品牌、服务与联系资料，也可直接制作官网。
-
-[查看逐步输入、交付、验收及 Harness 接入说明](guides/workflow.md)
+已有题单，可从 **03** 开始。已有首次监测原答，可直接用 **04**。手上已有分期豆包原答和发布台账，可直接用 **06**。也可以带着经核实的品牌、服务和联系资料单独用 **07** 制作官网。
 
 ## 专家使用流程
 
+每张图概览一项 Skill 从输入到交付的四步。图下的链接可以打开安装说明、示例报告、稿件或样站。
+
 ### 01 · AI营销价值场景专家
 
-![AI营销价值场景专家使用流程](skills/ai-marketing-value-scenario-expert/assets/guide-workflow.png)
+想知道客户为什么开始找、会怎样比较方案，可以用这项 Skill 梳理购买场景和取舍，找出品牌有机会进入候选的条件。
 
-从品牌与业务资料出发，补齐必要信息，分析客户的购买决定，交付可溯源场景卡。
+![提供品牌信息，补齐关键缺项，分析购买决定，交付可溯源场景卡](skills/ai-marketing-value-scenario-expert/assets/guide-workflow.png)
+
+[安装与用法](skills/ai-marketing-value-scenario-expert/) · [查看场景卡和完整报告示例](examples/skill-example/)
 
 ### 02 · AI营销意图洞察专家
 
-![AI营销意图洞察专家使用流程](skills/geo-intent-discovery/assets/guide-workflow.png)
+想知道客户会怎样在搜索和 AI 里提问，可以把公开问法和品牌资料整理成按购买意图分组的问题，再生成可直接导入的监测题单。
 
-收集并清理问法，按客户的决定整理意图，再交付监测题单、内容方向和事实缺口。[查看星辰汇真实示例与截图解读](examples/starlink-intent-discovery/)
+![提供业务资料，采集与去噪，整理决策意图，交付意图地图和 AI 题单](skills/geo-intent-discovery/assets/guide-workflow.png)
+
+[安装与用法](skills/geo-intent-discovery/) · [查看星辰汇实际报告和截图解读](examples/starlink-intent-discovery/)
 
 ### 03 · AI营销平台监测专家
 
-![AI营销平台监测专家使用流程](assets/platform-monitor-workflow.png)
+手上有题单时，可选豆包、DeepSeek、腾讯元宝或通义千问做实测。保留每一轮的完整回答和引用，供初监诊断和同题复测使用。
 
-先完成账号与采集浏览器配置，再导入题单与平台；预估积分后采集，保存原始回答、引用和结算回执。初始化免扣点，正式检测按当前规则结算。
+![配置采集环境，设置检测范围，预估积分后检测，保存回答与引用](assets/platform-monitor-workflow.png)
 
-### 04 · AI营销声誉评估专家
+[安装与用法](skills/ai-marketing-platform-monitor-expert/) · [采集与积分说明](guides/ai-marketing-platform-monitor.md) · [官方桌面客户端下载](https://brandcheck.starlinkgeo.cn/site/download.html)
 
-![AI营销声誉评估专家使用流程](skills/ai-marketing-reputation-evaluation-expert/assets/guide-workflow.png)
+<details>
+<summary>初始化、积分与旧版识别</summary>
 
-从首次监测原题、原答与逐次引用出发，核对品牌自然可见度、前三推荐、点名背调和竞品信源，交付蓝色初监报告与六项后续工作。[查看星辰汇真实初监与三张截图解读](examples/reputation-evaluation-example/)
-
-### 05 · AI营销内容策划专家
-
-![AI营销内容策划专家使用流程](skills/official-geo-article/assets/guide-workflow.png)
-
-提供品牌和产品资料，围绕同一主题在五种写法中选型。核实证据后完成七段式稿件、三个标题、信源声明和 FAQ，按 13 项清单审稿。[查看选型与整篇示例](examples/content-planning-example/)
-
-### 06 · AI营销阶段监测专家
-
-![AI营销阶段监测专家使用流程](skills/ai-marketing-stage-monitor-expert/assets/stage-workflow.svg)
-
-用各阶段的豆包原答和实际发布台账核对逐次引用，交付蓝紫动态阶段报告、可复查的 CSV 底稿和下一轮内容动作。
-
-### 07 · AI营销官网架构专家
-
-![AI营销官网架构专家使用流程](skills/ai-marketing-website-architecture-expert/assets/guide-workflow.png)
-
-把已核实的品牌资料和客户关心的问题组织成官网栏目，同时生成 AI 可读取的品牌说明和结构化数据。
-
-打开各技能页，即可查看介绍、成品说明，以及可直接复制到 **WorkBuddy** 的安装和使用提示词。
-
-## Skill示例
-
-- [AI营销价值场景专家：查看整篇缩略图与完整报告](examples/skill-example/)
-- [AI营销意图洞察专家：星辰汇实际报告、截图与逐图解读](examples/starlink-intent-discovery/)
-- [AI营销声誉评估专家：星辰汇真实初监、完整报告与三图解读](examples/reputation-evaluation-example/)
-- [AI营销内容策划专家：同题五种选型、整篇缩略图与 Markdown 稿件](examples/content-planning-example/)
-- [AI营销阶段监测专家：蓝紫动态阶段报告与 CSV 底稿（模拟数据）](examples/stage-monitor-example/)
-- [AI营销官网架构专家：虚构品牌官网样站与结构化资料](examples/website-architecture-example/)
-
-## 03 · AI营销平台监测专家
-
-**把客户的问题交给AI实测，看平台现在怎样回答、引用哪些来源。**
-
-[下载AI营销平台监测专家](https://brandcheck.starlinkgeo.cn/site/download.html) · [查看完整使用与积分说明](guides/ai-marketing-platform-monitor.md)
-
-WorkBuddy 用户请使用[本系列安装包与提示词](skills/ai-marketing-platform-monitor-expert/)，在技能列表中选择 **03Brand Checker**。上方官网下载页继续提供桌面程序与原版入口。
-
-安装并选中该技能后发送：
+选中 **03Brand Checker** 后，可直接发送下方提示词。
 
 ```text
 帮我初始化 AI营销平台监测专家，先配置账号和采集浏览器。
 ```
 
-初始化免扣点。正式采集按当前账号的积分规则结算；开跑前展示题目、目标平台、账户余额和预计最高积分消耗，确认后开始，完成后提供实际扣点回执。具体费用以当次报价和账号权益为准。[官方Skill说明](https://brandcheck.starlinkgeo.cn/site/skills/brandchecker.zip)
+初始化免扣点。正式采集前会展示题目、目标平台、账户余额和预计最高积分消耗，确认后开始。完成后提供实际扣点回执，费用以当次报价和账号权益为准。 [官方 Skill 说明](https://brandcheck.starlinkgeo.cn/site/skills/brandchecker.zip)
 
-<details>
-<summary>WorkBuddy现有安装的识别说明</summary>
-
-如果已有安装仍显示旧名称“BrandChecker 品牌检测”，按[旧版修复说明](guides/workbuddy-installation.md)更新即可。本系列中文名称为“AI营销平台监测专家”，系列名称为“03Brand Checker”。要修正已有旧标题，请用[本系列完整包](skills/ai-marketing-platform-monitor-expert/)覆盖更新；此处旧名仅用于识别现有安装。
+如果技能列表仍显示旧名称「BrandChecker 品牌检测」，按[旧版修复说明](guides/workbuddy-installation.md)用本系列完整包覆盖更新。
 
 </details>
+
+### 04 · AI营销声誉评估专家
+
+第一次采集完成后，用初监报告看品牌在哪些需求里被看见、有没有进前三推荐，以及客户点名查品牌时哪些说法还缺证据。
+
+![读取首次原答，复算可见度、前三与引用，判断认知缺口，交付初监报告](assets/reputation-evaluation-workflow.png)
+
+[安装与用法](skills/ai-marketing-reputation-evaluation-expert/) · [查看星辰汇真实初监报告和截图解读](examples/reputation-evaluation-example/)
+
+### 05 · AI营销内容策划专家
+
+确定了一个值得优先回答的客户问题后，用现有证据比较五种写法。选定角度后，产出供品牌审阅的官方号 GEO 稿件。
+
+![提供品牌资料，同题选定写法，核实证据写七段，审校后交付稿件](assets/content-planning-workflow.png)
+
+[安装与用法](skills/official-geo-article/) · [查看五种选型和完整示例稿](examples/content-planning-example/)
+
+### 06 · AI营销阶段监测专家
+
+内容上线后，用同题的豆包原答与发布台账核对哪篇作品在哪道题、哪个阶段被引用，也能看到哪些问题还缺资料。有同口径前测时，可以继续核对前后变化。
+
+![准备豆包原答与发布台账，逐次匹配引用，查看阶段表现，交付阶段报告与 CSV](assets/stage-monitor-workflow.png)
+
+[安装与用法](skills/ai-marketing-stage-monitor-expert/) · [查看阶段报告和 CSV 底稿示例（合成数据）](examples/stage-monitor-example/)
+
+### 07 · AI营销官网架构专家
+
+需要一个长期可查的品牌官方入口时，把服务、案例、证据和联系入口组织成适合电脑和手机阅读的网页，并提供 AI 可读取的品牌说明与结构化数据。
+
+![提供品牌资料，梳理页面重点，设计适配移动端的官网，交付网页与结构化资料](skills/ai-marketing-website-architecture-expert/assets/guide-workflow.png)
+
+[安装与用法](skills/ai-marketing-website-architecture-expert/) · [查看虚构品牌官网样站和结构化资料](examples/website-architecture-example/)
