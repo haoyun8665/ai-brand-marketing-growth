@@ -6,6 +6,8 @@
 
 适合在做AI搜索品牌优化（GEO）、梳理品牌卖点或与客户讨论营销方向时使用，为后续选题和内容表达提供依据。
 
+![从品牌资料到场景卡的使用流程](assets/guide-workflow.png)
+
 ## 你会得到什么
 
 一份可离线打开、可给客户或团队查看的 **HTML场景卡报告**，通常含4–6张卡，数量以证据支持为准。每张讲清：
@@ -45,9 +47,16 @@ https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-mark
 信息不够会先问清，足够就直接分析。关键事实附来源，推断会标明；精简时保留影响选择的条件。没有比较证据不硬说品牌更好，也不承诺搜索量或成交结果。
 
 <details>
+<summary>查看场景卡结构预览</summary>
+
+![场景卡真实版式的字段结构示意，不含客户数据](assets/guide-card-preview.png)
+
+</details>
+
+<details>
 <summary>手动安装、升级与自检</summary>
 
-下载[完整技能包 v3.5.2](../../dist/ai-marketing-value-scenario-expert-v3.5.2.zip)，将解压后的 `ai-marketing-value-scenario-expert` 完整目录放入当前Agent识别的skills目录。Codex用户级目录通常为 `~/.codex/skills/`；其他工具按自身环境安装并重新加载。需要Python 3运行检查，资料读取和联网能力由宿主提供。
+下载[完整技能包 v3.5.3](../../dist/ai-marketing-value-scenario-expert-v3.5.3.zip)，将解压后的 `ai-marketing-value-scenario-expert` 完整目录放入当前Agent识别的skills目录。Codex用户级目录通常为 `~/.codex/skills/`；其他工具按自身环境安装并重新加载。需要Python 3运行检查，资料读取和联网能力由宿主提供。
 
 升级先备份，再完整替换同名目录。若已安装旧名称 `1-chang-jing-dong-cha-zhuan-jia-skill`，先备份并停用旧目录，避免重复启用。[SHA256SUMS](../../dist/SHA256SUMS)用于核对下载包。
 

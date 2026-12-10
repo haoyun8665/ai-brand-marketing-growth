@@ -6,4 +6,6 @@
 | --- | --- | --- |
 | 01 | [AI营销价值场景专家](skills/ai-marketing-value-scenario-expert/) | 找准客户的购买场景，讲清品牌值得被考虑的理由与选择取舍 |
 
+![AI营销价值场景专家使用流程](skills/ai-marketing-value-scenario-expert/assets/guide-workflow.png)
+
 打开技能页，即可查看介绍、成品说明，以及可直接复制到 **WorkBuddy** 的安装和使用提示词。
