@@ -19,7 +19,7 @@
 3. 打开「已安装」，搜索上表对应的 Skill 名称。
 4. 在对话框输入 `/`，选中该 Skill。用「更多操作 → 添加文件」交任务资料，按该页的「第一次怎么用」发送。
 
-也可以打开对应的 Skill 页，复制「安装 Skill 提示词」到 WorkBuddy 对话框发送。安装后同样在「已安装」确认名称。
+也可以打开对应的 Skill 页，复制「安装 Skill 提示词」到 WorkBuddy 对话框发送。提示词使用页面注明的原版安装包。安装后同样在「已安装」确认名称。
 
 想试完整流程，可以用同一份三题题单从首轮诊断练到复测。 [跟做三题示例](../examples/first-project/) · [WorkBuddy 技能导入说明](https://cloud.tencent.com/document/product/1831/134432)
 

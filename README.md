@@ -4,7 +4,7 @@
 
 客户向 AI 问「怎么选」时，先用原题实测平台怎样回答、推荐谁、引用什么。根据初监发现补齐品牌事实、官方内容和官网页面。内容发布后，用同一批核心问题复测，按原答和引用核对变化。
 
-点下表的 Skill 链接，详情页顶部可直接下载 ZIP，也可复制「安装 Skill 提示词」。安装后去 WorkBuddy 的「已安装」确认名称，再到对话框输入 `/` 选用。
+点下表的 Skill 链接，详情页顶部可直接下载新版 ZIP，也可复制对应原版安装包的「安装 Skill 提示词」。安装后去 WorkBuddy 的「已安装」确认名称，再到对话框输入 `/` 选用。
 
 [WorkBuddy 安装与升级](guides/workbuddy-installation.md) · [跟做三题同题示例](examples/first-project/) · [完整工作流程和验收](guides/workflow.md)
 

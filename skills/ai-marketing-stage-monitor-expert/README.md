@@ -6,18 +6,18 @@ AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果�
 
 ## 安装到 WorkBuddy
 
-1. [下载 Skill ZIP · v1.1.3](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.1.3.zip)
+1. [下载新版 Skill ZIP · v1.1.3](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.1.3.zip)
 2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
 3. 打开「已安装」，搜索 **06Brand Tracker**。
 4. 需要使用时，在对话框输入 `/`，选中 **06Brand Tracker**。通过「更多操作 → 添加文件」附上任务资料，再按「[第一次怎么用](#第一次怎么用)」操作。
 
 ## 安装 Skill 提示词
 
-通过对话安装时，把下面整段复制到 WorkBuddy 对话框发送。安装后到「已安装」确认名称。
+复制下面整段到 WorkBuddy 对话框发送，安装的是原版 **v1.1.2**。安装后到「已安装」确认名称。页首的下载链接提供新版 ZIP，可按上面的步骤上传。
 
 ```text
 帮我安装「AI营销阶段监测专家」，安装后名称为「06Brand Tracker」。
-完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.1.3.zip
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.1.2.zip
 
 下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
 运行离线安装自检：python3 -B scripts/self_test.py。

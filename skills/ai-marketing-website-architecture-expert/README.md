@@ -6,22 +6,22 @@ AI营销官网架构专家：把品牌资料做成可预览、可部署的官网
 
 ## 安装到 WorkBuddy
 
-1. [下载 Skill ZIP · v3.5.4](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-website-architecture-expert-v3.5.4.zip)
+1. [下载新版 Skill ZIP · v3.5.4](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-website-architecture-expert-v3.5.4.zip)
 2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
 3. 打开「已安装」，搜索 **07Brand Website**。
 4. 需要使用时，在对话框输入 `/`，选中 **07Brand Website**。通过「更多操作 → 添加文件」附上任务资料，再按「[第一次怎么用](#第一次怎么用)」操作。
 
 ## 安装 Skill 提示词
 
-通过对话安装时，把下面整段复制到 WorkBuddy 对话框发送。安装后到「已安装」确认名称。
+复制下面整段到 WorkBuddy 对话框发送，安装的是原版 **v3.5.3**。安装后到「已安装」确认名称。页首的下载链接提供新版 ZIP，可按上面的步骤上传。
 
 ~~~text
 帮我安装「AI营销官网架构专家」，安装后名称为「07Brand Website」。
-完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-website-architecture-expert-v3.5.4.zip
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-website-architecture-expert-v3.5.3.zip
 
 下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
 运行离线安装自检：python3 -B scripts/check_install.py。
-安装后重新读取实际文件并核对列表：名称为「07Brand Website」，说明为「AI营销官网架构专家：把品牌资料做成可预览、可部署的官网文件和 AI 可读资料。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+安装后重新读取实际文件并核对列表：名称为「07Brand Website」，说明为「AI营销官网架构专家：把品牌资料做成响应式官网，交付网页与AI可读资料。」。不能观察到实际列表时，分别说明文件检查和注册状态。
 最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ~~~
 
