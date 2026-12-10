@@ -1,4 +1,4 @@
 interface:
-  display_name: "Step 04 - AI营销声誉评估专家"
+  display_name: "04Brand Assessment"
   short_description: "AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。"
   default_prompt: "使用 $ai-marketing-reputation-evaluation-expert，根据首次AI监测原表生成可溯源的品牌声誉评估报告。"

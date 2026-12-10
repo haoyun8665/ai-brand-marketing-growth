@@ -1,4 +1,4 @@
 interface:
-  display_name: "Step 06 - AI营销阶段监测专家"
+  display_name: "06Brand Tracker"
   short_description: "AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。"
   default_prompt: "使用 $ai-marketing-stage-monitor-expert，根据豆包监测原表和指定发布台账生成可复核的阶段评估报告。"

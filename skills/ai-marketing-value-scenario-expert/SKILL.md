@@ -2,8 +2,8 @@
 name: ai-marketing-value-scenario-expert
 description: AI营销价值场景专家：找准客户为什么买，输出品牌价值场景卡。
 metadata:
-  version: "3.5.6"
-  display-name: Step 01 - AI营销价值场景专家
+  version: "3.5.7"
+  display-name: 01Brand Value
 ---
 
 # AI营销价值场景专家

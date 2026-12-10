@@ -1,6 +1,6 @@
 # AI营销平台监测专家
 
-**统一安装名称：Step 03 - AI营销平台监测专家。** WorkBuddy 安装请使用[本系列完整包与提示词](../skills/ai-marketing-platform-monitor-expert/)。它保留官方采集器与账号规则，补齐本系列的展示名和中文简介；官网原包仍可能显示底层产品名。
+**系列名称｜03Brand Checker** WorkBuddy 安装请使用[本系列完整包与提示词](../skills/ai-marketing-platform-monitor-expert/)。它保留官方采集器与账号规则，补齐本系列的展示名和中文简介；官网原包仍可能显示底层产品名。
 
 **把客户的问题交给AI实测，看平台现在怎样回答、引用哪些来源。**
 

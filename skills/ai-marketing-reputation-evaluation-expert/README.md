@@ -1,6 +1,7 @@
 # AI营销声誉评估专家
 
-**安装后显示：Step 04 - AI营销声誉评估专家**  
+**系列名称｜04Brand Assessment**
+
 AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。
 
 **看清客户第一次问 AI 时，品牌能否进入候选，哪些说法还缺证据。**
@@ -25,12 +26,12 @@ AI品牌营销增长系列第 **04** 个专家，基于「初监报告 Skill」�
 在 WorkBuddy 中发送：
 
 ```text
-帮我安装「AI营销声誉评估专家」，安装后名称为「Step 04 - AI营销声誉评估专家」。
-完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.0.2.zip
+帮我安装「AI营销声誉评估专家」，安装后名称为「04Brand Assessment」。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.0.3.zip
 
 下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
 只做文件、元数据与 Python 语法检查，不生成报告。
-安装后重新读取实际文件并核对列表：名称为「Step 04 - AI营销声誉评估专家」，说明为「AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+安装后重新读取实际文件并核对列表：名称为「04Brand Assessment」，说明为「AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。」。不能观察到实际列表时，分别说明文件检查和注册状态。
 最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ```
 
@@ -59,7 +60,7 @@ AI品牌营销增长系列第 **04** 个专家，基于「初监报告 Skill」�
 
 本页 ZIP 为 WorkBuddy 完整安装包。Codex 用户可使用仓库源码完整目录，展示字段由 `agents/openai.yaml` 提供。
 
-下载 [完整技能包 v2.0.2](../../dist/ai-marketing-reputation-evaluation-expert-v2.0.2.zip)，核对 [SHA256SUMS](../../dist/SHA256SUMS)。将解压后的完整技能目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`；WorkBuddy 按自身环境安装并重新加载。升级时先备份旧版。
+下载 [完整技能包 v2.0.3](../../dist/ai-marketing-reputation-evaluation-expert-v2.0.3.zip)，核对 [SHA256SUMS](../../dist/SHA256SUMS)。将解压后的完整技能目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`；WorkBuddy 按自身环境安装并重新加载。升级时先备份旧版。
 
 在技能目录运行以下命令。生成器使用 Python 3，验证器需要当前环境提供 `lxml`。示例配置在技能包内，输出为教学用 HTML。
 

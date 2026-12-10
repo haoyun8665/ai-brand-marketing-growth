@@ -2,71 +2,71 @@
   {
     "step": "01",
     "id": "ai-marketing-value-scenario-expert",
-    "title": "Step 01 - AI营销价值场景专家",
+    "title": "01Brand Value",
     "description": "AI营销价值场景专家：找准客户为什么买，输出品牌价值场景卡。",
-    "version": "3.5.6",
-    "archive": "ai-marketing-value-scenario-expert-v3.5.6.zip",
+    "version": "3.5.7",
+    "archive": "ai-marketing-value-scenario-expert-v3.5.7.zip",
     "files": 12,
-    "sha256": "3e89b431b7410baa72e5c0555b76df8a1546342bc03cf709c705aef7c17a9cf4"
+    "sha256": "2615e5b2481ad28d999e32587e0c301c7359620c51b717d49d0f236fa6c66333"
   },
   {
     "step": "02",
     "id": "geo-intent-discovery",
-    "title": "Step 02 - AI营销意图洞察专家",
+    "title": "02Brand Discover",
     "description": "AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。",
-    "version": "1.0.2",
-    "archive": "geo-intent-discovery-v1.0.2.zip",
+    "version": "1.0.3",
+    "archive": "geo-intent-discovery-v1.0.3.zip",
     "files": 16,
-    "sha256": "b003a98a0cd02357bb787315ad5c8aafc8e1bca048a7c2d849c803c44a0cbf05"
+    "sha256": "0a8317f347a2ce380b080638496f1458a26af9be453245a39f311e0f423e28c7"
   },
   {
     "step": "03",
     "id": "brandchecker",
-    "title": "Step 03 - AI营销平台监测专家",
+    "title": "03Brand Checker",
     "description": "AI营销平台监测专家：采集四个AI平台的回答与引用，正式检测按积分结算。",
-    "version": "0.1.13-series.1",
-    "archive": "brandchecker-v0.1.13-series.1.zip",
+    "version": "0.1.13-series.2",
+    "archive": "brandchecker-v0.1.13-series.2.zip",
     "files": 9,
-    "sha256": "f9c22e2424f4b4632846302d2ae9af3ce80525ae4808d079c04ea34f127613f5"
+    "sha256": "314779cf906a66f683a129eff9826b49ad2d8ac5b92196a722b3726356e97d92"
   },
   {
     "step": "04",
     "id": "ai-marketing-reputation-evaluation-expert",
-    "title": "Step 04 - AI营销声誉评估专家",
+    "title": "04Brand Assessment",
     "description": "AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。",
-    "version": "2.0.2",
-    "archive": "ai-marketing-reputation-evaluation-expert-v2.0.2.zip",
+    "version": "2.0.3",
+    "archive": "ai-marketing-reputation-evaluation-expert-v2.0.3.zip",
     "files": 28,
-    "sha256": "1a72446f4e32be0a258e5c4de8e297a8b2d7f50222b0b4769f5804432a4a851c"
+    "sha256": "82ffc9156e2bc39f8386f16c7a0c7abd9c176d258d1494aaaa3618c8a5c60ebe"
   },
   {
     "step": "05",
     "id": "official-geo-article",
-    "title": "Step 05 - AI营销内容策划专家",
+    "title": "05Brand Create",
     "description": "AI营销内容策划专家：把客户问题和品牌证据，写成可发布的GEO文章。",
-    "version": "1.0.1",
-    "archive": "official-geo-article-v1.0.1.zip",
+    "version": "1.0.2",
+    "archive": "official-geo-article-v1.0.2.zip",
     "files": 15,
-    "sha256": "0a72ab26c29ac4072f1c2f467c86076c3d889e47baf57ea871063a728cc13766"
+    "sha256": "ed8cbe480c6d099240f4540f0dbd5ebed09551dec3e14f2d4a709f04847a2bae"
   },
   {
     "step": "06",
     "id": "ai-marketing-stage-monitor-expert",
-    "title": "Step 06 - AI营销阶段监测专家",
+    "title": "06Brand Tracker",
     "description": "AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。",
-    "version": "1.1.0",
-    "archive": "ai-marketing-stage-monitor-expert-v1.1.0.zip",
+    "version": "1.1.1",
+    "archive": "ai-marketing-stage-monitor-expert-v1.1.1.zip",
     "files": 15,
-    "sha256": "4e0fd85fdfc1b8e67a79ee5ef8fc6a877c8ae7d2f81950735db447fed077288e"
+    "sha256": "acd32d84a2b493ce7818f62d46428c2f2415f1d36a9162831e94f43efbf51b7b"
   },
   {
     "step": "07",
     "id": "ai-marketing-website-architecture-expert",
-    "title": "Step 07 - AI营销官网架构专家",
+    "title": "07Brand Website",
     "description": "AI营销官网架构专家：把品牌资料做成响应式官网，交付网页与AI可读资料。",
-    "version": "3.5.2",
-    "archive": "ai-marketing-website-architecture-expert-v3.5.2.zip",
+    "version": "3.5.3",
+    "archive": "ai-marketing-website-architecture-expert-v3.5.3.zip",
     "files": 63,
-    "sha256": "ede2bc545e56cf5776063acea3156d6c865c7e986c4d8f462862f46ce827be8b"
+    "sha256": "8e03e3f34d85354f79b848c68774943b8b99ab9407e435adb119d2edd25f2217"
   }
 ]

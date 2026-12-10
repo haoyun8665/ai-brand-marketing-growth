@@ -2,12 +2,12 @@
 name: brandchecker
 description: AI营销平台监测专家：采集四个AI平台的回答与引用，正式检测按积分结算。
 metadata:
-  version: "0.1.13-series.1"
-  display-name: Step 03 - AI营销平台监测专家
+  version: "0.1.13-series.2"
+  display-name: 03Brand Checker
   upstream-version: 0.1.13
 ---
 
-本系列安装名称为「Step 03 - AI营销平台监测专家」，中文名称为「AI营销平台监测专家」。底层沿用官方 BrandChecker 采集器、账号和积分规则。
+本系列安装名称为「03Brand Checker」，中文名称为「AI营销平台监测专家」。底层沿用官方 BrandChecker 采集器、账号和积分规则。
 
 # AI营销平台监测专家
 

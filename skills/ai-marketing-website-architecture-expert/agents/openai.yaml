@@ -1,4 +1,4 @@
 interface:
-  display_name: "Step 07 - AI营销官网架构专家"
+  display_name: "07Brand Website"
   short_description: "AI营销官网架构专家：把品牌资料做成响应式官网，交付网页与AI可读资料。"
   default_prompt: "使用 $ai-marketing-website-architecture-expert 根据我提供的品牌资料制作纯白商务官网，突出客户如何选方案与联系，并交付可直接打开的网页和结构化资料。"

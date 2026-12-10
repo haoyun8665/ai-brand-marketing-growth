@@ -1,6 +1,7 @@
 # AI营销意图洞察专家
 
-**安装后显示：Step 02 - AI营销意图洞察专家**  
+**系列名称｜02Brand Discover**
+
 AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。
 
 **弄清客户怎样提问、正在做什么决定，以及品牌还需要补齐哪些证据。**
@@ -27,12 +28,12 @@ AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI�
 在WorkBuddy中发送：
 
 ```text
-帮我安装「AI营销意图洞察专家」，安装后名称为「Step 02 - AI营销意图洞察专家」。
-完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/geo-intent-discovery-v1.0.2.zip
+帮我安装「AI营销意图洞察专家」，安装后名称为「02Brand Discover」。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/geo-intent-discovery-v1.0.3.zip
 
 下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
 运行离线安装自检：python3 -B scripts/check_installation.py。
-安装后重新读取实际文件并核对列表：名称为「Step 02 - AI营销意图洞察专家」，说明为「AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+安装后重新读取实际文件并核对列表：名称为「02Brand Discover」，说明为「AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。」。不能观察到实际列表时，分别说明文件检查和注册状态。
 最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ```
 
@@ -92,7 +93,7 @@ AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI�
 
 本页 ZIP 为 WorkBuddy 完整安装包。Codex 用户可使用仓库源码完整目录，展示字段由 `agents/openai.yaml` 提供。
 
-下载[完整技能包v1.0.2](../../dist/geo-intent-discovery-v1.0.2.zip)，将解压后的 `geo-intent-discovery` 完整目录放入当前Agent识别的skills目录。Codex用户级目录通常为 `~/.codex/skills/`；其他工具按自身环境安装并重新加载。
+下载[完整技能包v1.0.3](../../dist/geo-intent-discovery-v1.0.3.zip)，将解压后的 `geo-intent-discovery` 完整目录放入当前Agent识别的skills目录。Codex用户级目录通常为 `~/.codex/skills/`；其他工具按自身环境安装并重新加载。
 
 v1.0.2统一安装展示名与中文说明；保留流程图、星辰汇实际示例和原有分析逻辑。
 

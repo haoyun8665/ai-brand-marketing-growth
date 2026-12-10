@@ -1,4 +1,4 @@
 interface:
   default_prompt: "使用 $brandchecker（AI营销平台监测专家），先配置账号和采集浏览器。"
-  display_name: "Step 03 - AI营销平台监测专家"
+  display_name: "03Brand Checker"
   short_description: "AI营销平台监测专家：采集四个AI平台的回答与引用，正式检测按积分结算。"

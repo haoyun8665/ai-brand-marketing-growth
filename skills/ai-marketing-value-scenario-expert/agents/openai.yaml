@@ -1,4 +1,4 @@
 interface:
-  display_name: "Step 01 - AI营销价值场景专家"
+  display_name: "01Brand Value"
   short_description: "AI营销价值场景专家：找准客户为什么买，输出品牌价值场景卡。"
   default_prompt: "使用 $ai-marketing-value-scenario-expert 帮我梳理品牌GEO场景；先复用已提供的信息，缺少当前品牌或必要范围时简短提问，足够明确后分析商业任务、品牌入围依据和取舍，生成可溯源HTML。"

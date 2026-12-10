@@ -1,6 +1,7 @@
 # AI营销官网架构专家
 
-**安装后显示：Step 07 - AI营销官网架构专家**  
+**系列名称｜07Brand Website**
+
 AI营销官网架构专家：把品牌资料做成响应式官网，交付网页与AI可读资料。
 
 **把品牌资料变成一套让客户看得懂、能比较、能联系的官网。**
@@ -25,12 +26,12 @@ AI营销官网架构专家：把品牌资料做成响应式官网，交付网页
 在WorkBuddy中发送：
 
 ~~~text
-帮我安装「AI营销官网架构专家」，安装后名称为「Step 07 - AI营销官网架构专家」。
-完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-website-architecture-expert-v3.5.2.zip
+帮我安装「AI营销官网架构专家」，安装后名称为「07Brand Website」。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-website-architecture-expert-v3.5.3.zip
 
 下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
 运行离线安装自检：python3 -B scripts/check_install.py。
-安装后重新读取实际文件并核对列表：名称为「Step 07 - AI营销官网架构专家」，说明为「AI营销官网架构专家：把品牌资料做成响应式官网，交付网页与AI可读资料。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+安装后重新读取实际文件并核对列表：名称为「07Brand Website」，说明为「AI营销官网架构专家：把品牌资料做成响应式官网，交付网页与AI可读资料。」。不能观察到实际列表时，分别说明文件检查和注册状态。
 最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ~~~
 
@@ -63,7 +64,7 @@ AI营销官网架构专家：把品牌资料做成响应式官网，交付网页
 
 本页 ZIP 为 WorkBuddy 完整安装包。Codex 用户可使用仓库源码完整目录，展示字段由 `agents/openai.yaml` 提供。
 
-下载[完整技能包 v3.5.2](../../dist/ai-marketing-website-architecture-expert-v3.5.2.zip)。WorkBuddy可在技能管理中导入。Codex可解压后把完整的 ai-marketing-website-architecture-expert 目录放入 ~/.codex/skills/。
+下载[完整技能包 v3.5.3](../../dist/ai-marketing-website-architecture-expert-v3.5.3.zip)。WorkBuddy可在技能管理中导入。Codex可解压后把完整的 ai-marketing-website-architecture-expert 目录放入 ~/.codex/skills/。
 
 需要替换旧名称 brand-ai-website-expert 时，先备份旧目录，再按当前工具的方式启用新版，避免同一工具中重复注册。可用[SHA256SUMS](../../dist/SHA256SUMS)核对安装包。
 

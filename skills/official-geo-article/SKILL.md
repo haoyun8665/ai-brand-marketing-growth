@@ -2,8 +2,8 @@
 name: official-geo-article
 description: AI营销内容策划专家：把客户问题和品牌证据，写成可发布的GEO文章。
 metadata:
-  version: "1.0.1"
-  display-name: Step 05 - AI营销内容策划专家
+  version: "1.0.2"
+  display-name: 05Brand Create
 ---
 
 # AI营销内容策划专家

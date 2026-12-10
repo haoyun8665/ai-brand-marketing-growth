@@ -1,6 +1,7 @@
 # AI营销阶段监测专家
 
-**安装后显示：Step 06 - AI营销阶段监测专家**  
+**系列名称｜06Brand Tracker**
+
 AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。
 
 **从 AI 的真实回答里，找出哪些内容被反复引用，哪些问题还缺证据。**
@@ -25,12 +26,12 @@ AI品牌营销增长系列第 **06** 个专家。面向企业负责人、品牌�
 在 WorkBuddy 中发送：
 
 ```text
-帮我安装「AI营销阶段监测专家」，安装后名称为「Step 06 - AI营销阶段监测专家」。
-完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.1.0.zip
+帮我安装「AI营销阶段监测专家」，安装后名称为「06Brand Tracker」。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.1.1.zip
 
 下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
 运行离线安装自检：python3 -B scripts/self_test.py。
-安装后重新读取实际文件并核对列表：名称为「Step 06 - AI营销阶段监测专家」，说明为「AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+安装后重新读取实际文件并核对列表：名称为「06Brand Tracker」，说明为「AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。」。不能观察到实际列表时，分别说明文件检查和注册状态。
 最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ```
 
@@ -63,7 +64,7 @@ AI品牌营销增长系列第 **06** 个专家。面向企业负责人、品牌�
 
 本页 ZIP 为 WorkBuddy 完整安装包。Codex 用户可使用仓库源码完整目录，展示字段由 `agents/openai.yaml` 提供。
 
-下载 [完整技能包 v1.1.0](../../dist/ai-marketing-stage-monitor-expert-v1.1.0.zip)，将解压后的 `ai-marketing-stage-monitor-expert` 完整目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。其他工具按当前环境安装并重新加载。运行脚本需要 Python 3.9+，原始 Excel 和其他导出由宿主读取。[SHA256SUMS](../../dist/SHA256SUMS) 可用于校验下载包。
+下载 [完整技能包 v1.1.1](../../dist/ai-marketing-stage-monitor-expert-v1.1.1.zip)，将解压后的 `ai-marketing-stage-monitor-expert` 完整目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。其他工具按当前环境安装并重新加载。运行脚本需要 Python 3.9+，原始 Excel 和其他导出由宿主读取。[SHA256SUMS](../../dist/SHA256SUMS) 可用于校验下载包。
 
 在技能目录运行：
 
