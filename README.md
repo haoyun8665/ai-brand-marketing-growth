@@ -4,21 +4,21 @@
 
 客户向 AI 问「怎么选」时，先用原题实测平台怎样回答、推荐谁、引用什么。根据初监发现补齐品牌事实、官方内容和官网页面。内容发布后，用同一批核心问题复测，按原答和引用核对变化。
 
-每个 Skill 页面都提供 WorkBuddy 安装包和可复制的提示词。安装后，在 WorkBuddy 技能列表里按下表的系列名称查找。
+打开下表的 Skill 链接，可查看安装包和可复制的使用提示词。
 
 [WorkBuddy 安装与升级](guides/workbuddy-installation.md) · [查看完整工作流程和验收](guides/workflow.md)
 
 ## 七个 Skill 一览
 
-| Skill（WorkBuddy 系列名称） | 要准备什么 | 会交付什么 |
-| --- | --- | --- |
-| [01Brand Value](skills/ai-marketing-value-scenario-expert/) | 品牌、业务和服务资料 | 品牌价值场景卡 |
-| [02Brand Discover](skills/geo-intent-discovery/) | 购买场景、业务范围和已有客户问法 | 意图地图、AI 监测题单 |
-| [03Brand Checker](skills/ai-marketing-platform-monitor-expert/) | 品牌、监测题单和目标平台 | 平台原答、逐次引用、任务与结算回执 |
-| [04Brand Assessment](skills/ai-marketing-reputation-evaluation-expert/) | 首次监测的原题、完整回答和逐次引用 | 品牌声誉初监报告、六项后续工作 |
-| [05Brand Create](skills/official-geo-article/) | 优先回答的客户问题和经核实的品牌证据 | 内容选型、官方号审阅稿、标题、信源和 FAQ |
-| [06Brand Tracker](skills/ai-marketing-stage-monitor-expert/) | 分阶段的豆包原答、原题和实际发布台账 | 阶段监测报告、引用与作品 CSV、下一轮内容动作 |
-| [07Brand Website](skills/ai-marketing-website-architecture-expert/) | 经审核的品牌、服务、证据和联系资料 | 响应式官网、`llms.txt`、`schema.jsonld` |
+| 角色 | Skill | 要准备什么 | 会交付什么 |
+| --- | --- | --- | --- |
+| AI营销价值场景专家 | [01Brand Value](skills/ai-marketing-value-scenario-expert/) | 品牌、业务和服务资料 | 品牌价值场景卡 |
+| AI营销意图洞察专家 | [02Brand Discover](skills/geo-intent-discovery/) | 购买场景、业务范围和已有客户问法 | 意图地图、AI 监测题单 |
+| AI营销平台监测专家 | [03Brand Checker](skills/ai-marketing-platform-monitor-expert/) | 品牌、监测题单和目标平台 | 平台原答、逐次引用、任务与结算回执 |
+| AI营销声誉评估专家 | [04Brand Assessment](skills/ai-marketing-reputation-evaluation-expert/) | 首次监测的原题、完整回答和逐次引用 | 品牌声誉初监报告、六项后续工作 |
+| AI营销内容策划专家 | [05Brand Create](skills/official-geo-article/) | 优先回答的客户问题和经核实的品牌证据 | 内容选型、官方号审阅稿、标题、信源和 FAQ |
+| AI营销阶段监测专家 | [06Brand Tracker](skills/ai-marketing-stage-monitor-expert/) | 分阶段的豆包原答、原题和实际发布台账 | 阶段监测报告、引用与作品 CSV、下一轮内容动作 |
+| AI营销官网架构专家 | [07Brand Website](skills/ai-marketing-website-architecture-expert/) | 经审核的品牌、服务、证据和联系资料 | 响应式官网、`llms.txt`、`schema.jsonld` |
 
 ## 七个 Skill 怎么串起来
 
