@@ -7,8 +7,9 @@
 | 01 | [AI营销价值场景专家](skills/ai-marketing-value-scenario-expert/) | 找准客户的购买场景，讲清品牌值得被考虑的理由与选择取舍 |
 | 02 | [AI营销意图洞察专家](skills/geo-intent-discovery/) | 整理客户怎样提问、正在做什么决定，输出意图地图、事实缺口与AI监测题单 |
 | 03 | [AI营销平台监测专家](https://brandcheck.starlinkgeo.cn/site/download.html) | 在四个AI平台实测问题，保存原始回答与引用，作为GEO优化前后对照依据；正式检测按积分规则结算 |
+| 04 | [AI营销深域评估专家](skills/ai-marketing-deep-evaluation-expert/) | 逐条核对豆包原答、引用与发布台账，找出有效作品和证据缺口，输出阶段评估报告 |
 
-01帮助你看清客户为何在此刻付费、品牌凭什么进入比较；02把相关决定展开成问题地图；03用这些问题采集AI平台的实际回答，为后续补证据、做内容与同题复测提供依据。三项可按任务分别使用。
+01帮你找准客户的购买场景。02把购买决定展开成监测问题。03用原题采集各平台的实际回答。04把豆包原答和引用对回指定台账，判断该维护哪些作品、补什么证据、怎样同题复测。四项可按任务分别使用。
 
 ![AI营销价值场景专家使用流程](skills/ai-marketing-value-scenario-expert/assets/guide-workflow.png)
 
@@ -18,6 +19,7 @@
 
 - [AI营销价值场景专家：查看整篇缩略图与完整报告](examples/skill-example/)
 - [AI营销意图洞察专家：从客户问题到决策、证据与内容的教学示例](skills/geo-intent-discovery/#skill示例一个问题怎样变成行动)
+- [AI营销深域评估专家：查看阶段评估整篇缩略图与完整报告](examples/deep-evaluation-example/)
 
 ## 03 · AI营销平台监测专家
 

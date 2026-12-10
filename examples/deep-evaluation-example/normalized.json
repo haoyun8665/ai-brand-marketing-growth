@@ -1,0 +1,282 @@
+{
+  "brand": "远汀协作",
+  "platform": "DOUBAO",
+  "cutoff": "2026-11-25",
+  "scope_note": "合成教学示例。台账范围为三项虚构品牌作品，以规范 URL 精确匹配。",
+  "questions": [
+    {
+      "id": "Q01",
+      "text": "买企业协作工具之前，怎么核对实施报价包含什么？"
+    },
+    {
+      "id": "Q02",
+      "text": "项目交接时，软件能留下哪些验收凭证？"
+    },
+    {
+      "id": "Q03",
+      "text": "需求调整后，怎么核对实际交付与新约定一致？"
+    },
+    {
+      "id": "Q04",
+      "text": "上线以后，复训、扩容和续费分别怎样收费？"
+    }
+  ],
+  "ledger": [
+    {
+      "url": "https://team.example/guides/quote-scope",
+      "title": "实施报价范围与验收边界",
+      "site": "远汀协作示例站",
+      "content_type": "文章类",
+      "form": "实施指南",
+      "in_scope": true,
+      "publisher_role": "brand",
+      "scope_note": "虚构品牌指定发布台账"
+    },
+    {
+      "url": "https://team.example/demos/handover-log",
+      "title": "交接记录与验收凭证演示",
+      "site": "远汀协作示例站",
+      "content_type": "非文章类",
+      "form": "演示视频",
+      "in_scope": true,
+      "publisher_role": "brand",
+      "scope_note": "虚构品牌指定发布台账"
+    },
+    {
+      "url": "https://team.example/guides/change-acceptance",
+      "title": "需求变更后的验收清单",
+      "site": "远汀协作示例站",
+      "content_type": "文章类",
+      "form": "验收清单",
+      "in_scope": true,
+      "publisher_role": "brand",
+      "scope_note": "虚构品牌指定发布台账"
+    }
+  ],
+  "phases": [
+    {
+      "id": "P1",
+      "label": "第一阶段",
+      "end": "2026-11-18",
+      "answers": [
+        {
+          "sample_id": "P1-Q01",
+          "platform": "DOUBAO",
+          "question_id": "Q01",
+          "date": "2026-11-18",
+          "entry": "WEB",
+          "body": "可先把远汀协作的实施报价拆开看：账号、培训和数据迁移是否各有边界，再逐项向供应方核实。",
+          "first_brand": "远汀协作",
+          "citations": [
+            {
+              "url": "https://team.example/guides/quote-scope",
+              "title": "实施报价范围与验收边界",
+              "site": "远汀协作示例站",
+              "content_type": "文章类",
+              "form": "实施指南"
+            },
+            {
+              "url": "https://team.example/guides/quote-scope?utm_source=demo",
+              "title": "实施报价范围与验收边界",
+              "site": "远汀协作示例站",
+              "content_type": "文章类",
+              "form": "实施指南"
+            },
+            {
+              "url": "https://public.example/guides/vendor-checklist",
+              "title": "企业协作工具选型清单",
+              "site": "示例选型资料站",
+              "content_type": "文章类",
+              "form": "选型指南"
+            }
+          ]
+        },
+        {
+          "sample_id": "P1-Q02",
+          "platform": "DOUBAO",
+          "question_id": "Q02",
+          "date": "2026-11-18",
+          "entry": "WEB",
+          "body": "远汀协作的交接演示里可以看到任务编号、负责人和交接时间，验收时可以先查这些记录。",
+          "first_brand": "远汀协作",
+          "citations": [
+            {
+              "url": "https://team.example/demos/handover-log",
+              "title": "交接记录与验收凭证演示",
+              "site": "远汀协作示例站",
+              "content_type": "非文章类",
+              "form": "演示视频"
+            },
+            {
+              "url": "https://public.example/demos/permission-review",
+              "title": "团队权限和留痕核对演示",
+              "site": "示例选型资料站",
+              "content_type": "非文章类",
+              "form": "演示视频"
+            }
+          ]
+        },
+        {
+          "sample_id": "P1-Q03",
+          "platform": "DOUBAO",
+          "question_id": "Q03",
+          "date": "2026-11-18",
+          "entry": "WEB",
+          "body": "先保存原约定与最新变更单，验收时逐项比较变更前后内容。",
+          "first_brand": null,
+          "citations": [
+            {
+              "url": "https://public.example/guides/vendor-checklist",
+              "title": "企业协作工具选型清单",
+              "site": "示例选型资料站",
+              "content_type": "文章类",
+              "form": "选型指南"
+            },
+            {
+              "url": "https://unknown.example/item?id=17",
+              "title": "示例链接（形态待核）",
+              "site": "unknown.example",
+              "content_type": "待核类型",
+              "form": "类型待核"
+            }
+          ]
+        },
+        {
+          "sample_id": "P1-Q04",
+          "platform": "DOUBAO",
+          "question_id": "Q04",
+          "date": "2026-11-18",
+          "entry": "WEB",
+          "body": "先分开询问复训、扩容与续费，根据合同和报价单核对是否需要另外购买。",
+          "first_brand": null,
+          "citations": []
+        },
+        {
+          "sample_id": "P1-Q01-OTHER",
+          "platform": "DEEPSEEK",
+          "question_id": "Q01",
+          "date": "2026-11-18",
+          "entry": "WEB",
+          "body": "合成的其他平台记录，用于演示平台排除。",
+          "first_brand": null,
+          "citations": [
+            {
+              "url": "https://team.example/guides/quote-scope",
+              "title": "实施报价范围与验收边界",
+              "site": "远汀协作示例站",
+              "content_type": "文章类",
+              "form": "实施指南"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "label": "第二阶段",
+      "end": "2026-11-25",
+      "answers": [
+        {
+          "sample_id": "P2-Q01",
+          "platform": "DOUBAO",
+          "question_id": "Q01",
+          "date": "2026-11-25",
+          "entry": "WEB",
+          "body": "远汀协作公开说明列出了迁移和培训的报价边界，签约前可以把每项工作对应到报价单。",
+          "first_brand": "远汀协作",
+          "citations": [
+            {
+              "url": "https://team.example/guides/quote-scope",
+              "title": "实施报价范围与验收边界",
+              "site": "远汀协作示例站",
+              "content_type": "文章类",
+              "form": "实施指南"
+            },
+            {
+              "url": "https://public.example/guides/vendor-checklist",
+              "title": "企业协作工具选型清单",
+              "site": "示例选型资料站",
+              "content_type": "文章类",
+              "form": "选型指南"
+            }
+          ]
+        },
+        {
+          "sample_id": "P2-Q02",
+          "platform": "DOUBAO",
+          "question_id": "Q02",
+          "date": "2026-11-25",
+          "entry": "WEB",
+          "body": "比较交接能力时，可以核对是否保留操作者、确认时间和验收凭证，再向供应方索取脱敏样例。",
+          "first_brand": null,
+          "citations": [
+            {
+              "url": "https://team.example/demos/handover-log",
+              "title": "交接记录与验收凭证演示",
+              "site": "远汀协作示例站",
+              "content_type": "非文章类",
+              "form": "演示视频"
+            },
+            {
+              "url": "https://public.example/demos/permission-review",
+              "title": "团队权限和留痕核对演示",
+              "site": "示例选型资料站",
+              "content_type": "非文章类",
+              "form": "演示视频"
+            }
+          ]
+        },
+        {
+          "sample_id": "P2-Q03",
+          "platform": "DOUBAO",
+          "question_id": "Q03",
+          "date": "2026-11-25",
+          "entry": "WEB",
+          "body": "远汀协作的示例清单把变更申请、审批和验收回执分开，便于逐项核对最终交付。",
+          "first_brand": "远汀协作",
+          "citations": [
+            {
+              "url": "https://team.example/guides/change-acceptance",
+              "title": "需求变更后的验收清单",
+              "site": "远汀协作示例站",
+              "content_type": "文章类",
+              "form": "验收清单"
+            },
+            {
+              "url": "https://team.example/demos/handover-log",
+              "title": "交接记录与验收凭证演示",
+              "site": "远汀协作示例站",
+              "content_type": "非文章类",
+              "form": "演示视频"
+            },
+            {
+              "url": "https://public.example/guides/vendor-checklist",
+              "title": "企业协作工具选型清单",
+              "site": "示例选型资料站",
+              "content_type": "文章类",
+              "form": "选型指南"
+            }
+          ]
+        },
+        {
+          "sample_id": "P2-Q04",
+          "platform": "DOUBAO",
+          "question_id": "Q04",
+          "date": "2026-11-25",
+          "entry": "WEB",
+          "body": "目前需要另行核对按账号扩容、复训次数和次年服务费的计费条款。",
+          "first_brand": null,
+          "citations": [
+            {
+              "url": "https://unknown.example/item?id=17",
+              "title": "示例链接（形态待核）",
+              "site": "unknown.example",
+              "content_type": "待核类型",
+              "form": "类型待核"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
