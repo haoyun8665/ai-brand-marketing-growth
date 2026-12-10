@@ -2,9 +2,9 @@
 
 **把客户的问题交给AI实测，看平台现在怎样回答、引用哪些来源。**
 
-面向企业负责人、品牌营销人员和GEO服务团队。使用BrandChecker采集豆包、DeepSeek、腾讯元宝、通义千问的实际回答和引用，形成可回查的检测记录，作为GEO基线观察与后续复测的依据。
+面向企业负责人、品牌营销人员和GEO服务团队。使用AI营销平台监测专家采集豆包、DeepSeek、腾讯元宝、通义千问的实际回答和引用，形成可回查的检测记录，作为GEO基线观察与后续复测的依据。
 
-[打开BrandChecker官方下载页](https://brandcheck.starlinkgeo.cn/site/download.html)
+[下载AI营销平台监测专家](https://brandcheck.starlinkgeo.cn/site/download.html)
 
 ## 三个Skill怎样衔接
 
@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | 01 · 价值场景 | 客户在哪个决定中需要这类服务，品牌凭什么进入比较？ | [AI营销价值场景专家](../skills/ai-marketing-value-scenario-expert/) |
 | 02 · 意图洞察 | 客户会怎样提问，需要什么证据才能回答？ | [AI营销意图洞察专家](../skills/geo-intent-discovery/) |
-| 03 · 平台监测 | 这些问题放进AI后，现在实际得到什么回答和来源？ | [BrandChecker](https://brandcheck.starlinkgeo.cn/site/download.html) |
+| 03 · 平台监测 | 这些问题放进AI后，现在实际得到什么回答和来源？ | [AI营销平台监测专家](https://brandcheck.starlinkgeo.cn/site/download.html) |
 
 意图洞察形成要验证的问题，平台监测保存实际回答。结合原始资料核对这些回答，可以检查品牌是否被提及、信息是否准确、引用了哪些来源，以及还需要补齐哪些事实。采集结果与分析判断应分别保留。
 
@@ -27,40 +27,47 @@
 
 ## WorkBuddy：选择并安装
 
-在WorkBuddy的技能列表中找到 **BrandChecker 品牌检测**，选择并完成安装。这里“AI营销平台监测专家”是本系列的名称，WorkBuddy里对应的技能名称是“BrandChecker 品牌检测”。
+在WorkBuddy中安装并选中该技能，使用名称统一为 **AI营销平台监测专家**。
 
 安装后，在对话中发送：
 
 ```text
-帮我初始化 BrandChecker，先配置账号和采集浏览器。
+帮我初始化 AI营销平台监测专家，先配置账号和采集浏览器。
 ```
 
-初始化会检查所需采集组件、完成BrandChecker账号网页授权，并选择Chrome或Edge作为采集浏览器。需要安装组件、登录或人工验证时，按工具提示完成。
+初始化会检查所需采集组件、完成工具账号的网页授权，并选择Chrome或Edge作为采集浏览器。需要安装组件、登录或人工验证时，按工具提示完成。
 
 若使用其他支持Skill的Agent，可从[官方下载页](https://brandcheck.starlinkgeo.cn/site/download.html)获取官方Skill安装指令或ZIP，任选一种方式安装即可。下载页也提供桌面应用与浏览器插件入口。
 
+<details>
+<summary>WorkBuddy现有安装的识别说明</summary>
+
+如果已有安装仍显示旧名称“BrandChecker 品牌检测”，选中这一项继续使用即可，无需重复安装。本系列的介绍、讲课与使用名称统一为“AI营销平台监测专家”；此处旧名仅用于识别现有安装。
+
+</details>
+
 ## 账号与采集浏览器怎样理解
 
-- **BrandChecker账号**：使用星辰汇统一账号，负责工具授权、权益与积分结算。需要注册时在[星辰汇官网](https://aigeo.starlinkgeo.cn/)完成。
-- **目标AI平台登录**：按需在打开的专用采集浏览器中登录相应平台，并完成平台要求的验证。它与BrandChecker工具账号是两类不同的登录。
+- **工具账号**：使用星辰汇统一账号，负责工具授权、权益与积分结算。需要注册时在[星辰汇官网](https://aigeo.starlinkgeo.cn/)完成。
+- **目标AI平台登录**：按需在打开的专用采集浏览器中登录相应平台，并完成平台要求的验证。它与工具账号是两类不同的登录。
 - **采集浏览器**：选择Chrome或Edge，后续优先沿用已经配置的浏览器与专用登录目录。需要更换时明确告诉Agent。
 
 账号授权在官网完成，平台登录在采集窗口完成。仅提出初始化时，完成环境配置即可，正式检测另行提供题目与平台。
 
 ## 积分怎么说清楚
 
-**初始化免扣点；正式采集按当前BrandChecker积分规则结算。**
+**初始化免扣点；正式采集按当前账号的积分规则结算。**
 
 正式开始前，Agent会展示本次题目、目标平台、当前余额及预计最高积分消耗。确认本次范围和报价后开始；任务完成后查看成功与未完成情况，以及实际扣点回执。最终费用以当次报价、账号权益和结算结果为准，不在本页固定写单题价格。
 
 余额不足时，先查看余额、预计消耗和差额；如需购买，在[统一账号购买入口](https://aigeo.starlinkgeo.cn/#billing)完成。购买后用原题目与选项重新报价，再按新报价开始。会员期限和积分余额是不同信息，都应以账号实际显示为准。
 
-当前官方Skill说明还要求：当报价启用逐题结果同步时，开跑前说明问题、回答、搜索词、引用和追问将保存到当前账号的BrandChecker官网；用户应同时了解本地导出与账号保存范围。
+当前官方Skill说明还要求：当报价启用逐题结果同步时，开跑前说明问题、回答、搜索词、引用和追问将保存到检测服务官网的当前账号；用户应同时了解本地导出与账号保存范围。
 
 ## 有意图报告后：可复制的检测提示词
 
 ```text
-使用 BrandChecker 品牌检测。
+使用AI营销平台监测专家。
 品牌：【品牌名称／公司全称】
 题单：【附上第二步生成的监测题单，或列出本次问题】
 目标平台：【豆包／DeepSeek／腾讯元宝／通义千问，可选多个】
@@ -77,14 +84,14 @@
 >
 > 这些原始记录能帮助我们找出需要核实和补齐的地方，也能作为后续同题复测的参照。
 >
-> 使用时，在WorkBuddy里选择“BrandChecker 品牌检测”并安装，然后发一句：“帮我初始化 BrandChecker，先配置账号和采集浏览器。”
+> 使用时，在WorkBuddy里选中“AI营销平台监测专家”，然后发一句：“帮我初始化 AI营销平台监测专家，先配置账号和采集浏览器。”
 >
 > 初始化免扣点，正式检测会使用积分。开始前先看题目、平台、余额和预计最高消耗；确认后开始，完成后查看实际结算回执。
 
 ## 说明依据
 
-- [BrandChecker产品与导出说明](https://brandcheck.starlinkgeo.cn/)：四平台实际回答、引用与Markdown／Excel导出。
+- [官方产品与导出说明](https://brandcheck.starlinkgeo.cn/)：四平台实际回答、引用与Markdown／Excel导出。
 - [官方下载页](https://brandcheck.starlinkgeo.cn/site/download.html)：桌面、插件及Agent Skill入口。
-- [官方Skill ZIP](https://brandcheck.starlinkgeo.cn/site/skills/brandchecker.zip)：本页初始化、报价、积分和结果同步流程核对自2026-12-10获取的Skill v0.1.13及其调用合同；WorkBuddy本机同版本的技能名称为“BrandChecker 品牌检测”。具体执行以安装版本和当次任务返回为准。
+- [官方Skill ZIP](https://brandcheck.starlinkgeo.cn/site/skills/brandchecker.zip)：本页初始化、报价、积分和结果同步流程核对自2026-12-10获取的Skill v0.1.13及其调用合同。具体执行以安装版本和当次任务返回为准。
 
 本页是使用指引，不会替用户注册、购买或发起付费检测。

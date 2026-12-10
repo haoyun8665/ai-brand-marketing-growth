@@ -23,12 +23,19 @@
 
 **把客户的问题交给AI实测，看平台现在怎样回答、引用哪些来源。**
 
-[打开BrandChecker官方下载页](https://brandcheck.starlinkgeo.cn/site/download.html) · [查看完整使用与积分说明](guides/ai-marketing-platform-monitor.md)
+[下载AI营销平台监测专家](https://brandcheck.starlinkgeo.cn/site/download.html) · [查看完整使用与积分说明](guides/ai-marketing-platform-monitor.md)
 
-WorkBuddy用户在技能列表中选择并安装 **BrandChecker 品牌检测**，安装后发送：
+在WorkBuddy中安装并选中该技能，然后发送：
 
 ```text
-帮我初始化 BrandChecker，先配置账号和采集浏览器。
+帮我初始化 AI营销平台监测专家，先配置账号和采集浏览器。
 ```
 
-初始化免扣点。正式采集按当前BrandChecker积分规则结算；开跑前展示题目、目标平台、账户余额和预计最高积分消耗，确认后开始，完成后提供实际扣点回执。具体费用以当次报价和账号权益为准。[官方Skill说明](https://brandcheck.starlinkgeo.cn/site/skills/brandchecker.zip)
+初始化免扣点。正式采集按当前账号的积分规则结算；开跑前展示题目、目标平台、账户余额和预计最高积分消耗，确认后开始，完成后提供实际扣点回执。具体费用以当次报价和账号权益为准。[官方Skill说明](https://brandcheck.starlinkgeo.cn/site/skills/brandchecker.zip)
+
+<details>
+<summary>WorkBuddy现有安装的识别说明</summary>
+
+如果已有安装仍显示旧名称“BrandChecker 品牌检测”，选中这一项继续使用即可，无需重复安装。本系列的介绍、讲课与使用名称统一为“AI营销平台监测专家”；此处旧名仅用于识别现有安装。
+
+</details>
