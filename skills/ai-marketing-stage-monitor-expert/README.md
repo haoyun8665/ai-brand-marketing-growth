@@ -8,7 +8,7 @@ AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果�
 
 AI品牌营销增长系列第 **06** 个专家。面向企业负责人、品牌营销人员和 GEO 服务团队。在内容发布后，用第 03 个专家或其他采集工具导出的豆包原答逐条核对指定发布台账。已有第 04 个专家的同题初监原件时，可作为范围一致的历史参照。适合做阶段汇报、定位内容缺口和规划下一轮同题复测。
 
-![从监测原答到阶段评估的使用流程](assets/guide-workflow.png)
+![从监测原答到阶段评估的使用流程](assets/stage-workflow.svg)
 
 ## 你会得到什么
 
@@ -27,7 +27,7 @@ AI品牌营销增长系列第 **06** 个专家。面向企业负责人、品牌�
 
 ```text
 帮我安装「AI营销阶段监测专家」，安装后名称为「06Brand Tracker」。
-完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.1.1.zip
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.1.2.zip
 
 下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
 运行离线安装自检：python3 -B scripts/self_test.py。
@@ -51,20 +51,20 @@ AI品牌营销增长系列第 **06** 个专家。面向企业负责人、品牌�
 请核对豆包原答、逐次引用与台账 URL，给出团队和大盘洞察、下一轮内容动作与同题复测建议。交付深蓝蓝紫科技风 HTML 及可复查的 CSV 底稿。
 ```
 
-第 03 个专家的多平台导出可作为输入。本版本的统计口径为豆包。正式报告沿用本次题库和台账范围。缺记录时保留未知，AI 引用也不直接证明营销归因或成交。
+第 03 个专家的多平台导出可作为输入。宿主先按[数据契约](references/data-contract.md)整理原件，保留原题、回答 ID、平台与原件定位，统计脚本只纳入豆包回答。发布台账记录实际 URL、发布主体和本次纳入范围。缺正文或同口径前测时，相应结论保留未知。报告中的引用变化对应本批样本。
 
 ## Skill 示例
 
-[![AI营销阶段监测专家新版封面预览](https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/examples/stage-monitor-example/preview.svg)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/stage-monitor-example/index.html)
+[下载完整 HTML](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/stage-monitor-example/index.html) · [下载 HTML 和 CSV 底稿](../../examples/stage-monitor-example/report-package.zip) · [查看示例数据及复现说明](../../examples/stage-monitor-example/)
 
-点击预览图下载完整 HTML，或到 [示例目录](../../examples/stage-monitor-example/) 下载带 CSV 的完整报告包。示例使用“星辰汇智能科技”的名称，问答、引用和数字均为合成记录，展示从两期原答、作品台账到累计报告的过程。
+示例使用“星辰汇智能科技”的名称，问答、引用和数字均为合成记录，展示从两期原答和作品台账到累计报告的过程。
 
 <details>
 <summary>手动安装、升级与自检</summary>
 
 本页 ZIP 为 WorkBuddy 完整安装包。Codex 用户可使用仓库源码完整目录，展示字段由 `agents/openai.yaml` 提供。
 
-下载 [完整技能包 v1.1.1](../../dist/ai-marketing-stage-monitor-expert-v1.1.1.zip)，将解压后的 `ai-marketing-stage-monitor-expert` 完整目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。其他工具按当前环境安装并重新加载。运行脚本需要 Python 3.9+，原始 Excel 和其他导出由宿主读取。[SHA256SUMS](../../dist/SHA256SUMS) 可用于校验下载包。
+下载 [完整技能包 v1.1.2](../../dist/ai-marketing-stage-monitor-expert-v1.1.2.zip)，将解压后的 `ai-marketing-stage-monitor-expert` 完整目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。其他工具按当前环境安装并重新加载。运行脚本需要 Python 3.9+，原始 Excel 和其他导出由宿主读取。[SHA256SUMS](../../dist/SHA256SUMS) 可用于校验下载包。
 
 在技能目录运行：
 

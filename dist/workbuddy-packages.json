@@ -14,10 +14,10 @@
     "id": "geo-intent-discovery",
     "title": "02Brand Discover",
     "description": "AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。",
-    "version": "1.0.3",
-    "archive": "geo-intent-discovery-v1.0.3.zip",
+    "version": "1.0.4",
+    "archive": "geo-intent-discovery-v1.0.4.zip",
     "files": 16,
-    "sha256": "0a8317f347a2ce380b080638496f1458a26af9be453245a39f311e0f423e28c7"
+    "sha256": "04ded59fffe3c2a1f855583ffaf0209c92a09b5d649da36cf3bcbee953516097"
   },
   {
     "step": "03",
@@ -54,10 +54,10 @@
     "id": "ai-marketing-stage-monitor-expert",
     "title": "06Brand Tracker",
     "description": "AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。",
-    "version": "1.1.1",
-    "archive": "ai-marketing-stage-monitor-expert-v1.1.1.zip",
+    "version": "1.1.2",
+    "archive": "ai-marketing-stage-monitor-expert-v1.1.2.zip",
     "files": 15,
-    "sha256": "acd32d84a2b493ce7818f62d46428c2f2415f1d36a9162831e94f43efbf51b7b"
+    "sha256": "3203076e7417e9860d06595ec60afbc7b304db80f0a7aaa0be9eb5f7813b9ac5"
   },
   {
     "step": "07",

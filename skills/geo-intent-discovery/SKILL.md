@@ -4,7 +4,7 @@ description: AI营销意图洞察专家：整理客户会怎么问，输出意�
 license: PolyForm-Noncommercial-1.0.0（免费供非商业及自有品牌内部自用；第三方客户交付与转售须商业授权，见 LICENSE）
 metadata:
   compatibility: Python 3.9+ 标准库（零 pip 依赖、零 API Key）。联网抓公开下拉与可选官网；无网沙箱可用 --plan-only + --suggest-cache 离线回放，并用 --brand-doc 传入本地资料。
-  version: "1.0.3"
+  version: "1.0.4"
   display-name: 02Brand Discover
 ---
 

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">AI营销阶段监测专家使用流程</title>
+  <desc id="desc">提供各阶段豆包原答和发布台账，按回答与作品逐条匹配，比较同题和阶段变化，交付阶段报告、引用底稿及下一轮内容动作。</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#071327"/>
+      <stop offset="1" stop-color="#211945"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#67b6ff"/>
+      <stop offset="1" stop-color="#b69bff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#7158ff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#7158ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="400" rx="26" fill="url(#panel)"/>
+  <ellipse cx="993" cy="91" rx="207" ry="90" fill="url(#glow)"/>
+  <g stroke="url(#edge)" fill="none" stroke-width="1.5" opacity=".47">
+    <path d="m867 137 53-64 79 44 99-51 47 69m-225-62 106-34 72 27-17 89-82-38-39 43-93-23m159-98-27 78m99-51 28-26"/>
+  </g>
+  <g fill="#a8b9ff">
+    <circle cx="867" cy="137" r="4"/><circle cx="920" cy="73" r="5"/><circle cx="999" cy="117" r="6"/><circle cx="1026" cy="39" r="4"/>
+    <circle cx="1098" cy="66" r="5"/><circle cx="1081" cy="155" r="4"/><circle cx="960" cy="160" r="4"/><circle cx="1145" cy="135" r="4"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="48" y="61" fill="#a7baff" font-size="23" font-weight="600">06Brand Tracker · AI营销阶段监测专家</text>
+    <text x="48" y="119" fill="#f4f6ff" font-size="44" font-weight="700">哪些内容被 AI 反复引用？</text>
+    <text x="48" y="163" fill="#bbc8ed" font-size="25">用豆包原答和实际发布台账，查清变化与下一步。</text>
+    <g fill="#111d37" stroke="#465675">
+      <rect x="48" y="205" width="249" height="131" rx="13"/>
+      <rect x="333" y="205" width="249" height="131" rx="13"/>
+      <rect x="618" y="205" width="249" height="131" rx="13"/>
+      <rect x="903" y="205" width="249" height="131" rx="13"/>
+    </g>
+    <g fill="none" stroke="#9baef9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M307 271h15m-5-5 5 5-5 5m275-5h15m-5-5 5 5-5 5m275-5h15m-5-5 5 5-5 5"/>
+    </g>
+    <g fill="#f4f6ff" font-size="25" font-weight="600">
+      <text x="68" y="251">准备原答与台账</text><text x="353" y="251">逐条比对引用</text>
+      <text x="638" y="251">核对阶段与问题</text><text x="923" y="251">交付报告与底稿</text>
+    </g>
+    <g fill="#bdc9f1" font-size="21">
+      <text x="68" y="287">原题、豆包原答</text><text x="68" y="314">与已发布作品</text>
+      <text x="353" y="287">按回答与作品识别</text><text x="353" y="314">台账内外的信源</text>
+      <text x="638" y="287">找出反复被引用的</text><text x="638" y="314">作品和待补的问题</text>
+      <text x="923" y="287">阶段累计 HTML</text><text x="923" y="314">与可复查 CSV</text>
+    </g>
+    <text x="48" y="374" fill="#aab8e4" font-size="21">用原题和回答编号复查发现，把证据缺口交回内容和官网。</text>
+  </g>
+</svg>

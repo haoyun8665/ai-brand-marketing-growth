@@ -24,7 +24,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any
 
-VERSION = "1.0.1"
+VERSION = (Path(__file__).resolve().parents[1] / "VERSION").read_text(encoding="utf-8").strip()
 SCHEMA_VERSION = "intent-clusters-v1.0"
 
 # --------------------------------------------------------------------------------------------
