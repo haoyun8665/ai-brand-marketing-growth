@@ -1,6 +1,9 @@
 ---
 name: ai-marketing-value-scenario-expert
-description: 通过对话确认品牌、业务和服务范围，结合原始资料及必要公开研究，生成解释购买任务、商业价值、品牌匹配理由与适用边界的GEO决策场景卡和自包含HTML。安装或了解用法时只做引导；没有本次品牌时先提问，不默认分析示例客户。
+description: AI营销价值场景专家：找准客户为什么买，输出品牌价值场景卡。
+metadata:
+  version: "3.5.6"
+  display-name: Step 01 - AI营销价值场景专家
 ---
 
 # AI营销价值场景专家

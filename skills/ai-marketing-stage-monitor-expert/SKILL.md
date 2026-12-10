@@ -1,8 +1,9 @@
 ---
 name: ai-marketing-stage-monitor-expert
-description: 使用豆包 AI 营销监测原答、逐次引用和指定内容台账，评估累计引用、覆盖问题、主要被引作品及证据缺口，输出绿金版阶段报告与可追溯底稿。用于 AI品牌营销增长系列第 06 个专家、GEO 阶段监测和同题复测解读。
+description: AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
+  display-name: Step 06 - AI营销阶段监测专家
 ---
 
 # AI营销阶段监测专家

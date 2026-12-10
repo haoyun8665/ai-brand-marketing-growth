@@ -1,6 +1,9 @@
 ---
 name: official-geo-article
-description: 根据品牌产品、服务资料或授权知识库，跨行业撰写品牌官方号 GEO 科普文章与标题。适用于百家号、搜狐号、头条号、网易号的避坑、费用构成、多维对比、品牌实力、机制实测五类稿件。按选题判断标题是否带品牌。
+description: AI营销内容策划专家：把客户问题和品牌证据，写成可发布的GEO文章。
+metadata:
+  version: "1.0.1"
+  display-name: Step 05 - AI营销内容策划专家
 ---
 
 # AI营销内容策划专家

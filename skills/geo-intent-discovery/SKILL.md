@@ -1,10 +1,11 @@
 ---
 name: geo-intent-discovery
-description: AI营销意图洞察专家（银洞察）。GEO 用户意图挖掘：采集百度/360/头条公开搜索下拉、官网/品牌资料（--website/--brand-doc）与可选一方客户问题，去噪后由 Agent 语义聚类与定向深挖，产出「5 大 GEO 类别 → 意图簇 → 完整问题」三级意图树、AI 搜索监测题单与 HTML/Markdown/JSON 报告，全程无需 API Key。当用户要做 GEO 意图挖掘、用户意图清单、AI 搜索监测题/提问清单、品牌在 AI 里会被怎么问、意图簇或内容缺口盘点时使用（大品牌、白牌、B2B/SaaS、本地门店均适用）。Mines search-suggest & website-grounded GEO intents with zero API keys. Not for live AI answer checks, article writing, or SEO keyword stuffing.
+description: AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。
 license: PolyForm-Noncommercial-1.0.0（免费供非商业及自有品牌内部自用；第三方客户交付与转售须商业授权，见 LICENSE）
 metadata:
-  compatibility: "Python 3.9+ 标准库（零 pip 依赖、零 API Key）。联网抓公开下拉与可选官网；无网沙箱可用 --plan-only + --suggest-cache 离线回放，并用 --brand-doc 传入本地资料。"
-  version: "1.0.1"
+  compatibility: Python 3.9+ 标准库（零 pip 依赖、零 API Key）。联网抓公开下拉与可选官网；无网沙箱可用 --plan-only + --suggest-cache 离线回放，并用 --brand-doc 传入本地资料。
+  version: "1.0.2"
+  display-name: Step 02 - AI营销意图洞察专家
 ---
 
 # AI营销意图洞察专家

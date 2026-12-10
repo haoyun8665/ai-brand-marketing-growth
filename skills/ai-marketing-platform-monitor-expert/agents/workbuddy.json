@@ -1,0 +1,21 @@
+{
+  "step": "03",
+  "chinese_name": "AI营销平台监测专家",
+  "displayName": "Step 03 - AI营销平台监测专家",
+  "display_name": "Step 03 - AI营销平台监测专家",
+  "display_name_en": "Step 03 - AI营销平台监测专家",
+  "description_zh": "AI营销平台监测专家：采集四个AI平台的回答与引用，正式检测按积分结算。",
+  "description_en": "AI营销平台监测专家：采集四个AI平台的回答与引用，正式检测按积分结算。",
+  "author": "BrandChecker",
+  "slug": "brandchecker",
+  "examples_zh": [
+    "帮我初始化 AI营销平台监测专家，先配置账号和采集浏览器。",
+    "用 AI营销平台监测专家，采集本次题单在豆包和DeepSeek的回答。"
+  ],
+  "examples_en": [
+    "Set up BrandChecker, authorize my account, and choose a browser for collection.",
+    "Use BrandChecker to ask Qwen how to choose a portable SSD.",
+    "Ask Doubao and DeepSeek “Which ANTA running shoe is best for beginners?” with BrandChecker and compare the results in Excel."
+  ],
+  "upstream_version": "0.1.13"
+}

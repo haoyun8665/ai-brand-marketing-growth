@@ -2,14 +2,17 @@
 
 面向企业负责人、品牌营销人员和GEO服务团队的AI营销技能集合。
 
-| 序号 | Skill | 能帮你做什么 |
-| --- | --- | --- |
-| 01 | [AI营销价值场景专家](skills/ai-marketing-value-scenario-expert/) | 找准客户的购买场景，讲清品牌值得被考虑的理由与选择取舍 |
-| 02 | [AI营销意图洞察专家](skills/geo-intent-discovery/) | 整理客户怎样提问、正在做什么决定，输出意图地图、事实缺口与AI监测题单 |
-| 03 | [AI营销平台监测专家](https://brandcheck.starlinkgeo.cn/site/download.html) | 在四个AI平台实测问题，保存原始回答与引用，作为GEO优化前后对照依据；正式检测按积分规则结算 |
-| 04 | [AI营销声誉评估专家](skills/ai-marketing-reputation-evaluation-expert/) | 根据首次 AI 监测原答核对品牌可见度、前三推荐、背调、竞品与信源，输出初监基线报告 |
-| 05 | [AI营销内容策划专家](skills/official-geo-article/) | 同题先选五种写法，再结合品牌原件写成七段式官方号 GEO 稿件 |
-| 06 | [AI营销阶段监测专家](skills/ai-marketing-stage-monitor-expert/) | 逐条核对豆包原答、引用与发布台账，评估阶段累计成果、被引作品和下一轮内容动作 |
+| 序号 | 中文名称 | 安装后显示（点击安装） | 一句话用途 |
+| --- | --- | --- | --- |
+| 01 | [AI营销价值场景专家](skills/ai-marketing-value-scenario-expert/) | [Step 01 - AI营销价值场景专家](skills/ai-marketing-value-scenario-expert/) | 找准客户为什么买，输出品牌价值场景卡。 |
+| 02 | [AI营销意图洞察专家](skills/geo-intent-discovery/) | [Step 02 - AI营销意图洞察专家](skills/geo-intent-discovery/) | 整理客户会怎么问，输出意图地图和AI监测题单。 |
+| 03 | [AI营销平台监测专家](https://brandcheck.starlinkgeo.cn/site/download.html) | [Step 03 - AI营销平台监测专家](skills/ai-marketing-platform-monitor-expert/) | 采集四个AI平台的回答与引用，正式检测按积分结算。 |
+| 04 | [AI营销声誉评估专家](skills/ai-marketing-reputation-evaluation-expert/) | [Step 04 - AI营销声誉评估专家](skills/ai-marketing-reputation-evaluation-expert/) | 分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。 |
+| 05 | [AI营销内容策划专家](skills/official-geo-article/) | [Step 05 - AI营销内容策划专家](skills/official-geo-article/) | 把客户问题和品牌证据，写成可发布的GEO文章。 |
+| 06 | [AI营销阶段监测专家](skills/ai-marketing-stage-monitor-expert/) | [Step 06 - AI营销阶段监测专家](skills/ai-marketing-stage-monitor-expert/) | 核对内容台账与AI引用，评估阶段成果和下一步动作。 |
+| 07 | [AI营销官网架构专家](skills/ai-marketing-website-architecture-expert/) | [Step 07 - AI营销官网架构专家](skills/ai-marketing-website-architecture-expert/) | 把品牌资料做成响应式官网，交付网页与AI可读资料。 |
+
+WorkBuddy 安装列表统一使用「Step 序号 - 原中文专家名」，下面显示一句中文简介。请使用各技能页的**完整安装包**和更新后的提示词；不要根据 GitHub 网页临时重写 SKILL.md。[查看安装验收与旧版修复](guides/workbuddy-installation.md)。
 
 01梳理购买场景，02把客户的决定整理成监测题，03实测各平台的回答。04用首次原答评估品牌声誉、明确优化起点。05把重点问题和可用证据写成品牌官方号 GEO 文章。06在内容发布后核对阶段成果，找出值得继续投入的作品和题目。
 
@@ -51,6 +54,12 @@
 
 把各阶段的豆包原答、逐次引用和指定台账逐条核对，交付绿金累计报告、作品底稿和下一轮内容动作。
 
+### 07 · AI营销官网架构专家
+
+![AI营销官网架构专家使用流程](skills/ai-marketing-website-architecture-expert/assets/guide-workflow.png)
+
+把品牌资料做成响应式官网，交付网页与AI可读资料。
+
 打开各技能页，即可查看介绍、成品说明，以及可直接复制到 **WorkBuddy** 的安装和使用提示词。
 
 ## Skill示例
@@ -67,7 +76,9 @@
 
 [下载AI营销平台监测专家](https://brandcheck.starlinkgeo.cn/site/download.html) · [查看完整使用与积分说明](guides/ai-marketing-platform-monitor.md)
 
-在WorkBuddy中安装并选中该技能，然后发送：
+WorkBuddy 用户请使用[本系列统一显示安装包与提示词](skills/ai-marketing-platform-monitor-expert/)，安装后显示 **Step 03 - AI营销平台监测专家**。上方官网下载页继续提供桌面程序与原版入口。
+
+安装并选中该技能后发送：
 
 ```text
 帮我初始化 AI营销平台监测专家，先配置账号和采集浏览器。
@@ -78,6 +89,6 @@
 <details>
 <summary>WorkBuddy现有安装的识别说明</summary>
 
-如果已有安装仍显示旧名称“BrandChecker 品牌检测”，选中这一项继续使用即可，无需重复安装。本系列的介绍、讲课与使用名称统一为“AI营销平台监测专家”；此处旧名仅用于识别现有安装。
+如果已有安装仍显示旧名称“BrandChecker 品牌检测”，按[旧版修复说明](guides/workbuddy-installation.md)更新即可。本系列中文名称为“AI营销平台监测专家”，安装展示名为“Step 03 - AI营销平台监测专家”。要修正已有旧标题，请用[本系列完整包](skills/ai-marketing-platform-monitor-expert/)覆盖更新；此处旧名仅用于识别现有安装。
 
 </details>

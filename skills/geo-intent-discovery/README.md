@@ -1,5 +1,8 @@
 # AI营销意图洞察专家
 
+**安装后显示：Step 02 - AI营销意图洞察专家**  
+AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。
+
 **弄清客户怎样提问、正在做什么决定，以及品牌还需要补齐哪些证据。**
 
 面向企业负责人、品牌营销人员和GEO服务团队。将公开搜索下拉、官网与品牌资料、企业提供的客户问题整理为用户意图地图，为后续AI监测、事实补证与内容选题提供依据。
@@ -24,12 +27,13 @@
 在WorkBuddy中发送：
 
 ```text
-帮我安装「AI营销意图洞察专家」：
-https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/geo-intent-discovery
+帮我安装「AI营销意图洞察专家」，安装后名称为「Step 02 - AI营销意图洞察专家」。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/geo-intent-discovery-v1.0.2.zip
 
-请阅读仓库及技能页README，按WorkBuddy当前环境完整安装并运行安装自检；无法完成的检查如实说明。已有旧版时先备份，再完整替换同名目录，避免重复启用；这个技能内部名称是geo-intent-discovery。
-
-安装完成后，用大白话告诉我怎么用、需要提供什么信息、能拿到什么成品，并给我可直接复制改字的示例。安装阶段只做引导，不生成客户报告；开始分析时复用已有信息，只问会改变主体和业务范围的必要缺项。
+下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
+运行离线安装自检：python3 -B scripts/check_installation.py。
+安装后重新读取实际文件并核对列表：名称为「Step 02 - AI营销意图洞察专家」，说明为「AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ```
 
 ## 安装后：这样开始
@@ -86,9 +90,11 @@ https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/geo-int
 <details>
 <summary>手动安装、升级与自检</summary>
 
-下载[完整技能包v1.0.1](../../dist/geo-intent-discovery-v1.0.1.zip)，将解压后的 `geo-intent-discovery` 完整目录放入当前Agent识别的skills目录。Codex用户级目录通常为 `~/.codex/skills/`；其他工具按自身环境安装并重新加载。
+本页 ZIP 为 WorkBuddy 完整安装包。Codex 用户可使用仓库源码完整目录，展示字段由 `agents/openai.yaml` 提供。
 
-v1.0.1补充流程解释图、星辰汇实际示例与截图解读，采集与聚类规则保持原逻辑。
+下载[完整技能包v1.0.2](../../dist/geo-intent-discovery-v1.0.2.zip)，将解压后的 `geo-intent-discovery` 完整目录放入当前Agent识别的skills目录。Codex用户级目录通常为 `~/.codex/skills/`；其他工具按自身环境安装并重新加载。
+
+v1.0.2统一安装展示名与中文说明；保留流程图、星辰汇实际示例和原有分析逻辑。
 
 已有同名版本时先备份，再完整替换；中文展示名变化无需重复安装第二份。运行需要Python 3.9+。Skill内的采集、分析辅助与渲染脚本使用标准库，无需另装pip依赖。[SHA256SUMS](../../dist/SHA256SUMS)用于核对下载包。
 
@@ -111,3 +117,5 @@ python3 scripts/run_pipeline.py --check-env --check-network
 </details>
 
 许可沿用 [LICENSE](LICENSE)：个人学习和企业对自有品牌的内部使用享有免费许可；第三方商业交付与转售须另行获得版权方授权。
+
+安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](../../guides/workbuddy-installation.md)处理。

@@ -1,5 +1,8 @@
 # AI营销声誉评估专家
 
+**安装后显示：Step 04 - AI营销声誉评估专家**  
+AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。
+
 **看清客户第一次问 AI 时，品牌能否进入候选，哪些说法还缺证据。**
 
 AI品牌营销增长系列第 **04** 个专家，基于「初监报告 Skill」。它承接第 03 个专家或其他采集工具的原始导出，适合开始 GEO 优化前摸底，也适合团队第一次梳理客户在 AI 搜索中看到的品牌、竞品和来源。
@@ -22,12 +25,13 @@ AI品牌营销增长系列第 **04** 个专家，基于「初监报告 Skill」�
 在 WorkBuddy 中发送：
 
 ```text
-帮我安装「AI营销声誉评估专家」。
-https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-reputation-evaluation-expert
+帮我安装「AI营销声誉评估专家」，安装后名称为「Step 04 - AI营销声誉评估专家」。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.0.2.zip
 
-请阅读技能页说明，按当前 WorkBuddy 环境完整安装，使用教学配置运行生成和校验。若已有初监报告 Skill，请先识别并备份旧版，再切换到我指定的版本。报告校验若需要补 Python 依赖，请把可用环境与缺项说明清楚。
-
-本次只完成安装、自检和使用引导。请给我一段可以直接复制的使用示例。
+下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
+只做文件、元数据与 Python 语法检查，不生成报告。
+安装后重新读取实际文件并核对列表：名称为「Step 04 - AI营销声誉评估专家」，说明为「AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ```
 
 ## 安装后这样开始
@@ -53,7 +57,9 @@ https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-mark
 <details>
 <summary>手动安装、升级与自检</summary>
 
-下载 [完整技能包 v2.0.1](../../dist/ai-marketing-reputation-evaluation-expert-v2.0.1.zip)，核对 [SHA256SUMS](../../dist/SHA256SUMS)。将解压后的完整技能目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`；WorkBuddy 按自身环境安装并重新加载。升级时先备份旧版。
+本页 ZIP 为 WorkBuddy 完整安装包。Codex 用户可使用仓库源码完整目录，展示字段由 `agents/openai.yaml` 提供。
+
+下载 [完整技能包 v2.0.2](../../dist/ai-marketing-reputation-evaluation-expert-v2.0.2.zip)，核对 [SHA256SUMS](../../dist/SHA256SUMS)。将解压后的完整技能目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`；WorkBuddy 按自身环境安装并重新加载。升级时先备份旧版。
 
 在技能目录运行以下命令。生成器使用 Python 3，验证器需要当前环境提供 `lxml`。示例配置在技能包内，输出为教学用 HTML。
 
@@ -64,3 +70,5 @@ python3 scripts/verify_report_contract.py --html ./demo.html --config references
 ```
 
 </details>
+
+安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](../../guides/workbuddy-installation.md)处理。

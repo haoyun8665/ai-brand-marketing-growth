@@ -1,4 +1,4 @@
 interface:
-  display_name: "AI营销意图洞察专家"
-  short_description: "把用户问法整理成决策意图地图、事实缺口、内容方向与可复测的代表题单"
+  display_name: "Step 02 - AI营销意图洞察专家"
+  short_description: "AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。"
   default_prompt: "使用 $geo-intent-discovery 分析本次品牌的用户问题与决策意图；复用已有资料，区分公开线索、企业问题与生成核验题，输出可溯源意图地图和AI监测题单。"

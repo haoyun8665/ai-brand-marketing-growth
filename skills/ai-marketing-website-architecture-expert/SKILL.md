@@ -1,8 +1,9 @@
 ---
 name: ai-marketing-website-architecture-expert
-description: 根据客户品牌资料制作或改版响应式品牌官网、服务展示页和营销落地页，交付 HTML、llms.txt 和 Schema.org 数据。也可说明如何安装和上手。安装、验证或问用法时只完成对应操作。
+description: AI营销官网架构专家：把品牌资料做成响应式官网，交付网页与AI可读资料。
 metadata:
-  version: "3.5.1"
+  version: "3.5.2"
+  display-name: Step 07 - AI营销官网架构专家
 ---
 
 # AI营销官网架构专家

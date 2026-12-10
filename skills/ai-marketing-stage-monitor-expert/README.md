@@ -1,5 +1,8 @@
 # AI营销阶段监测专家
 
+**安装后显示：Step 06 - AI营销阶段监测专家**  
+AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。
+
 **从 AI 的真实回答里，找出哪些内容被反复引用，哪些问题还缺证据。**
 
 AI品牌营销增长系列第 **06** 个专家。面向企业负责人、品牌营销人员和 GEO 服务团队。在内容发布后，用第 03 个专家或其他采集工具导出的豆包原答逐条核对指定发布台账。已有第 04 个专家的同题初监原件时，可作为范围一致的历史参照。适合做阶段汇报、定位内容缺口和规划下一轮同题复测。
@@ -22,12 +25,13 @@ AI品牌营销增长系列第 **06** 个专家。面向企业负责人、品牌�
 在 WorkBuddy 中发送：
 
 ```text
-帮我安装「AI营销阶段监测专家」。
-https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-stage-monitor-expert
+帮我安装「AI营销阶段监测专家」，安装后名称为「Step 06 - AI营销阶段监测专家」。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.0.1.zip
 
-请阅读技能页说明，按当前 WorkBuddy 环境安装完整技能包并运行随包自检。若无法安装或检查，请说明具体原因。已有旧版阶段监测 Skill 时，先识别两个版本并保留备份，再按我指定的版本启用。
-
-安装完成后，用大白话告诉我需要提供哪些文件、能拿到什么成品，并给我一段可复制的使用示例。本次先完成安装与自检。
+下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
+运行离线安装自检：python3 -B scripts/self_test.py。
+安装后重新读取实际文件并核对列表：名称为「Step 06 - AI营销阶段监测专家」，说明为「AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ```
 
 ## 安装后这样开始
@@ -57,7 +61,9 @@ https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-mark
 <details>
 <summary>手动安装、升级与自检</summary>
 
-下载 [完整技能包 v1.0.0](../../dist/ai-marketing-stage-monitor-expert-v1.0.0.zip)，将解压后的 `ai-marketing-stage-monitor-expert` 完整目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。其他工具按当前环境安装并重新加载。运行脚本需要 Python 3.9+，原始 Excel 和其他导出由宿主读取。[SHA256SUMS](../../dist/SHA256SUMS) 可用于校验下载包。
+本页 ZIP 为 WorkBuddy 完整安装包。Codex 用户可使用仓库源码完整目录，展示字段由 `agents/openai.yaml` 提供。
+
+下载 [完整技能包 v1.0.1](../../dist/ai-marketing-stage-monitor-expert-v1.0.1.zip)，将解压后的 `ai-marketing-stage-monitor-expert` 完整目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。其他工具按当前环境安装并重新加载。运行脚本需要 Python 3.9+，原始 Excel 和其他导出由宿主读取。[SHA256SUMS](../../dist/SHA256SUMS) 可用于校验下载包。
 
 在技能目录运行：
 
@@ -65,6 +71,8 @@ https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-mark
 python3 scripts/self_test.py
 ```
 
-自检离线运行，使用合成数据验证统计和生成流程。升级时，先备份再完整替换同名目录。
+自检离线运行，使用合成数据验证统计和生成流程。升级时，先备份到 skills 扫描目录之外，再完整替换同名目录。
 
 </details>
+
+安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](../../guides/workbuddy-installation.md)处理。

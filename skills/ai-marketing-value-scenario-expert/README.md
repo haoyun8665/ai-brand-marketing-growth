@@ -1,5 +1,8 @@
 # AI营销价值场景专家
 
+**安装后显示：Step 01 - AI营销价值场景专家**  
+AI营销价值场景专家：找准客户为什么买，输出品牌价值场景卡。
+
 **找准客户愿意付费的场景，讲清品牌值得被考虑的理由。**
 
 面向企业负责人、品牌营销人员和GEO服务团队。结合品牌资料与必要的公开研究，把产品能力放进具体的购买决定，帮助你明确：向谁、在什么时刻、用什么依据说明品牌价值。
@@ -22,12 +25,13 @@
 在WorkBuddy中发送：
 
 ```text
-帮我安装「AI营销价值场景专家」：
-https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-value-scenario-expert
+帮我安装「AI营销价值场景专家」，安装后名称为「Step 01 - AI营销价值场景专家」。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-value-scenario-expert-v3.5.6.zip
 
-请阅读仓库及技能页README，按WorkBuddy当前环境完整安装并运行安装自检；无法完成的检查如实说明。已有旧版时先备份，再完整替换，避免重复启用。
-
-安装完成后，用大白话告诉我怎么用、需要提供什么信息、能拿到什么成品，并给我可直接复制改字的示例。安装阶段只做引导，不生成客户报告；我开始分析时，再复用已有信息，只问必要缺项。
+下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
+运行离线安装自检：python3 -B scripts/check_installation.py。
+安装后重新读取实际文件并核对列表：名称为「Step 01 - AI营销价值场景专家」，说明为「AI营销价值场景专家：找准客户为什么买，输出品牌价值场景卡。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ```
 
 ## 安装后：这样开始
@@ -56,7 +60,9 @@ https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-mark
 <details>
 <summary>手动安装、升级与自检</summary>
 
-下载[完整技能包 v3.5.5](../../dist/ai-marketing-value-scenario-expert-v3.5.5.zip)，将解压后的 `ai-marketing-value-scenario-expert` 完整目录放入当前Agent识别的skills目录。Codex用户级目录通常为 `~/.codex/skills/`；其他工具按自身环境安装并重新加载。需要Python 3运行检查，资料读取和联网能力由宿主提供。
+本页 ZIP 为 WorkBuddy 完整安装包。Codex 用户可使用仓库源码完整目录，展示字段由 `agents/openai.yaml` 提供。
+
+下载[完整技能包 v3.5.6](../../dist/ai-marketing-value-scenario-expert-v3.5.6.zip)，将解压后的 `ai-marketing-value-scenario-expert` 完整目录放入当前Agent识别的skills目录。Codex用户级目录通常为 `~/.codex/skills/`；其他工具按自身环境安装并重新加载。需要Python 3运行检查，资料读取和联网能力由宿主提供。
 
 升级先备份，再完整替换同名目录。若已安装旧名称 `1-chang-jing-dong-cha-zhuan-jia-skill`，先备份并停用旧目录，避免重复启用。[SHA256SUMS](../../dist/SHA256SUMS)用于核对下载包。
 
@@ -75,3 +81,5 @@ python3 scripts/validate_report.py /absolute/path/report.html --brand "本次品
 结构检查不证明商业判断正确，关键主张仍需核对原始来源。
 
 </details>
+
+安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](../../guides/workbuddy-installation.md)处理。

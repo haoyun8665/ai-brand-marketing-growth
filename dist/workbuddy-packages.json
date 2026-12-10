@@ -1,0 +1,72 @@
+[
+  {
+    "step": "01",
+    "id": "ai-marketing-value-scenario-expert",
+    "title": "Step 01 - AI营销价值场景专家",
+    "description": "AI营销价值场景专家：找准客户为什么买，输出品牌价值场景卡。",
+    "version": "3.5.6",
+    "archive": "ai-marketing-value-scenario-expert-v3.5.6.zip",
+    "files": 12,
+    "sha256": "3e89b431b7410baa72e5c0555b76df8a1546342bc03cf709c705aef7c17a9cf4"
+  },
+  {
+    "step": "02",
+    "id": "geo-intent-discovery",
+    "title": "Step 02 - AI营销意图洞察专家",
+    "description": "AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。",
+    "version": "1.0.2",
+    "archive": "geo-intent-discovery-v1.0.2.zip",
+    "files": 16,
+    "sha256": "b003a98a0cd02357bb787315ad5c8aafc8e1bca048a7c2d849c803c44a0cbf05"
+  },
+  {
+    "step": "03",
+    "id": "brandchecker",
+    "title": "Step 03 - AI营销平台监测专家",
+    "description": "AI营销平台监测专家：采集四个AI平台的回答与引用，正式检测按积分结算。",
+    "version": "0.1.13-series.1",
+    "archive": "brandchecker-v0.1.13-series.1.zip",
+    "files": 9,
+    "sha256": "f9c22e2424f4b4632846302d2ae9af3ce80525ae4808d079c04ea34f127613f5"
+  },
+  {
+    "step": "04",
+    "id": "ai-marketing-reputation-evaluation-expert",
+    "title": "Step 04 - AI营销声誉评估专家",
+    "description": "AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。",
+    "version": "2.0.2",
+    "archive": "ai-marketing-reputation-evaluation-expert-v2.0.2.zip",
+    "files": 28,
+    "sha256": "1a72446f4e32be0a258e5c4de8e297a8b2d7f50222b0b4769f5804432a4a851c"
+  },
+  {
+    "step": "05",
+    "id": "official-geo-article",
+    "title": "Step 05 - AI营销内容策划专家",
+    "description": "AI营销内容策划专家：把客户问题和品牌证据，写成可发布的GEO文章。",
+    "version": "1.0.1",
+    "archive": "official-geo-article-v1.0.1.zip",
+    "files": 15,
+    "sha256": "0a72ab26c29ac4072f1c2f467c86076c3d889e47baf57ea871063a728cc13766"
+  },
+  {
+    "step": "06",
+    "id": "ai-marketing-stage-monitor-expert",
+    "title": "Step 06 - AI营销阶段监测专家",
+    "description": "AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。",
+    "version": "1.0.1",
+    "archive": "ai-marketing-stage-monitor-expert-v1.0.1.zip",
+    "files": 14,
+    "sha256": "424dddb13d1e6628b13b434ba1f51bd71285e885ae41f148e5503cc0b360895a"
+  },
+  {
+    "step": "07",
+    "id": "ai-marketing-website-architecture-expert",
+    "title": "Step 07 - AI营销官网架构专家",
+    "description": "AI营销官网架构专家：把品牌资料做成响应式官网，交付网页与AI可读资料。",
+    "version": "3.5.2",
+    "archive": "ai-marketing-website-architecture-expert-v3.5.2.zip",
+    "files": 63,
+    "sha256": "ede2bc545e56cf5776063acea3156d6c865c7e986c4d8f462862f46ce827be8b"
+  }
+]

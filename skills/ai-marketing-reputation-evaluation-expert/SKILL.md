@@ -1,9 +1,9 @@
 ---
 name: ai-marketing-reputation-evaluation-expert
-description: 使用首次AI监测的原题、完整回答和逐次引用评估品牌自然可见度、前三推荐、点名背调、竞品及信源，输出蓝色光感初监HTML。用于AI营销声誉评估、GEO首轮基线和品牌认知缺口分析。
+description: AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。
 metadata:
-  version: "2.0.1"
-  display-name: "AI营销声誉评估专家"
+  version: "2.0.2"
+  display-name: Step 04 - AI营销声誉评估专家
 ---
 
 # AI营销声誉评估专家

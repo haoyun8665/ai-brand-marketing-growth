@@ -1,5 +1,8 @@
 # 05 · AI营销内容策划专家
 
+**安装后显示：Step 05 - AI营销内容策划专家**  
+AI营销内容策划专家：把客户问题和品牌证据，写成可发布的GEO文章。
+
 ![05 AI营销内容策划专家。跨行业官方号 GEO 文章，从同题选型到有据成稿。](assets/cover.png)
 
 **先定客户在查什么，再决定用哪种写法。**
@@ -21,12 +24,13 @@
 在 WorkBuddy 中发送：
 
 ```text
-帮我安装「05 · AI营销内容策划专家」。
-https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/official-geo-article
+帮我安装「AI营销内容策划专家」，安装后名称为「Step 05 - AI营销内容策划专家」。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/official-geo-article-v1.0.1.zip
 
-请阅读技能页 README，完整安装 official-geo-article 技能目录，并运行 scripts/check_installation.py 核对。无法实际完成的检查请明确说明。已有同名旧版本时，先备份，再完整替换，避免重复启用。
-
-安装完成后，请用大白话说明它能做什么、需要我给什么、会交付什么，并给我一段能直接复制改字的示例。安装阶段先做引导，我发起写作任务后再处理主题和选型。
+下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
+运行离线安装自检：python3 -B scripts/check_installation.py。
+安装后重新读取实际文件并核对列表：名称为「Step 05 - AI营销内容策划专家」，说明为「AI营销内容策划专家：把客户问题和品牌证据，写成可发布的GEO文章。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ```
 
 ## 安装后 · 这样开始
@@ -55,7 +59,9 @@ https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/officia
 <details>
 <summary>手动安装、升级与自检</summary>
 
-下载[完整技能包 v1.0.0](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/dist/official-geo-article-v1.0.0.zip)，将解压后的 `official-geo-article` 目录完整放入当前工具识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。安装到其他工具时，以该工具识别的目录和重新加载方式为准。
+本页 ZIP 为 WorkBuddy 完整安装包。Codex 用户可使用仓库源码完整目录，展示字段由 `agents/openai.yaml` 提供。
+
+下载[完整技能包 v1.0.1](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/dist/official-geo-article-v1.0.1.zip)，将解压后的 `official-geo-article` 目录完整放入当前工具识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。安装到其他工具时，以该工具识别的目录和重新加载方式为准。
 
 升级前备份已有目录，再完整替换同名目录。用 [SHA256SUMS](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/dist/SHA256SUMS) 核对下载包。
 
@@ -74,3 +80,5 @@ python3 scripts/check_official_geo.py article.md --profile project.json
 [项目词表](references/project-knowledge.md)说明字段和填法。未经核对的事实、品牌位置、独立信源和行业边界仍需对照[技能验收表](SKILL.md)逐项确认。
 
 </details>
+
+安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](../../guides/workbuddy-installation.md)处理。
