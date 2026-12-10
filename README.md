@@ -10,6 +10,6 @@
 
 打开技能页，即可查看介绍、成品说明，以及可直接复制到 **WorkBuddy** 的安装和使用提示词。
 
-## 成品示例
+## Skill 示例
 
-[星辰汇（智能）科技：查看一张代表卡与完整5卡报告](examples/starlink-scenario-cards/)
+[AI营销价值场景专家：查看整篇缩略图与完整报告](examples/skill-example/)
