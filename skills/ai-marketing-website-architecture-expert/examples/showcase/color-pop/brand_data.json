@@ -1,0 +1,85 @@
+{
+  "brand": {
+    "name": "跃想创意 · 演示",
+    "slogan": "认真创意，放开表达。",
+    "slogan_subtitle": "让品牌的想法，有自己的表情",
+    "description": "用清楚的策略与鲜明的视觉，找到品牌更有辨识度的表达。本页是虚构创意团队的风格演示，不代表真实客户、案例或传播效果。"
+  },
+  "brand_style": "color_pop",
+  "pain_points": [
+    {
+      "title": "信息完整，个性模糊",
+      "description": "让品牌表达从可以识别的主张开始。"
+    },
+    {
+      "title": "颜色很多，重点不明",
+      "description": "用有秩序的拼色与层级突出真正的内容。"
+    }
+  ],
+  "services": [
+    {
+      "id": "creative",
+      "title": "品牌创意",
+      "description": "从品牌问题出发，为一个清楚的想法找到鲜明的表达。",
+      "features": [
+        "创意方向",
+        "品牌语气",
+        "视觉概念"
+      ]
+    },
+    {
+      "id": "content",
+      "title": "内容企划",
+      "description": "围绕受众与传播场景，组织有节奏的图文内容。",
+      "features": [
+        "主题企划",
+        "内容层次",
+        "图文表达"
+      ]
+    },
+    {
+      "id": "campaign",
+      "title": "活动视觉",
+      "description": "把一个概念延展到现场、平面与数字接触点。",
+      "features": [
+        "活动主视觉",
+        "物料延展",
+        "数字界面"
+      ]
+    }
+  ],
+  "solution_steps": [
+    {
+      "number": "01",
+      "title": "找到问题",
+      "description": "明确品牌与受众需要。"
+    },
+    {
+      "number": "02",
+      "title": "打开想法",
+      "description": "比较有依据的创意方向。"
+    },
+    {
+      "number": "03",
+      "title": "做成表达",
+      "description": "在真实内容里打磨设计。"
+    }
+  ],
+  "advantages": [
+    {
+      "title": "表达鲜明",
+      "description": "让视觉选择有清楚的方向。"
+    },
+    {
+      "title": "想法有依据",
+      "description": "把创意放回品牌与受众的语境。"
+    }
+  ],
+  "packages": [],
+  "cases": [],
+  "contact": {
+    "company": "跃想创意（虚构演示）",
+    "phone": "010-0000-0000",
+    "address": "地址为演示，待企业提供真实资料"
+  }
+}

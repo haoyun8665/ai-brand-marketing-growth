@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "构形文化 · 演示",
+  "description": "让一个清楚的想法，成为可以参与、讨论和记住的现场。本页是虚构文化机构的风格演示，不代表真实展览、客户或活动记录。",
+  "url": "",
+  "telephone": "010-0000-0000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "地址为演示，待企业提供真实资料"
+  },
+  "slogan": "把想法，带到现场。"
+}

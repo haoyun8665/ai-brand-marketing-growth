@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "澄境设计 · 演示",
+  "description": "我们将品牌、网站与数字体验组织成清楚而连贯的表达。这是虚构设计团队的风格演示，服务内容和界面仅供体验。",
+  "url": "",
+  "telephone": "010-0000-0000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "地址为演示，待企业提供真实资料"
+  },
+  "slogan": "把复杂的事，做得轻盈一点。"
+}

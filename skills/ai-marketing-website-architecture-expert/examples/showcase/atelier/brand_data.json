@@ -1,0 +1,85 @@
+{
+  "brand": {
+    "name": "泊序旅居 · 演示",
+    "slogan": "慢下来，住进生活里。",
+    "slogan_subtitle": "精品旅居与目的地体验",
+    "description": "在城市与日常之间，为短暂停留寻找从容的节奏。本页是虚构旅居品牌的风格演示，不对应真实住宿产品、房价或服务承诺。"
+  },
+  "brand_style": "atelier",
+  "pain_points": [
+    {
+      "title": "选择太多，难以决定",
+      "description": "从真实的停留需求出发，理解空间与体验的区别。"
+    },
+    {
+      "title": "行程紧，感受很少",
+      "description": "将旅途节奏留给真正想了解的目的地。"
+    }
+  ],
+  "services": [
+    {
+      "id": "stay",
+      "title": "短住体验",
+      "description": "从空间、氛围与停留需求出发，了解适合自己的旅居方式。",
+      "features": [
+        "停留场景梳理",
+        "空间偏好了解",
+        "入住信息沟通"
+      ]
+    },
+    {
+      "id": "destination",
+      "title": "目的地漫游",
+      "description": "将目的地的街巷、文化与日常安排成可慢慢了解的阅读线索。",
+      "features": [
+        "目的地内容整理",
+        "日常路线了解",
+        "体验信息咨询"
+      ]
+    },
+    {
+      "id": "concierge",
+      "title": "旅居咨询",
+      "description": "以清楚的信息和自然的沟通，让下一次停留有更具体的准备。",
+      "features": [
+        "需求沟通",
+        "服务范围说明",
+        "行程信息核对"
+      ]
+    }
+  ],
+  "solution_steps": [
+    {
+      "number": "01",
+      "title": "理解停留",
+      "description": "了解时间安排与生活偏好。"
+    },
+    {
+      "number": "02",
+      "title": "选择节奏",
+      "description": "梳理空间与目的地的期待。"
+    },
+    {
+      "number": "03",
+      "title": "准备出发",
+      "description": "核对信息与服务范围。"
+    }
+  ],
+  "advantages": [
+    {
+      "title": "以日常为尺度",
+      "description": "关注停留期间真实的生活需要。"
+    },
+    {
+      "title": "把信息说清楚",
+      "description": "通过清楚的介绍支持从容选择。"
+    }
+  ],
+  "packages": [],
+  "cases": [],
+  "contact": {
+    "company": "泊序旅居（虚构演示）",
+    "phone": "010-0000-0000",
+    "address": "地址为演示，待企业提供真实资料"
+  }
+}

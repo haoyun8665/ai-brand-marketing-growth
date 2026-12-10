@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "循序品牌咨询 · 演示",
+  "description": "这是一家虚构咨询企业的设计演示。以品牌信息梳理、内容表达与服务证据整理，帮助访客理解企业的业务与合作方式。页面不代表真实企业、客户或经营成果。",
+  "slogan": "让企业的专业能力，被清楚理解",
+  "legalName": "循序品牌咨询（虚构演示）",
+  "telephone": "01000000000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "地址为演示，待企业提供真实资料"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "核心服务",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "品牌信息梳理",
+          "description": "围绕企业当前的业务与受众，梳理可用于官网的品牌介绍、服务说明和常见问题。"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "内容表达设计",
+          "description": "根据企业资料规划内容层次，让不同阶段的访客找到适合自己的阅读入口。"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "服务证据整理",
+          "description": "将已有案例与资质整理为可读、可核对的记录。未提供的事实留待企业补充。"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "几何空间 · 演示",
+  "description": "从场地、尺度与材料出发，思考空间怎样回应人的日常。这是虚构建筑团队的设计演示；建筑图为 AI 生成概念，非真实建成项目。",
+  "url": "",
+  "telephone": "010-0000-0000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "地址为演示，待企业提供真实资料"
+  },
+  "slogan": "空间有序，日常有光。"
+}

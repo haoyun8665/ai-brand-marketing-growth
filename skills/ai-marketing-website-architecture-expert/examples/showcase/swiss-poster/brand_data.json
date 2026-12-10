@@ -1,0 +1,85 @@
+{
+  "brand": {
+    "name": "构形文化 · 演示",
+    "slogan": "把想法，带到现场。",
+    "slogan_subtitle": "展览策划 · 品牌活动 · 视觉传播",
+    "description": "让一个清楚的想法，成为可以参与、讨论和记住的现场。本页是虚构文化机构的风格演示，不代表真实展览、客户或活动记录。"
+  },
+  "brand_style": "swiss_poster",
+  "pain_points": [
+    {
+      "title": "主题有了，表达不清",
+      "description": "为复杂内容找到清楚的主张与观看路径。"
+    },
+    {
+      "title": "活动热闹，重点分散",
+      "description": "让视觉、内容与参与体验围绕同一主题。"
+    }
+  ],
+  "services": [
+    {
+      "id": "exhibition",
+      "title": "展览策划",
+      "description": "从主题与观看路径出发，将内容组织成可被理解的展览叙事。",
+      "features": [
+        "主题梳理",
+        "观看路径规划",
+        "内容编排"
+      ]
+    },
+    {
+      "id": "event",
+      "title": "品牌活动",
+      "description": "围绕品牌信息与参与者体验，建立具体的活动表达。",
+      "features": [
+        "活动概念",
+        "参与动线",
+        "现场表达"
+      ]
+    },
+    {
+      "id": "visual",
+      "title": "视觉传播",
+      "description": "将主题转化为清楚有力的平面与数字传播材料。",
+      "features": [
+        "字体与版式",
+        "图文系统",
+        "传播物料"
+      ]
+    }
+  ],
+  "solution_steps": [
+    {
+      "number": "01",
+      "title": "提出问题",
+      "description": "明确主题、观众与内容边界。"
+    },
+    {
+      "number": "02",
+      "title": "形成叙事",
+      "description": "组织观看顺序和视觉表达。"
+    },
+    {
+      "number": "03",
+      "title": "落到现场",
+      "description": "对照真实内容调整每个接触点。"
+    }
+  ],
+  "advantages": [
+    {
+      "title": "主题先于形式",
+      "description": "让每个视觉选择服务于内容。"
+    },
+    {
+      "title": "从文字到现场",
+      "description": "把内容、视觉与参与路径连在一起。"
+    }
+  ],
+  "packages": [],
+  "cases": [],
+  "contact": {
+    "company": "构形文化（虚构演示）",
+    "phone": "010-0000-0000",
+    "address": "地址为演示，待企业提供真实资料"
+  }
+}

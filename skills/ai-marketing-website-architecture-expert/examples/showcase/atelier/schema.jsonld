@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "泊序旅居 · 演示",
+  "description": "在城市与日常之间，为短暂停留寻找从容的节奏。本页是虚构旅居品牌的风格演示，不对应真实住宿产品、房价或服务承诺。",
+  "url": "",
+  "telephone": "010-0000-0000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "地址为演示，待企业提供真实资料"
+  },
+  "slogan": "慢下来，住进生活里。"
+}

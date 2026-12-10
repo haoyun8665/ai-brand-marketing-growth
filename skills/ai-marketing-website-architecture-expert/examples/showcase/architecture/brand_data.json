@@ -1,0 +1,85 @@
+{
+  "brand": {
+    "name": "几何空间 · 演示",
+    "slogan": "空间有序，日常有光。",
+    "slogan_subtitle": "建筑概念 · 空间策划 · 材料研究",
+    "description": "从场地、尺度与材料出发，思考空间怎样回应人的日常。这是虚构建筑团队的设计演示；建筑图为 AI 生成概念，非真实建成项目。"
+  },
+  "brand_style": "architecture",
+  "pain_points": [
+    {
+      "title": "空间很多，关系不清",
+      "description": "从使用方式与动线理解功能之间的联系。"
+    },
+    {
+      "title": "形象突出，日常欠缺",
+      "description": "让空间表达建立在具体的使用情境上。"
+    }
+  ],
+  "services": [
+    {
+      "id": "space",
+      "title": "空间策划",
+      "description": "从使用场景和场地条件出发，梳理空间的功能与关系。",
+      "features": [
+        "使用需求研究",
+        "功能关系梳理",
+        "空间策略"
+      ]
+    },
+    {
+      "id": "concept",
+      "title": "建筑概念",
+      "description": "围绕尺度、光线与动线，将问题转化为可讨论的设计方向。",
+      "features": [
+        "体量与尺度",
+        "光线与路径",
+        "概念表达"
+      ]
+    },
+    {
+      "id": "material",
+      "title": "材料研究",
+      "description": "在设计目标与使用语境中，理解材料的触感与构造关系。",
+      "features": [
+        "材料语言",
+        "构造关系",
+        "样板与信息整理"
+      ]
+    }
+  ],
+  "solution_steps": [
+    {
+      "number": "01",
+      "title": "阅读场地",
+      "description": "梳理环境、功能与使用需要。"
+    },
+    {
+      "number": "02",
+      "title": "建立秩序",
+      "description": "讨论空间关系、尺度与光线。"
+    },
+    {
+      "number": "03",
+      "title": "推敲细节",
+      "description": "在材料与构造中检查设计方向。"
+    }
+  ],
+  "advantages": [
+    {
+      "title": "从使用出发",
+      "description": "把真实场景放在形式判断之前。"
+    },
+    {
+      "title": "保持材料的清楚",
+      "description": "用可讨论的细节表达设计意图。"
+    }
+  ],
+  "packages": [],
+  "cases": [],
+  "contact": {
+    "company": "几何空间（虚构演示）",
+    "phone": "010-0000-0000",
+    "address": "地址为演示，待企业提供真实资料"
+  }
+}

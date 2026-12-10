@@ -1,0 +1,392 @@
+/* Apple-inspired glass: an opt-in visual system, not an Apple affiliation.
+   All selectors are isolated to this template. Opaque surfaces are the baseline;
+   transparent, blurred materials are progressively enhanced below. */
+body[data-template="apple_glass"] {
+  --content-width: 1160px;
+  --gutter: clamp(22px, 4.5vw, 64px);
+  --section-space: clamp(72px, 8vw, 112px);
+  --radius: 24px;
+  --glass-ink: #182238;
+  --glass-muted: #536177;
+  --glass-blue: var(--primary-color);
+  --glass-blue-hover: var(--glass-blue);
+  --glass-line: rgba(76, 99, 132, .15);
+  --glass-highlight: rgba(255, 255, 255, .94);
+  --glass-solid: #f7f9fd;
+  --glass-panel: #ffffff;
+  --glass-soft: #edf3fc;
+  --glass-font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+  font-family: var(--glass-font);
+  color: var(--glass-ink);
+  background: #f5f7fb;
+  background-image: radial-gradient(ellipse 80% 620px at 50% 440px, #e1eafc 0%, transparent 78%);
+  line-height: 1.75;
+}
+body[data-template="apple_glass"] h1,
+body[data-template="apple_glass"] h2,
+body[data-template="apple_glass"] h3,
+body[data-template="apple_glass"] h4 { font-family: var(--glass-font); letter-spacing: -.035em; }
+body[data-template="apple_glass"] :is(a, button, summary, input, textarea, select, [tabindex]):focus-visible { outline: 3px solid var(--glass-blue); outline-offset: 5px; }
+body[data-template="apple_glass"] ::selection { background: #cce1ff; color: #17335d; }
+
+/* The floating navigation has its own light material, separate from the page. */
+body[data-template="apple_glass"] .navbar {
+  top: 16px;
+  width: min(calc(100% - 48px), 1200px);
+  margin: 16px auto 0;
+  border: 1px solid var(--glass-highlight);
+  border-radius: 999px;
+  background: #f6f8fc;
+  box-shadow: 0 8px 30px rgba(38, 65, 103, .07), inset 0 1px 0 #fff;
+}
+body[data-template="apple_glass"] .nav-content { min-height: 66px; width: calc(100% - 40px); gap: 24px; }
+body[data-template="apple_glass"] .logo { font-size: 19px; font-weight: 650; letter-spacing: -.025em; max-width: 340px; }
+body[data-template="apple_glass"] .logo-mark { color: var(--glass-blue); }
+body[data-template="apple_glass"] .logo-text .en { color: var(--glass-muted); }
+body[data-template="apple_glass"] .nav-links { gap: 6px 20px; }
+body[data-template="apple_glass"] .nav-links a { color: #354259; font-size: 14px; font-weight: 500; }
+body[data-template="apple_glass"] .nav-links a[aria-current="location"] { color: var(--glass-blue); text-decoration: none; }
+body[data-template="apple_glass"] .nav-links a.nav-cta { min-height: 44px; border-radius: 999px; padding: 9px 19px; color: var(--on-primary); background: var(--glass-blue); box-shadow: 0 3px 8px rgba(0, 100, 212, .12); }
+body[data-template="apple_glass"] .menu-toggle,
+body[data-template="apple_glass"] .nav-toggle { border-color: var(--glass-line); background: #fff; border-radius: 50%; }
+
+/* A compact, centered statement opens into a useful service workspace. */
+body[data-template="apple_glass"] .hero { position: relative; overflow: clip; padding-block: clamp(48px, 6vw, 78px) 14px; }
+body[data-template="apple_glass"] .hero-layout { grid-template-columns: 1fr; gap: 32px; }
+body[data-template="apple_glass"] .hero-content { position: relative; z-index: 1; width: min(100%, 850px); margin-inline: auto; padding: 0; text-align: center; }
+body[data-template="apple_glass"] .hero-eyebrow { display: inline-flex; align-items: center; justify-content: center; gap: 9px; max-width: 100%; margin-bottom: 21px; padding: 6px 13px; border: 1px solid #dce5f1; border-radius: 999px; background: #fff; color: #4f607b; font-size: 13px; font-weight: 500; line-height: 1.6; }
+body[data-template="apple_glass"] .hero-eyebrow::before { content: ""; width: 6px; height: 6px; flex: 0 0 6px; border-radius: 50%; background: #1975df; box-shadow: 0 0 0 3px #e6f0ff; }
+body[data-template="apple_glass"] .hero h1 { max-width: 16em; margin-inline: auto; color: #14223a; font-size: clamp(39px, 4.8vw, 65px); line-height: 1.2; font-weight: 650; letter-spacing: -.025em; }
+body[data-template="apple_glass"] .hero h1 .slogan-line + .slogan-line { color: #3768bb; }
+body[data-template="apple_glass"] .hero h1 em { color: #3768bb; }
+body[data-template="apple_glass"] .slogan-subtitle { margin-top: 20px; color: #35455f; font-size: clamp(19px, 2vw, 24px); font-weight: 450; line-height: 1.6; }
+body[data-template="apple_glass"] .hero .description,
+body[data-template="apple_glass"] .hero-desc { max-width: 650px; margin: 16px auto 0; color: var(--glass-muted); font-size: 16px; line-height: 1.85; }
+body[data-template="apple_glass"] .hero-actions,
+body[data-template="apple_glass"] .hero-btns { justify-content: center; gap: 14px 24px; margin-top: 26px; }
+body[data-template="apple_glass"] :is(.hero-cta, .contact-btn, .package-btn, .btn-primary, .btn-secondary) { min-height: 48px; padding: 12px 25px; border-radius: 999px; background: var(--glass-blue); color: var(--on-primary); border: 1px solid var(--glass-blue); font-weight: 500; box-shadow: 0 4px 10px rgba(0, 100, 212, .10); }
+body[data-template="apple_glass"] :is(.hero-link, .btn-secondary) { color: var(--glass-blue); text-decoration: none; font-size: 16px; gap: 8px; }
+body[data-template="apple_glass"] .btn-secondary { border-color: #d6e1f1; background: #fff; box-shadow: none; }
+body[data-template="apple_glass"] .hero-aside { width: 100%; max-width: 1000px; margin-inline: auto; display: block; padding: 0; }
+body[data-template="apple_glass"] .glass-scene { position: relative; isolation: isolate; padding: 32px 24px 38px; }
+body[data-template="apple_glass"] .glass-color-field { position: absolute; z-index: -1; inset: -12% -8% -4%; pointer-events: none; background: radial-gradient(ellipse 45% 65% at 15% 61%, rgba(68, 190, 242, .88), transparent 78%), radial-gradient(ellipse 45% 65% at 86% 46%, rgba(139, 116, 235, .78), transparent 78%), radial-gradient(ellipse 48% 56% at 49% 94%, rgba(91, 159, 245, .62), transparent 80%); filter: blur(16px); }
+body[data-template="apple_glass"] .glass-scene::after { position: absolute; content: ""; z-index: -1; inset: auto 12% 20px; height: 25px; border-radius: 50%; background: rgba(67, 94, 136, .15); filter: blur(18px); }
+body[data-template="apple_glass"] .glass-window { position: relative; overflow: hidden; width: 100%; border: 1px solid rgba(255, 255, 255, .95); border-radius: 23px; background: #eef3fb; box-shadow: 0 24px 65px -30px rgba(40, 70, 120, .35), 0 2px 8px rgba(255, 255, 255, .65), inset 0 1px 1px #fff; }
+body[data-template="apple_glass"] .glass-toolbar { min-height: 53px; display: flex; align-items: center; gap: 8px; padding: 12px 20px; border-bottom: 1px solid rgba(111, 137, 171, .13); color: #5c6b82; background: rgba(255, 255, 255, .22); font-size: 14px; line-height: 1.5; }
+body[data-template="apple_glass"] .glass-window-dots { display: flex; align-items: center; gap: 6px; margin-right: 14px; }
+body[data-template="apple_glass"] .glass-toolbar .decorative-dot { width: 9px; height: 9px; flex: 0 0 9px; border: 1px solid rgba(54, 67, 93, .10); border-radius: 50%; background: #ffadad; }
+body[data-template="apple_glass"] .glass-toolbar .decorative-dot:nth-child(2) { background: #f2d28c; }
+body[data-template="apple_glass"] .glass-toolbar .decorative-dot:nth-child(3) { background: #9ed7b3; }
+body[data-template="apple_glass"] .glass-toolbar-label { margin-left: auto; color: #5f7088; }
+body[data-template="apple_glass"] .glass-workspace { display: grid; grid-template-columns: minmax(170px, .26fr) minmax(0, 1fr); min-height: 330px; }
+body[data-template="apple_glass"] .glass-sidebar { padding: 27px 15px; border-right: 1px solid rgba(111, 137, 171, .13); background: rgba(228, 236, 248, .30); }
+body[data-template="apple_glass"] .glass-sidebar > p { padding: 0 12px; margin-bottom: 13px; color: #5b6c85; font-size: 14px; font-weight: 500; }
+body[data-template="apple_glass"] .glass-sidebar nav { display: grid; gap: 6px; }
+body[data-template="apple_glass"] .glass-nav-link { display: flex; align-items: center; gap: 9px; min-height: 44px; padding: 10px 12px; border: 1px solid transparent; border-radius: 10px; color: #405575; text-decoration: none; line-height: 1.55; font-size: 14px; }
+body[data-template="apple_glass"] .glass-nav-link + .glass-nav-link { margin-top: 5px; }
+body[data-template="apple_glass"] .glass-nav-link:first-of-type { color: #145fb8; border-color: rgba(255, 255, 255, .9); background: #edf4ff; box-shadow: 0 2px 5px rgba(71, 111, 172, .04); }
+body[data-template="apple_glass"] .glass-nav-link .glass-symbol { flex: 0 0 25px; width: 25px; height: 25px; border-radius: 7px; background: #edf4ff; font-size: 11px; }
+body[data-template="apple_glass"] .glass-nav-link > span:last-child { margin-left: auto; color: #647c9d; }
+body[data-template="apple_glass"] .glass-nav-contact { display: flex; align-items: center; min-height: 44px; padding: 12px 12px 0; margin-top: 19px; border-top: 1px solid #cfdced; color: #486181; text-decoration: none; font-size: 14px; }
+body[data-template="apple_glass"] .glass-main { min-width: 0; padding: 25px 28px 28px; background: rgba(255, 255, 255, .23); }
+body[data-template="apple_glass"] .glass-kicker { color: #536882; font-size: 14px; line-height: 1.5; }
+body[data-template="apple_glass"] .glass-main > h2 { margin: 5px 0 18px; color: #20314d; font-size: 23px; line-height: 1.4; font-weight: 600; letter-spacing: -.025em; }
+body[data-template="apple_glass"] .glass-feature { padding: 19px 21px; border: 1px solid #fff; border-radius: 16px; background: #fff; box-shadow: 0 3px 12px rgba(49, 88, 142, .05); }
+body[data-template="apple_glass"] .glass-feature-top { display: flex; align-items: center; gap: 13px; }
+body[data-template="apple_glass"] .glass-symbol { display: grid; place-items: center; flex: 0 0 37px; width: 37px; height: 37px; border: 1px solid #d8e9fc; border-radius: 10px; background: #e6f1ff; color: #2879d5; font-size: 18px; line-height: 1; }
+body[data-template="apple_glass"] .glass-symbol svg { width: 19px; height: 19px; }
+body[data-template="apple_glass"] .glass-feature h3 { color: #253854; font-size: 17px; font-weight: 600; line-height: 1.5; }
+body[data-template="apple_glass"] .glass-feature p { margin-top: 10px; color: #536782; font-size: 14px; line-height: 1.75; }
+body[data-template="apple_glass"] .glass-feature ul { display: flex; flex-wrap: wrap; gap: 6px 14px; list-style: none; margin: 12px 0 0; padding: 0; }
+body[data-template="apple_glass"] .glass-feature li { color: #536b89; font-size: 14px; line-height: 1.6; }
+body[data-template="apple_glass"] .glass-feature li::before { content: "✓"; margin-right: 6px; color: #2c78ca; }
+body[data-template="apple_glass"] .glass-feature .hero-link { min-height: 44px; margin-top: 10px; font-size: 14px; }
+body[data-template="apple_glass"] .glass-small-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 13px; }
+body[data-template="apple_glass"] .glass-small-card { display: grid; gap: 5px; min-width: 0; padding: 16px 18px; border: 1px solid #fff; border-radius: 15px; background: #f9fbff; text-decoration: none; color: #5b6c83; font-size: 14px; line-height: 1.65; }
+body[data-template="apple_glass"] .glass-small-title { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: #2a3b56; font-size: 15px; line-height: 1.6; font-weight: 600; }
+body[data-template="apple_glass"] .glass-small-title > span { color: #6682a6; }
+body[data-template="apple_glass"] .glass-small-card h3 { color: #2a3b56; font-size: 15px; line-height: 1.6; font-weight: 600; }
+body[data-template="apple_glass"] .glass-small-card p,
+body[data-template="apple_glass"] .glass-small-card li { margin-top: 6px; color: #5b6c83; font-size: 14px; line-height: 1.65; }
+body[data-template="apple_glass"] .glass-small-card ul { padding-left: 1.2em; margin: 7px 0 0; }
+body[data-template="apple_glass"] .hero-stats { justify-content: center; max-width: 960px; margin: 0 auto; padding: 24px 0 28px; border-top: 0; }
+body[data-template="apple_glass"] .stat-item { text-align: center; border-color: #dce5ef; padding-inline: 24px; }
+body[data-template="apple_glass"] .stat-item:first-child { padding-left: 24px; }
+body[data-template="apple_glass"] .stat-number { color: #243957; font-weight: 600; font-size: 29px; letter-spacing: -.04em; }
+body[data-template="apple_glass"] .stat-label { color: #66758a; font-size: 14px; }
+
+/* The materials continue through the whole site, with a deliberately calm
+   rhythm: inset problem cards, a service stage, then an unboxed process. */
+body[data-template="apple_glass"] :is(.section-alt, .bg-soft, .bg-cream, .packages) { background: #eef3fa; }
+body[data-template="apple_glass"] .section-layout { grid-template-columns: 1fr; gap: 36px; }
+body[data-template="apple_glass"] .section-title,
+body[data-template="apple_glass"] .section-header { margin-bottom: 36px; text-align: center; }
+body[data-template="apple_glass"] .section-layout > .section-title { margin-bottom: 0; }
+body[data-template="apple_glass"] .section-layout > .section-title h2 { max-width: none; }
+body[data-template="apple_glass"] :is(.section-title h2, h2.section-title, .section-header h2) { color: #1b2b45; font-size: clamp(30px, 3.3vw, 43px); font-weight: 600; letter-spacing: -.025em; line-height: 1.3; }
+body[data-template="apple_glass"] .section-title > p,
+body[data-template="apple_glass"] .section-desc { max-width: 660px; margin: 14px auto 0; color: var(--glass-muted); font-size: 16px; }
+body[data-template="apple_glass"] .section-eyebrow { color: #3769a4; }
+body[data-template="apple_glass"] .pain-grid,
+body[data-template="apple_glass"] .advantage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+body[data-template="apple_glass"] .pain-card,
+body[data-template="apple_glass"] .advantage-item { position: relative; padding: 30px 32px 32px; border: 1px solid #fff; border-radius: 23px; background: #f8faff; box-shadow: 0 7px 22px -16px rgba(54, 89, 139, .16), inset 0 1px 0 #fff; }
+body[data-template="apple_glass"] .pain-grid > .pain-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+body[data-template="apple_glass"] .pain-card h3,
+body[data-template="apple_glass"] .advantage-item h3 { color: #273955; font-size: 21px; font-weight: 600; }
+body[data-template="apple_glass"] .pain-card p,
+body[data-template="apple_glass"] .advantage-item p { max-width: 66ch; margin-top: 12px; color: var(--glass-muted); font-size: 16px; }
+body[data-template="apple_glass"] .pain-icon,
+body[data-template="apple_glass"] .advantage-icon { display: grid; place-items: center; width: 42px; height: 42px; margin-bottom: 22px; border: 1px solid #dbe8fb; border-radius: 12px; color: #367ac5; background: #e8f0fc; }
+body[data-template="apple_glass"] .pain-icon:empty,
+body[data-template="apple_glass"] .advantage-icon:empty { display: none; }
+body[data-template="apple_glass"] .service-tabs,
+body[data-template="apple_glass"] .faq-tabs { width: fit-content; max-width: 100%; margin: 0 auto 30px; padding: 5px; gap: 5px; border: 1px solid #e1e8f2; border-radius: 999px; background: #eaf0f8; }
+body[data-template="apple_glass"] .tab-btn,
+body[data-template="apple_glass"] .faq-tab { min-height: 44px; padding: 10px 23px; border: 1px solid transparent; border-radius: 999px; color: #53657f; background: transparent; font-size: 15px; font-weight: 500; }
+body[data-template="apple_glass"] .tab-btn.active,
+body[data-template="apple_glass"] .tab-btn[aria-selected="true"],
+body[data-template="apple_glass"] .faq-tab.active,
+body[data-template="apple_glass"] .faq-tab[aria-selected="true"] { color: #0b5ebd; border-color: #fff; background: #fff; box-shadow: 0 2px 7px rgba(51, 82, 128, .10); }
+body[data-template="apple_glass"] .service-detail { padding: clamp(27px, 4vw, 50px); gap: 45px; border: 1px solid #fff; border-radius: 28px; background: #eef3fc; box-shadow: 0 10px 28px -20px rgba(53, 82, 132, .18); }
+body[data-template="apple_glass"] .service-info h3 { color: #243854; font-size: clamp(25px, 2.5vw, 33px); font-weight: 600; }
+body[data-template="apple_glass"] .service-info > p { color: var(--glass-muted); }
+body[data-template="apple_glass"] .service-list li { border-top-color: #d9e3f0; color: #3e526e; }
+body[data-template="apple_glass"] .service-list li::before { color: var(--glass-blue); }
+body[data-template="apple_glass"] .service-visual:not(:has(img)) { padding: 30px; border: 1px solid #fff; border-radius: 19px; background: #fff; box-shadow: 0 9px 24px -18px rgba(60, 91, 141, .18); }
+body[data-template="apple_glass"] .service-visual h4 { color: #2c4565; }
+body[data-template="apple_glass"] .service-visual p,
+body[data-template="apple_glass"] .service-visual li { color: var(--glass-muted); }
+body[data-template="apple_glass"] .service-summary .summary-label { color: #5b7291; font-size: 14px; }
+body[data-template="apple_glass"] .service-visual ul { font-size: 16px; line-height: 1.8; }
+body[data-template="apple_glass"] .service-media-wrap { border: 1px solid #fff; border-radius: 19px; }
+body[data-template="apple_glass"] .solution-steps { gap: 35px; }
+body[data-template="apple_glass"] .step-card { position: relative; padding: 0 0 0 0; border: 0; }
+body[data-template="apple_glass"] .step-card:not(:last-child)::after { content: ""; position: absolute; inset: 22px -18px auto 65px; height: 1px; background: linear-gradient(90deg, #c5d6ed, #dee7f4); }
+body[data-template="apple_glass"] .step-number { display: grid; place-items: center; position: relative; z-index: 1; width: 45px; height: 45px; margin-bottom: 25px; border: 1px solid #fff; border-radius: 50%; color: #3972b5; background: #e0eafa; font-size: 15px; font-weight: 600; }
+body[data-template="apple_glass"] .step-card h3,
+body[data-template="apple_glass"] .step-card h4 { font-size: 21px; font-weight: 600; color: #2c3f5a; }
+body[data-template="apple_glass"] .step-card p { color: var(--glass-muted); font-size: 16px; }
+body[data-template="apple_glass"] .advantage-item { background: #edf3fb; }
+body[data-template="apple_glass"] .package-grid { gap: 22px; }
+body[data-template="apple_glass"] .package-card { padding: 35px 31px; border-color: #fff; border-radius: 25px; background: #f9fbff; box-shadow: 0 12px 28px -23px rgba(50, 81, 128, .22); }
+body[data-template="apple_glass"] .package-card.featured { border: 1px solid #93bcf1; background: #fff; box-shadow: 0 15px 38px -20px rgba(24, 91, 173, .22), inset 0 0 0 3px #f0f6ff; }
+body[data-template="apple_glass"] .package-card h3 { color: #213955; font-size: 25px; font-weight: 600; }
+body[data-template="apple_glass"] .package-badge { padding: 4px 11px; border-radius: 999px; color: #0c5fb7; background: #e6f0ff; font-size: 13px; }
+body[data-template="apple_glass"] .package-card > p,
+body[data-template="apple_glass"] .package-card .sub { color: var(--glass-muted); }
+body[data-template="apple_glass"] .package-features li { color: #445973; border-color: #dfe7f2; font-size: 16px; }
+body[data-template="apple_glass"] .package-features li::before { color: var(--glass-blue); }
+body[data-template="apple_glass"] .package-card:not(.featured) .package-btn { border-color: #cedff4; color: #135ead; background: #edf4ff; box-shadow: none; }
+body[data-template="apple_glass"] .price { color: #243c5e; }
+body[data-template="apple_glass"] .price-from,
+body[data-template="apple_glass"] .price small { color: var(--glass-muted); }
+body[data-template="apple_glass"] .case-card { margin-bottom: 20px; padding: 32px; border: 1px solid #fff; border-radius: 24px; background: #f9fbff; }
+body[data-template="apple_glass"] .case-title { color: #263c58; font-weight: 600; }
+body[data-template="apple_glass"] .case-tag { border-color: #d8e5f6; border-radius: 999px; color: #42678e; background: #edf4fe; }
+body[data-template="apple_glass"] .case-section p { color: var(--glass-muted); }
+body[data-template="apple_glass"] .gallery-item { border-radius: 20px; }
+body[data-template="apple_glass"] .gallery-item figcaption { color: var(--glass-muted); }
+body[data-template="apple_glass"] .faq-item { border-color: #d9e3f0; }
+body[data-template="apple_glass"] .faq-question,
+body[data-template="apple_glass"] .faq-item > summary { color: #2b405b; }
+body[data-template="apple_glass"] .faq-answer,
+body[data-template="apple_glass"] .faq-item > p { color: var(--glass-muted); }
+
+/* The decision point stays light and legible; the CTA carries the contrast. */
+body[data-template="apple_glass"] .contact { position: relative; color: var(--glass-ink); background: #eaf1fb; background-image: radial-gradient(ellipse at 5% 100%, #dae9fa, transparent 65%), radial-gradient(ellipse at 95% 10%, #e6e3fc, transparent 55%); }
+body[data-template="apple_glass"] .contact-grid { gap: 30px; }
+body[data-template="apple_glass"] .contact-info,
+body[data-template="apple_glass"] .contact-info-list { align-content: center; gap: 22px 28px; padding: 12px 0; }
+body[data-template="apple_glass"] .contact-item { padding: 18px 0 0; border-color: #cddbed; }
+body[data-template="apple_glass"] .contact-item h4 { color: #5e6f88; font-size: 14px; }
+body[data-template="apple_glass"] .contact-item p,
+body[data-template="apple_glass"] .contact-item a { color: #2c425f; font-size: 16px; }
+body[data-template="apple_glass"] .contact-cta,
+body[data-template="apple_glass"] .contact-cta-box { align-self: stretch; padding: 32px; border: 1px solid #fff; border-radius: 25px; background: #f8fbff; box-shadow: 0 10px 30px -20px rgba(54, 88, 138, .18); }
+body[data-template="apple_glass"] .contact-cta h3,
+body[data-template="apple_glass"] .contact-cta-box h3 { color: #243955; font-size: clamp(26px, 2.8vw, 34px); font-weight: 600; }
+body[data-template="apple_glass"] .contact .section-title > p,
+body[data-template="apple_glass"] .contact-cta p,
+body[data-template="apple_glass"] .contact-cta-box > p { color: var(--glass-muted); }
+body[data-template="apple_glass"] .contact-btn,
+body[data-template="apple_glass"] .contact-cta-box .btn-primary { color: var(--on-primary); background: var(--glass-blue); border-color: var(--glass-blue); }
+body[data-template="apple_glass"] .footer { background: #f5f7fb; }
+body[data-template="apple_glass"] .footer-brand h3 { color: #2d415c; font-family: var(--glass-font); font-weight: 600; }
+body[data-template="apple_glass"] .footer-brand p,
+body[data-template="apple_glass"] .footer-links,
+body[data-template="apple_glass"] .footer-bottom { color: #617187; }
+body[data-template="apple_glass"] .footer-bottom { border-color: #dce5f0; font-size: 13px; }
+body[data-template="apple_glass"] .mobile-contact { border-top-color: #fff; background: #f4f8fd; box-shadow: 0 -5px 25px rgba(39, 69, 113, .06); }
+body[data-template="apple_glass"] .mobile-contact a { border-color: #d3dfef; border-radius: 999px; color: #385472; background: #fff; }
+body[data-template="apple_glass"] .mobile-contact a.mobile-call { background: var(--glass-blue); border-color: var(--glass-blue); color: var(--on-primary); }
+
+/* Enhanced material: opacity always keeps dark text readable while the color
+   field refracts behind the sidebar, workspace and floating navigation. */
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  body[data-template="apple_glass"] .navbar { background: rgba(250, 252, 255, .74); -webkit-backdrop-filter: blur(22px) saturate(155%); backdrop-filter: blur(22px) saturate(155%); }
+  body[data-template="apple_glass"] .glass-window { background: rgba(244, 249, 255, .46); -webkit-backdrop-filter: blur(28px) saturate(150%); backdrop-filter: blur(28px) saturate(150%); }
+  body[data-template="apple_glass"] .glass-feature { background: rgba(255, 255, 255, .79); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+  body[data-template="apple_glass"] .glass-small-card { background: rgba(255, 255, 255, .58); }
+  body[data-template="apple_glass"] .glass-nav-link:first-of-type { background: rgba(255, 255, 255, .60); }
+  body[data-template="apple_glass"] .pain-card,
+  body[data-template="apple_glass"] .package-card,
+  body[data-template="apple_glass"] .contact-cta,
+  body[data-template="apple_glass"] .contact-cta-box { background: rgba(255, 255, 255, .72); }
+  body[data-template="apple_glass"] .mobile-contact { background: rgba(247, 250, 255, .88); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); }
+}
+
+@media (hover: hover) {
+  body[data-template="apple_glass"] .nav-links a:not(.nav-cta):hover,
+  body[data-template="apple_glass"] .hero-link:hover { color: #0058bb; text-decoration: none; }
+  body[data-template="apple_glass"] :is(.hero-cta, .btn-primary, .contact-btn):hover,
+  body[data-template="apple_glass"] .nav-links a.nav-cta:hover,
+  body[data-template="apple_glass"] .package-card.featured .package-btn:hover { color: var(--on-primary); background: var(--glass-blue-hover); border-color: var(--glass-blue-hover); text-decoration: none; transform: translateY(-1px); box-shadow: 0 5px 13px rgba(0, 100, 212, .18); }
+  body[data-template="apple_glass"] .glass-nav-link:hover { color: #0b5ebd; border-color: #fff; background: #f6faff; }
+  body[data-template="apple_glass"] .glass-small-card:hover { border-color: #c5dbf8; background: rgba(255, 255, 255, .92); }
+  body[data-template="apple_glass"] .tab-btn:not(.active):not([aria-selected="true"]):hover,
+  body[data-template="apple_glass"] .faq-tab:not(.active):hover { border-color: transparent; color: #155eae; background: #f7faff; }
+  body[data-template="apple_glass"] .btn-secondary:hover,
+  body[data-template="apple_glass"] .package-card:not(.featured) .package-btn:hover { color: #0755a9; border-color: #aacaf2; background: #e3efff; }
+}
+@media (max-width: 1100px) and (min-width: 801px) {
+  body[data-template="apple_glass"] .nav-content { gap: 16px; }
+  body[data-template="apple_glass"] .logo { max-width: 260px; }
+  body[data-template="apple_glass"] .nav-links { gap: 4px 13px; }
+  body[data-template="apple_glass"] .nav-links a { font-size: 13px; }
+}
+@media (min-width: 801px) {
+  body[data-template="apple_glass"] .hero { padding-top: 29px; }
+  body[data-template="apple_glass"] .hero-content { width: min(100%, 1080px); }
+  body[data-template="apple_glass"] .hero-layout { gap: 8px; }
+  body[data-template="apple_glass"] .hero-eyebrow { margin-bottom: 13px; padding-block: 4px; }
+  body[data-template="apple_glass"] .hero h1 { max-width: none; font-size: clamp(47px, 4.3vw, 58px); line-height: 1.17; }
+  body[data-template="apple_glass"] .hero h1 .slogan-line { display: inline; }
+  body[data-template="apple_glass"] .slogan-subtitle { margin-top: 10px; font-size: 20px; line-height: 1.5; }
+  body[data-template="apple_glass"] .hero .description,
+  body[data-template="apple_glass"] .hero-desc { max-width: 1000px; margin-top: 9px; font-size: 15px; line-height: 1.75; }
+  body[data-template="apple_glass"] .hero-actions,
+  body[data-template="apple_glass"] .hero-btns { margin-top: 17px; }
+  body[data-template="apple_glass"] .hero-cta { min-height: 44px; padding-block: 10px; }
+  body[data-template="apple_glass"] .glass-scene { padding: 12px 24px 29px; }
+  body[data-template="apple_glass"] .glass-toolbar { min-height: 46px; padding-block: 9px; }
+  body[data-template="apple_glass"] .glass-sidebar { padding-top: 23px; }
+  body[data-template="apple_glass"] .glass-main { padding: 20px 24px 23px; }
+  body[data-template="apple_glass"] .glass-main > h2 { font-size: 22px; margin-bottom: 13px; }
+  body[data-template="apple_glass"] .glass-feature { padding: 17px 20px; }
+  body[data-template="apple_glass"] .glass-feature .hero-link { min-height: 31px; margin-top: 7px; }
+  body[data-template="apple_glass"] .glass-small-card { padding: 13px 17px; }
+}
+@media (max-width: 800px) {
+  body[data-template="apple_glass"] { --gutter: 20px; --section-space: 64px; }
+  body[data-template="apple_glass"] .navbar { top: 10px; width: calc(100% - 24px); margin-top: 10px; border-radius: 26px; }
+  body[data-template="apple_glass"] .nav-content { min-height: 60px; width: calc(100% - 30px); gap: 0; }
+  body[data-template="apple_glass"] .logo { max-width: calc(100% - 65px); padding-block: 10px; font-size: 18px; }
+  body[data-template="apple_glass"] .nav-links { gap: 0; padding: 6px 2px 13px; }
+  body[data-template="apple_glass"] .nav-links a { font-size: 15px; padding-block: 12px; padding-inline: 8px; }
+  body[data-template="apple_glass"] .nav-links a.nav-cta { min-height: 44px; }
+  body[data-template="apple_glass"] .hero { padding-top: 41px; padding-bottom: 4px; }
+  body[data-template="apple_glass"] .hero-layout { grid-template-columns: 1fr; gap: 19px; }
+  body[data-template="apple_glass"] .hero-eyebrow { margin-bottom: 19px; font-size: 13px; }
+  body[data-template="apple_glass"] .hero h1 { max-width: 14em; font-size: clamp(32px, 7.3vw, 48px); line-height: 1.25; letter-spacing: -.025em; }
+  body[data-template="apple_glass"] .slogan-subtitle { margin-top: 16px; font-size: 19px; }
+  body[data-template="apple_glass"] .hero .description,
+  body[data-template="apple_glass"] .hero-desc { margin-top: 15px; font-size: 16px; line-height: 1.8; }
+  body[data-template="apple_glass"] .hero-actions,
+  body[data-template="apple_glass"] .hero-btns { gap: 10px 19px; margin-top: 23px; }
+  body[data-template="apple_glass"] .hero-aside { padding-block: 0; }
+  body[data-template="apple_glass"] .glass-scene { padding: 19px 0 27px; }
+  body[data-template="apple_glass"] .glass-color-field { inset: -10% -20% -3%; filter: blur(12px); opacity: .75; }
+  body[data-template="apple_glass"] .glass-window { border-radius: 18px; box-shadow: 0 15px 45px -22px rgba(47, 82, 133, .3); }
+  body[data-template="apple_glass"] .glass-toolbar { min-height: 44px; padding: 10px 14px; gap: 6px; font-size: 14px; }
+  body[data-template="apple_glass"] .glass-toolbar .decorative-dot { width: 7px; height: 7px; flex-basis: 7px; }
+  body[data-template="apple_glass"] .glass-workspace { grid-template-columns: 1fr; min-height: 0; }
+  body[data-template="apple_glass"] .glass-sidebar { display: flex; align-items: center; gap: 5px; padding: 11px 12px; border-right: 0; border-bottom: 1px solid #dce5f1; overflow-x: auto; overscroll-behavior-inline: contain; }
+  body[data-template="apple_glass"] .glass-sidebar > p { display: none; }
+  body[data-template="apple_glass"] .glass-sidebar nav { display: flex; gap: 5px; overflow-x: auto; padding-bottom: 2px; overscroll-behavior-inline: contain; }
+  body[data-template="apple_glass"] .glass-nav-link { min-width: max-content; min-height: 42px; padding: 9px 12px; font-size: 14px; }
+  body[data-template="apple_glass"] .glass-nav-link + .glass-nav-link { margin-top: 0; }
+  body[data-template="apple_glass"] .glass-nav-link .glass-symbol,
+  body[data-template="apple_glass"] .glass-nav-link > span:last-child { display: none; }
+  body[data-template="apple_glass"] .glass-nav-contact { min-width: max-content; margin-top: 0; border: 0; padding: 9px 12px; }
+  body[data-template="apple_glass"] .glass-nav-link::before { display: none; }
+  body[data-template="apple_glass"] .glass-main { padding: 20px 16px 18px; }
+  body[data-template="apple_glass"] .glass-main > h2 { font-size: 21px; margin-bottom: 15px; }
+  body[data-template="apple_glass"] .glass-feature { padding: 17px; border-radius: 13px; }
+  body[data-template="apple_glass"] .glass-feature h3 { font-size: 17px; }
+  body[data-template="apple_glass"] .glass-feature p { font-size: 14px; }
+  body[data-template="apple_glass"] .glass-small-grid { gap: 9px; margin-top: 10px; }
+  body[data-template="apple_glass"] .glass-small-card { padding: 14px 12px; border-radius: 12px; }
+  body[data-template="apple_glass"] .glass-small-card h3 { font-size: 15px; }
+  body[data-template="apple_glass"] .glass-small-card p,
+  body[data-template="apple_glass"] .glass-small-card li { font-size: 14px; }
+  body[data-template="apple_glass"] .hero-stats { padding: 17px 0 28px; margin-top: 0; gap: 24px; }
+  body[data-template="apple_glass"] .stat-item,
+  body[data-template="apple_glass"] .stat-item:first-child { padding-inline: 0; border: 0; }
+  body[data-template="apple_glass"] .stat-number { font-size: 26px; }
+  body[data-template="apple_glass"] .stat-label { font-size: 14px; }
+  body[data-template="apple_glass"] .section-layout { grid-template-columns: 1fr; gap: 27px; }
+  body[data-template="apple_glass"] :is(.section-title h2, h2.section-title, .section-header h2) { font-size: 30px; }
+  body[data-template="apple_glass"] .section-title,
+  body[data-template="apple_glass"] .section-header { margin-bottom: 28px; }
+  body[data-template="apple_glass"] .section-title > p { margin-top: 12px; }
+  body[data-template="apple_glass"] .pain-grid,
+  body[data-template="apple_glass"] .advantage-grid { grid-template-columns: 1fr; gap: 15px; }
+  body[data-template="apple_glass"] .pain-card,
+  body[data-template="apple_glass"] .advantage-item { padding: 25px; border-radius: 20px; }
+  body[data-template="apple_glass"] .pain-card h3,
+  body[data-template="apple_glass"] .advantage-item h3 { font-size: 20px; }
+  body[data-template="apple_glass"] .service-tabs,
+  body[data-template="apple_glass"] .faq-tabs { padding: 5px; gap: 5px; border-radius: 22px; }
+  body[data-template="apple_glass"] .tab-btn,
+  body[data-template="apple_glass"] .faq-tab { flex: 1 1 auto; padding: 10px 14px; font-size: 14px; border-radius: 17px; }
+  body[data-template="apple_glass"] .service-detail { grid-template-columns: 1fr; gap: 25px; padding: 25px; border-radius: 22px; }
+  body[data-template="apple_glass"] .service-visual:not(:has(img)) { padding: 24px; border-radius: 16px; }
+  body[data-template="apple_glass"] .solution-steps { grid-template-columns: 1fr; gap: 23px; }
+  body[data-template="apple_glass"] .step-card { grid-template-columns: 45px minmax(0, 1fr); padding: 0; gap: 7px 17px; }
+  body[data-template="apple_glass"] .step-number { margin: 0; }
+  body[data-template="apple_glass"] .step-card:not(:last-child)::after { inset: 51px auto -17px 22px; width: 1px; height: auto; background: #ccdced; }
+  body[data-template="apple_glass"] .step-card h3 { padding-top: 5px; }
+  body[data-template="apple_glass"] .step-card p { padding-bottom: 2px; }
+  body[data-template="apple_glass"] .package-grid { grid-template-columns: 1fr; gap: 19px; }
+  body[data-template="apple_glass"] .package-card { padding: 28px; border-radius: 22px; }
+  body[data-template="apple_glass"] .case-card { padding: 26px; border-radius: 21px; }
+  body[data-template="apple_glass"] .contact-grid { grid-template-columns: 1fr; gap: 25px; }
+  body[data-template="apple_glass"] .contact-info,
+  body[data-template="apple_glass"] .contact-info-list { gap: 17px; padding: 0; }
+  body[data-template="apple_glass"] .contact-cta,
+  body[data-template="apple_glass"] .contact-cta-box { padding: 27px; border-radius: 21px; }
+  body[data-template="apple_glass"] .contact-btn { width: 100%; }
+  body[data-template="apple_glass"] .mobile-contact { padding-inline: 16px; }
+}
+@media (max-width: 360px) {
+  body[data-template="apple_glass"] { --gutter: 16px; }
+  body[data-template="apple_glass"] .hero h1 { font-size: 31px; }
+  body[data-template="apple_glass"] .glass-small-grid { grid-template-columns: 1fr; }
+  body[data-template="apple_glass"] .glass-toolbar { flex-wrap: wrap; }
+  body[data-template="apple_glass"] .glass-main { padding-inline: 13px; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  body[data-template="apple_glass"] .glass-color-field { display: none; }
+  body[data-template="apple_glass"] :is(.navbar, .glass-window, .glass-feature, .glass-small-card, .pain-card, .package-card, .contact-cta, .contact-cta-box, .mobile-contact) { background: #f8faff; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  body[data-template="apple_glass"] .glass-main { background: #f1f5fb; }
+  body[data-template="apple_glass"] .glass-sidebar { background: #eaf1fb; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body[data-template="apple_glass"] *,
+  body[data-template="apple_glass"] *::before,
+  body[data-template="apple_glass"] *::after { animation: none !important; transition: none !important; }
+  body[data-template="apple_glass"] :is(.hero-cta, .btn-primary, .contact-btn, .package-btn):hover,
+  body[data-template="apple_glass"] .nav-links a.nav-cta:hover { transform: none; }
+}
+@media print {
+  body[data-template="apple_glass"] { color: #182238; background: #fff; padding-bottom: 0; }
+  body[data-template="apple_glass"] :is(.navbar, .mobile-contact, .hero-actions, .glass-color-field, .hero-link, .package-btn, .contact-btn) { display: none !important; }
+  body[data-template="apple_glass"] :is(.glass-window, .glass-feature, .glass-small-card, .pain-card, .advantage-item, .service-detail, .package-card, .contact-cta, .contact-cta-box) { color: #182238; background: #fff; border-color: #d5dce7; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; break-inside: avoid; }
+  body[data-template="apple_glass"] .hero,
+  body[data-template="apple_glass"] .section { padding-block: 28px; }
+  body[data-template="apple_glass"] .contact { background: #fff; }
+  body[data-template="apple_glass"] .glass-scene { padding: 20px 0; }
+  body[data-template="apple_glass"] .glass-scene::after { display: none; }
+  body[data-template="apple_glass"] .service-content { margin-top: 24px; }
+}

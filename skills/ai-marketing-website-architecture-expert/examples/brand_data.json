@@ -1,0 +1,92 @@
+{
+  "brand": {
+    "name": "序白空间",
+    "slogan": "让办公空间，\n更适合工作。",
+    "description": "为准备扩张、调整或搬迁的团队提供办公空间规划、设计与实施服务。先理清使用需求，再确定空间改动的范围。"
+  },
+  "brand_style": "editorial",
+  "theme_mode": "merge",
+  "theme": {
+    "primary_color": "#174650",
+    "secondary_color": "#346575",
+    "accent_color": "#D1AD75",
+    "text_color": "#192B30"
+  },
+  "pain_points": [
+    {
+      "title": "计划不够明确",
+      "description": "先理清工位、会议与来访接待的真实需求。"
+    },
+    {
+      "title": "改造阶段不能停工",
+      "description": "按工作区和过渡区评估施工时序与使用影响。"
+    }
+  ],
+  "services": [
+    {
+      "id": "planning",
+      "title": "办公布局诊断",
+      "description": "为已有办公场所梳理使用问题和改动顺序。",
+      "features": [
+        "现场走访与需求访谈",
+        "动线与区域问题清单",
+        "改造优先级与初步范围"
+      ]
+    },
+    {
+      "id": "renovation",
+      "title": "在用空间改造",
+      "description": "把重点改造区域安排进可落地的阶段计划。",
+      "features": [
+        "平面方案与材料建议",
+        "实施边界与分区计划",
+        "分阶段检查与移交"
+      ]
+    },
+    {
+      "id": "complete",
+      "title": "新办公点全案",
+      "description": "从办公需求到落地衔接，规划整套空间。",
+      "features": [
+        "定位、平面与概念材料",
+        "施工协作和节点管理",
+        "家具与设备的使用衔接"
+      ]
+    }
+  ],
+  "solution_steps": [
+    {
+      "title": "了解需求",
+      "description": "核对团队规模、空间现状、工作方式和计划周期。"
+    },
+    {
+      "title": "明确方案",
+      "description": "确认空间功能、交付范围、材料方向与关键节点。"
+    },
+    {
+      "title": "落地与验收",
+      "description": "按确认的范围推进，保留项目变更与验收记录。"
+    }
+  ],
+  "advantages": [],
+  "packages": [],
+  "cases": [],
+  "contact": {
+    "company": "序白空间（虚构演示）",
+    "phone": "+1 202-555-0106 / +1 202-555-0199"
+  },
+  "media": {
+    "hero": {
+      "src": "space-concept.webp",
+      "alt": "光线明亮的办公接待区和木质前台",
+      "caption": "空间概念图 · AI生成"
+    },
+    "gallery": [
+      {
+        "src": "space-concept.webp",
+        "alt": "办公接待区与协作空间概念",
+        "caption": "接待与协作空间 · AI生成示意"
+      }
+    ]
+  }
+}

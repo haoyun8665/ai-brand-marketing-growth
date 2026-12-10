@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "知序知识平台 · 演示",
+  "description": "这是一家虚构企业软件公司的官网演示。展示资料整理、知识检索与维护服务的表达方式；页面描述不代表已上线产品、真实客户或性能承诺。",
+  "url": "",
+  "telephone": "010-0000-0000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "地址为演示，待企业提供真实资料"
+  },
+  "slogan": "把散落的企业经验，变成可查找的知识"
+}

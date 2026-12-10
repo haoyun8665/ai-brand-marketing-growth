@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "山间茶事 · 演示",
+  "description": "这是一家虚构茶品牌的官网演示。围绕茶品选择、冲泡信息与礼赠服务组织内容；产地、产品照片、价格与检测资料应由真实企业提供。",
+  "url": "",
+  "telephone": "010-0000-0000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "地址为演示，待企业提供真实资料"
+  },
+  "slogan": "一杯茶，从了解它的来处开始"
+}

@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "跃想创意 · 演示",
+  "description": "用清楚的策略与鲜明的视觉，找到品牌更有辨识度的表达。本页是虚构创意团队的风格演示，不代表真实客户、案例或传播效果。",
+  "url": "",
+  "telephone": "010-0000-0000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "地址为演示，待企业提供真实资料"
+  },
+  "slogan": "认真创意，放开表达。"
+}
