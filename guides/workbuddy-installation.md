@@ -19,6 +19,8 @@
 3. 打开「已安装」，搜索上表对应的 Skill 名称。
 4. 在对话框输入 `/`，选中该 Skill。用「更多操作 → 添加文件」交任务资料，按该页的「第一次怎么用」发送。
 
+也可以打开对应的 Skill 页，复制「安装 Skill 提示词」到 WorkBuddy 对话框发送。安装后同样在「已安装」确认名称。
+
 想试完整流程，可以用同一份三题题单从首轮诊断练到复测。 [跟做三题示例](../examples/first-project/) · [WorkBuddy 技能导入说明](https://cloud.tencent.com/document/product/1831/134432)
 
 ## 03 Brand Checker 首次使用
@@ -32,9 +34,9 @@
 原有的 `1-chang-jing-dong-cha-zhuan-jia-skill`、`geo-intent-discovery`、`brandchecker` 等名称可用于识别旧安装或内部标识。已有同一个 Skill 时，按上面的方法升级。
 
 <details>
-<summary>通过对话安装与排错</summary>
+<summary>安装异常怎么排查</summary>
 
-各 Skill 页底部有可复制的安装提示词。采用这条路径后，也回到「已安装」确认对应名称。显示异常时先核对解压后的完整目录、`SKILL.md` 和包内资源，再按客户端方式刷新技能列表。
+显示异常时先核对解压后的完整目录、`SKILL.md` 和包内资源，再按客户端方式刷新技能列表。
 
 用户级或项目级手动安装时，放入的是包含 `SKILL.md` 的完整技能目录。WorkBuddy 包中的 `display_name` 和 `description_zh` 用于展示。Codex 的展示字段来自 `agents/openai.yaml`。旧目录曾带 UTF-8 BOM 时，可重新下载完整 ZIP 修复。
 
