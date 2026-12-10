@@ -7,11 +7,12 @@
 | 01 | [AI营销价值场景专家](skills/ai-marketing-value-scenario-expert/) | 找准客户的购买场景，讲清品牌值得被考虑的理由与选择取舍 |
 | 02 | [AI营销意图洞察专家](skills/geo-intent-discovery/) | 整理客户怎样提问、正在做什么决定，输出意图地图、事实缺口与AI监测题单 |
 | 03 | [AI营销平台监测专家](https://brandcheck.starlinkgeo.cn/site/download.html) | 在四个AI平台实测问题，保存原始回答与引用，作为GEO优化前后对照依据；正式检测按积分规则结算 |
-| 04 | [AI营销声誉评估专家](skills/ai-marketing-deep-evaluation-expert/) | 逐条核对豆包原答、引用与发布台账，找出有效作品和证据缺口，输出阶段评估报告 |
+| 04 | [AI营销声誉评估专家](skills/ai-marketing-reputation-evaluation-expert/) | 根据首次 AI 监测原答核对品牌可见度、前三推荐、背调、竞品与信源，输出初监基线报告 |
+| 06 | [AI营销阶段监测专家](skills/ai-marketing-stage-monitor-expert/) | 逐条核对豆包原答、引用与发布台账，评估阶段累计成果、被引作品和下一轮内容动作 |
 
-01帮你找准客户的购买场景。02把购买决定展开成监测问题。03用原题采集各平台的实际回答。04把豆包原答和引用对回指定台账，判断该维护哪些作品、补什么证据、怎样同题复测。四项可按任务分别使用。
+01梳理购买场景，02把客户的决定整理成监测题，03实测各平台的回答。04用首次原答评估品牌声誉、明确优化起点。06在内容发布后核对阶段成果，找出值得继续投入的作品和题目。
 
-## 四个Skill的使用流程
+## 专家使用流程
 
 ### 01 · AI营销价值场景专家
 
@@ -33,10 +34,15 @@
 
 ### 04 · AI营销声誉评估专家
 
-![AI营销声誉评估专家使用流程](skills/ai-marketing-deep-evaluation-expert/assets/guide-workflow.png)
+![AI营销声誉评估专家使用流程](skills/ai-marketing-reputation-evaluation-expert/assets/guide-workflow.png)
 
-把豆包原答、逐次引用与指定台账核对，输出累计指标、作品证据和下一轮内容动作。
+从首次监测原题、原答与逐次引用出发，核对品牌自然可见度、前三推荐、点名背调和竞品信源，交付蓝色初监报告与六项后续工作。
 
+### 06 · AI营销阶段监测专家
+
+![AI营销阶段监测专家使用流程](skills/ai-marketing-stage-monitor-expert/assets/guide-workflow.png)
+
+把各阶段的豆包原答、逐次引用和指定台账逐条核对，交付绿金累计报告、作品底稿和下一轮内容动作。
 
 打开各技能页，即可查看介绍、成品说明，以及可直接复制到 **WorkBuddy** 的安装和使用提示词。
 
@@ -44,7 +50,8 @@
 
 - [AI营销价值场景专家：查看整篇缩略图与完整报告](examples/skill-example/)
 - [AI营销意图洞察专家：星辰汇实际报告、截图与逐图解读](examples/starlink-intent-discovery/)
-- [AI营销声誉评估专家：查看阶段评估整篇缩略图与完整报告](examples/deep-evaluation-example/)
+- [AI营销声誉评估专家：查看蓝色初监报告缩略图和完整示例](examples/reputation-evaluation-example/)
+- [AI营销阶段监测专家：查看绿金累计报告缩略图和完整示例](examples/stage-monitor-example/)
 
 ## 03 · AI营销平台监测专家
 

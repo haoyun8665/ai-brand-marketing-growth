@@ -1,0 +1,66 @@
+# AI营销声誉评估专家
+
+**看清客户第一次问 AI 时，品牌能否进入候选，哪些说法还缺证据。**
+
+AI品牌营销增长系列第 **04** 个专家，基于「初监报告 Skill」。它承接第 03 个专家或其他采集工具的原始导出，适合开始 GEO 优化前摸底，也适合团队第一次梳理客户在 AI 搜索中看到的品牌、竞品和来源。
+
+![从首次采样原答到品牌声誉评估的流程](assets/guide-workflow.png)
+
+## 你会得到什么
+
+一份可离线打开的 **蓝色光感 HTML 初监报告**。报告保留本轮原题、原答和逐次引用，回答四个问题：
+
+- 客户没有点名时，AI 会不会提到品牌，品牌进入前三的情况怎样。
+- 客户主动问品牌时，回答说清了什么，有哪些偏差或缺少原始材料支撑的地方。
+- 同一题组里，竞品为什么容易进入比较，AI 给了什么理由、引用了哪些信源。
+- 下一轮优先补哪些选择理由、案例或说明，怎样用原题检验。
+
+三项基线依次为内容引用率、品牌可见度、品牌前三推荐率。内容引用率按有效回答计，有指定发布台账才核算。品牌可见度使用未点名的原题，推荐率按能核对候选位置的回答计算。点名题保留在品牌核验中。
+
+## WorkBuddy 安装提示词
+
+在 WorkBuddy 中发送：
+
+```text
+帮我安装「AI营销声誉评估专家」。
+https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-reputation-evaluation-expert
+
+请阅读技能页说明，按当前 WorkBuddy 环境完整安装，使用教学配置运行生成和校验。若已有初监报告 Skill，请先识别并备份旧版，再切换到我指定的版本。报告校验若需要补 Python 依赖，请把可用环境与缺项说明清楚。
+
+本次只完成安装、自检和使用引导。请给我一段可以直接复制的使用示例。
+```
+
+## 安装后这样开始
+
+准备品牌和业务范围、本轮原题、完整 AI 回答和逐次引用。若有指定发布台账、已有竞品名单或可核对的企业材料，可一并提供。监测原表已包含的问题、入口和采样日期可直接复用。
+
+```text
+使用 AI营销声誉评估专家。
+品牌和业务范围：【品牌、产品、市场】
+首次监测原表：【文件或路径】
+指定发布台账：【有就附上】
+本轮最关心的选择问题：【例如品牌自然出现、费用背调】
+
+请核对原题、原答与逐次引用，区分自然可见和点名核验，给出三项基线、同题组竞品对照、信源分析和六项优先工作。交付一个可离线打开的初监 HTML。
+```
+
+## Skill 示例
+
+[![AI营销声誉评估专家整篇报告缩略图](https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/examples/reputation-evaluation-example/full-report-thumbnail.png)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/reputation-evaluation-example/index.html)
+
+点击缩略图下载完整 HTML。示例使用虚构品牌和合成采样，展示未点名问题、品牌背调、竞品和内容证据缺口如何进入首次诊断。
+
+<details>
+<summary>手动安装、升级与自检</summary>
+
+下载 [完整技能包 v2.0.1](../../dist/ai-marketing-reputation-evaluation-expert-v2.0.1.zip)，核对 [SHA256SUMS](../../dist/SHA256SUMS)。将解压后的完整技能目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`；WorkBuddy 按自身环境安装并重新加载。升级时先备份旧版。
+
+在技能目录运行以下命令。生成器使用 Python 3，验证器需要当前环境提供 `lxml`。示例配置在技能包内，输出为教学用 HTML。
+
+```bash
+python3 scripts/render_report.py --input references/demo-report.json --output ./demo.html
+python3 scripts/verify_fixed_metrics.py --html ./demo.html --analysis references/demo-report.json
+python3 scripts/verify_report_contract.py --html ./demo.html --config references/demo-report.json
+```
+
+</details>

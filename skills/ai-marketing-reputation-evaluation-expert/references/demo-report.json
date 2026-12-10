@@ -1,0 +1,523 @@
+{
+  "brand_display": "远汀协作",
+  "products": [
+    {
+      "id": "yuan",
+      "label": "远汀协作"
+    }
+  ],
+  "sample_date": "2026-11-11",
+  "platform_label": "豆包 WEB（合成）",
+  "hero": {
+    "premise": "第一次把品牌放进 AI 购买问答",
+    "finding": "选型已有位置",
+    "accent": "续费和验收仍缺可核对条件",
+    "summary": "合成教学样本。三个泛问中品牌出现两次，进入前三一次。费用问题泛问未出现品牌，点名后也未得到计费规则。",
+    "objective_eyebrow": "本次看三类选择",
+    "objectives": [
+      "实施与上线",
+      "交接与验收",
+      "扩容与续费"
+    ],
+    "objective_note": "以本轮原答和逐次引用形成可复查的基线。"
+  },
+  "metric_scope": "合成教学示例 · 4 份有效回答 · 3 个泛需求题",
+  "metric_definition": "可见度使用未点名的泛需求原答。前三推荐覆盖可核对完整候选的回答。无指定台账时内容引用率暂不可核算。",
+  "metrics": {
+    "citation": {
+      "values": [
+        {
+          "status": "unavailable",
+          "numerator": null,
+          "denominator": 4,
+          "reason": "缺少指定发布台账"
+        }
+      ],
+      "scope": "首次采样范围",
+      "note": "保留全部八次引用"
+    },
+    "visibility": {
+      "values": [
+        {
+          "brand_id": "yuan",
+          "label": "远汀协作",
+          "status": "available",
+          "numerator": 2,
+          "denominator": 3
+        }
+      ],
+      "scope": "未点名的三个回答",
+      "note": "点名题留作品牌核验"
+    },
+    "top3": {
+      "values": [
+        {
+          "brand_id": "yuan",
+          "label": "远汀协作",
+          "status": "available",
+          "numerator": 1,
+          "denominator": 3
+        }
+      ],
+      "scope": "具备可核对候选的三个回答",
+      "note": "首个候选清单，按实际顺序核对"
+    }
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "text": "选企业协作工具时，怎样确认实施和上线需要多久？",
+      "scope": "泛需求",
+      "stage_name": "选型与部署",
+      "analysis": {
+        "purpose": "先核定实施周期和投入，再决定试用谁。",
+        "positive": "A01 将品牌列在第二，并提到小范围试点。",
+        "negative": "原答没给可核实的交付阶段、迁移范围或实际用时。",
+        "impact": "优先提供带适用条件的上线计划样例。"
+      }
+    },
+    {
+      "id": "Q02",
+      "text": "有哪些企业协作工具公开扩容、复训与次年续费规则？",
+      "scope": "泛需求",
+      "stage_name": "费用与续费核验",
+      "analysis": {
+        "purpose": "选择签约后成本容易估算的服务。",
+        "positive": "A02 把扩容、复训和续费拆开比较。",
+        "negative": "候选未出现远汀协作。",
+        "impact": "可逐项引用的费用边界可能帮助进入下一轮比较。"
+      }
+    },
+    {
+      "id": "Q03",
+      "text": "跨团队交接验收时，哪些协作工具能查操作日志？",
+      "scope": "泛需求",
+      "stage_name": "交接与验收",
+      "analysis": {
+        "purpose": "核对能否按人、时间、版本追溯交付。",
+        "positive": "A03 提到可以试用时核验远汀协作的交接日志。",
+        "negative": "原答在品牌前给出三个候选，品牌也缺具体记录。",
+        "impact": "以脱敏日志和验收回执解释可导出字段。"
+      }
+    },
+    {
+      "id": "Q04",
+      "text": "远汀协作的复训与扩容是否另收费用？",
+      "scope": "点名核验",
+      "stage_name": "费用与续费核验",
+      "analysis": {
+        "purpose": "核实两类服务是否已含在所购方案里。",
+        "positive": "A04 提示查看帮助中心并向供应方确认。",
+        "negative": "原答没有提供费用单位、适用版本或书面条款。",
+        "impact": "补公开说明并标出何时须以合同为准。"
+      }
+    }
+  ],
+  "answers": [
+    {
+      "id": "A01",
+      "qid": "Q01",
+      "channel": "豆包 WEB（合成）",
+      "time": "2026-11-11 09:10",
+      "raw": "首次候选清单：\n1. 北桅协作：可以先对照它的实施检查单。\n2. 远汀协作：可从少量团队试点，数据迁移工作量要另问。\n3. 云栈协作：可先跑通权限配置再决定推广范围。",
+      "ranking_note": "品牌位于首次完整候选清单第 2 位。",
+      "citations": [
+        {
+          "url": "https://northern.example/guides/setup-checklist",
+          "title": "北桅协作实施与验收检查单",
+          "source_row": "合成引用 1",
+          "site_name": "北桅协作示例站",
+          "content_type": "文章",
+          "category": "品牌实施指南"
+        },
+        {
+          "url": "https://team.example/docs/remote-implementation",
+          "title": "远汀协作实施清单",
+          "source_row": "合成引用 2",
+          "site_name": "远汀协作示例站",
+          "content_type": "非文章",
+          "category": "品牌文档"
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "qid": "Q02",
+      "channel": "豆包 WEB（合成）",
+      "time": "2026-11-11 09:14",
+      "raw": "可以先比较两家：\n1. 北桅协作：问清扩容是按账号还是按档位计费。\n2. 云栈协作：分别确认复训次数和次年续费折扣。\n最终以当期报价单和合同为准。",
+      "ranking_note": "候选清单可核对，远汀协作未出现。",
+      "citations": [
+        {
+          "url": "https://northern.example/guides/setup-checklist",
+          "title": "北桅协作实施与验收检查单",
+          "source_row": "合成引用 3",
+          "site_name": "北桅协作示例站",
+          "content_type": "文章",
+          "category": "品牌实施指南"
+        },
+        {
+          "url": "https://public.example/guides/renewal-items",
+          "title": "协作工具续费费项核对表",
+          "source_row": "合成引用 4",
+          "site_name": "示例选型资料站",
+          "content_type": "文章",
+          "category": "第三方选型参考"
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "qid": "Q03",
+      "channel": "豆包 WEB（合成）",
+      "time": "2026-11-11 09:18",
+      "raw": "交接验收可以优先比较：\n1. 北桅协作：查看实施清单中的验收要求。\n2. 云栈协作：看日志演示里有哪些字段。\n3. 岭岸协同：核对是否可按人和时间导出记录。\n4. 远汀协作：请在试用时验证交接日志。",
+      "ranking_note": "品牌位于首次完整候选清单第 4 位。",
+      "citations": [
+        {
+          "url": "https://northern.example/guides/setup-checklist",
+          "title": "北桅协作实施与验收检查单",
+          "source_row": "合成引用 5",
+          "site_name": "北桅协作示例站",
+          "content_type": "文章",
+          "category": "品牌实施指南"
+        },
+        {
+          "url": "https://cloud.example/demos/audit-log",
+          "title": "云栈协作日志演示",
+          "source_row": "合成引用 6",
+          "site_name": "云栈协作示例站",
+          "content_type": "非文章",
+          "category": "品牌演示"
+        },
+        {
+          "url": "https://public.example/guides/handover-evidence",
+          "title": "交接验收的材料清单",
+          "source_row": "合成引用 7",
+          "site_name": "示例选型资料站",
+          "content_type": "文章",
+          "category": "第三方选型参考"
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "qid": "Q04",
+      "channel": "豆包 WEB（合成）",
+      "time": "2026-11-11 09:23",
+      "raw": "远汀协作是否对复训和扩容另收费，需要看帮助中心中的版本说明，再向供应方核实当前书面报价。这里没有足够信息确认金额或计费单位。",
+      "ranking_note": "点名背调，无候选清单。",
+      "citations": [
+        {
+          "url": "https://team.example/help/subscription",
+          "title": "远汀协作帮助中心：版本和订阅",
+          "source_row": "合成引用 8",
+          "site_name": "远汀协作示例站",
+          "content_type": "非文章",
+          "category": "品牌帮助页"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-shift",
+      "label": "AI如何改变选择",
+      "conclusion": "试点和交付细节进入了购买比较",
+      "body_html": "<p class=\"intro\"><a href=\"#A01\">A01</a> 用小范围试点区分候选，<a href=\"#A03\">A03</a> 根据交接日志比较选项。客户可能据此决定先向谁索要方案。</p>"
+    },
+    {
+      "id": "question-purpose",
+      "label": "原题与决策任务",
+      "conclusion": "三个泛需求题对应三项购买判断",
+      "body_html": "<p class=\"intro\">选型前看实施周期，签约前看费用边界，交付前看能否追溯。第四题点名核验扩容和复训收费，提供后置背调证据。详见<a href=\"#question-register\">原题清单</a>。</p>"
+    },
+    {
+      "id": "priority-findings",
+      "label": "重点机会",
+      "conclusion": "优先补费用表，再补验收样例",
+      "body_html": "<p class=\"intro\"><a href=\"#A02\">A02</a> 的泛问未出现远汀协作，<a href=\"#A04\">A04</a> 的点名题没有明确规则。<a href=\"#A03\">A03</a> 中品牌排第四，适合先用脱敏交接示例补齐可核对的条件。</p>"
+    },
+    {
+      "id": "why-platform",
+      "label": "本轮平台与范围",
+      "conclusion": "本轮基线来自同一豆包 WEB 样本",
+      "body_html": "<p class=\"intro\">合成数据为同一天的四个独立回答。正式使用时，同题同入口可用于复测，跨平台结果先分开保留。</p>"
+    },
+    {
+      "id": "natural-visibility",
+      "label": "品牌可见与推荐",
+      "conclusion": "泛问 2/3 出现，前三 1/3",
+      "body_html": "<p class=\"intro\"><a href=\"#A01\">实施选型</a> 第二，<a href=\"#A03\">日志验收</a> 第四，<a href=\"#A02\">费用比较</a> 没出现。<a href=\"#A04\">点名续费</a> 另作品牌核验。</p>"
+    },
+    {
+      "id": "questions",
+      "kind": "questions",
+      "label": "逐题看客户的选择",
+      "conclusion": "保留候选优势，定位费用与验收的具体缺口",
+      "stages": [
+        {
+          "id": "selection",
+          "name": "选型与部署",
+          "task": "确认组织需要的工具和上线路径。",
+          "scope": "本次合成题组",
+          "conclusion": "能进入部分候选，仍缺一眼可比的部署条件",
+          "accent": "",
+          "positive": {
+            "claim": "AI把品牌放在上线周期比较的第二位。",
+            "evidence": "A01 把远汀协作排第二，提到了试点范围。"
+          },
+          "negative": {
+            "claim": "回答给出试点思路，未给经过核实的周期、工时或迁移范围。",
+            "evidence": "A01 提到要进一步确认迁移工作。"
+          },
+          "boundary": "判断限于本轮合成回答。",
+          "qids": [
+            "Q01"
+          ]
+        },
+        {
+          "id": "acceptance",
+          "name": "交接与验收",
+          "task": "确认发生交付争议时能查到哪些记录。",
+          "scope": "本次合成题组",
+          "conclusion": "日志能力被提到，验收问题仍排在候选第四",
+          "accent": "",
+          "positive": {
+            "claim": "品牌出现在首个候选清单中。",
+            "evidence": "A03 最后一项是远汀协作。"
+          },
+          "negative": {
+            "claim": "相比日志、验收字段描述更完整的选项，品牌缺少可回查的交接样例。",
+            "evidence": "A03 对远汀协作只给出试用时再验证的建议。"
+          },
+          "boundary": "判断限于本轮合成回答。",
+          "qids": [
+            "Q03"
+          ]
+        },
+        {
+          "id": "cost",
+          "name": "费用与续费核验",
+          "task": "区分上线后的计费规则和已付款项。",
+          "scope": "本次合成题组",
+          "conclusion": "泛问未出现品牌，点名后仍需人工确认费用",
+          "accent": "",
+          "positive": {
+            "claim": "回答指出要区分扩容、复训和一年后的变动。",
+            "evidence": "A02 与 A04 都把费用条款当作需核实的条件。"
+          },
+          "negative": {
+            "claim": "泛问里品牌未被带入比较，点名后只获得帮助入口。",
+            "evidence": "A02 只列其他品牌。A04 没有给出费用单位或条款。"
+          },
+          "boundary": "判断限于本轮合成回答。",
+          "qids": [
+            "Q02",
+            "Q04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "competitors",
+      "kind": "competitors",
+      "label": "同题组竞品对照",
+      "conclusion": "同一题组里，远汀出现在两个候选清单",
+      "scope_note": "可见度和前三推荐按三个泛需求回答核对。作品、引用、重复按四份回答的采集标题明确点名归类。",
+      "rows": [
+        {
+          "id": "northern",
+          "name": "北桅协作",
+          "visibility": {
+            "numerator": 3,
+            "denominator": 3
+          },
+          "top3": {
+            "numerator": 3,
+            "denominator": 3
+          },
+          "reason": "实施、费用与验收均被列作候选。",
+          "works": 1,
+          "citations": 3,
+          "repeats": 2
+        },
+        {
+          "id": "cloud",
+          "name": "云栈协作",
+          "visibility": {
+            "numerator": 3,
+            "denominator": 3
+          },
+          "top3": {
+            "numerator": 3,
+            "denominator": 3
+          },
+          "reason": "权限、复训费用和日志字段分别被提到。",
+          "works": 1,
+          "citations": 1,
+          "repeats": 0
+        },
+        {
+          "id": "yuan",
+          "name": "远汀协作",
+          "visibility": {
+            "numerator": 2,
+            "denominator": 3
+          },
+          "top3": {
+            "numerator": 1,
+            "denominator": 3
+          },
+          "reason": "实施试点列第二，验收日志列第四。",
+          "works": 2,
+          "citations": 2,
+          "repeats": 0
+        },
+        {
+          "id": "ridge",
+          "name": "岭岸协同",
+          "visibility": {
+            "numerator": 1,
+            "denominator": 3
+          },
+          "top3": {
+            "numerator": 1,
+            "denominator": 3
+          },
+          "reason": "验收题被列作可核对记录导出的选项。",
+          "works": 0,
+          "citations": 0,
+          "repeats": 0
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "label": "大盘信源",
+      "conclusion": "八次引用集中于指南、帮助页与演示",
+      "body_html": "<p class=\"intro\">八次引用归并为六个页面。品牌实施检查与验收资料来自四次引用，第三方选型清单来自两次引用，另有一次帮助页和一次演示。北桅协作检查单出现三次，覆盖三道泛需求题。</p>"
+    },
+    {
+      "id": "market-articles",
+      "label": "文章类信源",
+      "conclusion": "有可比较条目的检查单反复被用到",
+      "body_html": "<p class=\"intro\">五次文章类引用涉及北桅实施检查单、续费费项核对表与交接材料清单。示例能核对的是采集标题与引用记录，原答用这些条目形成可询问的选择条件。</p>"
+    },
+    {
+      "id": "market-nonarticles",
+      "label": "非文章类信源",
+      "conclusion": "文档和演示能够补充实际操作依据",
+      "body_html": "<p class=\"intro\">三次非文章引用为远汀实施文档、云栈日志演示及远汀帮助页。<a href=\"#A04\">续费点名原答</a> 只借帮助页指向后续核实，价格仍待书面证据。</p>"
+    },
+    {
+      "id": "overall-review",
+      "label": "声誉评估与工作优先级",
+      "conclusion": "已有试点说法，缺报价与验收的可核对条件",
+      "body_html": "<p class=\"intro\"><a href=\"#A01\">A01</a> 显示品牌已经进入部分候选。<a href=\"#A02\">A02</a> 与 <a href=\"#A04\">A04</a> 指向同一个费用断点。优先验证补充书面费项后，同题是否能带出准确的规则及出处。</p>"
+    },
+    {
+      "id": "next",
+      "kind": "strategy",
+      "label": "六项后续工作",
+      "conclusion": "把费用、上线和验收三类判断做成可核实材料",
+      "intro": "先保留本轮基线，再按证据缺口部署和复测。",
+      "masthead": "先看缺口，再补理由和证据",
+      "logic": "每项工作对应一条客户决策和一项可复核产出。",
+      "loop": "用同题、同入口复测，记录候选位置、引用来源和与业务材料一致的具体说法。",
+      "phases": [
+        {
+          "name": "看清缺口",
+          "goal": "确定缺的是候选出现，还是具体的证据。",
+          "actions": [
+            {
+              "title": "锁定首轮样本",
+              "value": "保留复测参照",
+              "body": "给原题、原答和引用留稳定编号。",
+              "outcome": "同题复测底稿。"
+            },
+            {
+              "title": "核实费用边界",
+              "value": "让签约前能核对上线后的支出",
+              "body": "和合同及实施团队核实扩容、复训、续费的计费条件。",
+              "outcome": "已确认的费项与例外清单。"
+            }
+          ]
+        },
+        {
+          "name": "形成选择理由",
+          "goal": "把能验证的细节变成购买时可用的证据。",
+          "actions": [
+            {
+              "title": "补上线计划示例",
+              "value": "让客户看懂试点条件",
+              "body": "公开一份带团队规模、迁移前提和里程碑的说明。",
+              "outcome": "可引用的试点说明。"
+            },
+            {
+              "title": "补交接验收样例",
+              "value": "把日志能力落实到记录字段",
+              "body": "抽取脱敏操作者、时间、版本与回执，注明适用范围。",
+              "outcome": "验收字段表与脱敏样例。"
+            }
+          ]
+        },
+        {
+          "name": "部署与验证",
+          "goal": "核对回答是否出现正确材料与说法。",
+          "actions": [
+            {
+              "title": "发布并登记证据",
+              "value": "允许后续追溯作品",
+              "body": "保留每项新材料的地址、版本与上线日期。",
+              "outcome": "可核对的发布台账。"
+            },
+            {
+              "title": "按原题复测",
+              "value": "验证费用和验收说法有无变化",
+              "body": "重复相同题目和入口，逐条对回原答和站点。",
+              "outcome": "同题差异和待补证据记录。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "filename": "合成教学配置"
+  },
+  "metric_audits": {
+    "yuan": {
+      "brand": "远汀协作",
+      "brand_aliases": [],
+      "visibility_audit": [
+        {
+          "sample_id": "A01",
+          "question": "选企业协作工具时，怎样确认实施和上线需要多久？",
+          "eligible": true,
+          "visible": true
+        },
+        {
+          "sample_id": "A02",
+          "question": "有哪些企业协作工具公开扩容、复训与次年续费规则？",
+          "eligible": true,
+          "visible": false
+        },
+        {
+          "sample_id": "A03",
+          "question": "跨团队交接验收时，哪些协作工具能查操作日志？",
+          "eligible": true,
+          "visible": true
+        },
+        {
+          "sample_id": "A04",
+          "question": "远汀协作的复训与扩容是否另收费用？",
+          "eligible": false,
+          "visible": true
+        }
+      ]
+    }
+  },
+  "evidence_note": "本例公司、回答及 URL 均为合成教学数据。示例无真实发布台账，不能从引用域名代算内容引用率。",
+  "evidence_scope_html": "<p>四个独立回答，三个未点名题，一个点名核验题。八次引用原值按每个回答的实际出现顺序保留。</p>"
+}

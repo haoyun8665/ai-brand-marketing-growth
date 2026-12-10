@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "approved_on": "2026-11-27",
+  "approved_source_sha256": "abf5b4d0b7b130339f322291a2266c74eff3cb5b0f470f32bfcd587da2136b01",
+  "visual_contract": "蓝色动态光环、星芒、深蓝玻璃、首屏在前基线紧随；右上@星辰AI营销院",
+  "template_sha256": "8dcb6e9b0ad0245f712caf09e20fc67c2857a9efceddcb61a5b7ace73899e7f3",
+  "inline_motion_sha256": "0ab3eb18a0c90f5ffcbaf2b9fbe45fe8dc5174cbc6f428237fbdf063b76c832f",
+  "client_data_in_template": false,
+  "canonical_css_sha256": "3a98c2f518431d39776ac08aa779757d11957b367715c8d405dbdcb4fd93d20f",
+  "portable_adaptations": [
+    "数据插槽化",
+    "长品牌导航换行",
+    "多产品标签窄屏省略，首屏与正文保留全称"
+  ]
+}
