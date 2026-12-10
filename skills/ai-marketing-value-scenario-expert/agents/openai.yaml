@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI营销价值场景专家"
+  short_description: "先交互确认品牌，再用证据解释商业任务、品牌匹配理由和不适合条件"
+  default_prompt: "使用 $ai-marketing-value-scenario-expert 帮我梳理品牌GEO场景；先复用已提供的信息，缺少当前品牌或必要范围时简短提问，足够明确后分析商业任务、品牌入围依据和取舍，生成可溯源HTML。"
