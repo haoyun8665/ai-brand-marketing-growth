@@ -1,0 +1,76 @@
+# 05 · AI营销内容策划专家
+
+![05 AI营销内容策划专家。跨行业官方号 GEO 文章，从同题选型到有据成稿。](assets/cover.png)
+
+**先定客户在查什么，再决定用哪种写法。**
+
+适合需要给百家号、搜狐号、头条号或网易号准备品牌官方号科普稿的企业负责人、品牌营销人员和 GEO 服务团队。提供产品手册、服务说明、合同条款、质检记录或授权知识库中的相关资料，即可围绕一个实际决策问题，先选文章角度，再核证据写稿。
+
+![提供品牌资料、选择同题写法、核实证据并组织七段、审校与交付。](assets/guide-workflow.png)
+
+## 你会得到什么
+
+- **同一个主题的五种写法。** 避坑、价格透明、维度对比、品牌实力、机制实测。每种写法都说明能回答什么、哪些证据已经具备、还缺什么原件，给出一项推荐理由。回复类型名即可选定，回复“确认”采用推荐项。
+- **一篇可供审阅的 Markdown 稿。** 一个主标题与两个备选。正文按七段展开，在结尾附可定位信源和 3–5 条能独立阅读的 FAQ。文章解释读者怎样比较和核实，保留现实代价、适用范围、改选条件。
+- **发布前核对结果。** 脚本快速检查 13 项反软文规则，再逐条核实原件、品牌位置、数字口径及边界。未过硬项或仍缺关键证据时，稿件保留草稿状态，并列出该补的原件。
+
+01 产出的购买场景可以用来选题，02 的意图清单可以提供真实问法，04 的评估可以指明该补的事实。也可从你的品牌产品资料独立开始。
+
+## WorkBuddy · 复制安装
+
+在 WorkBuddy 中发送：
+
+```text
+帮我安装「05 · AI营销内容策划专家」。
+https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/official-geo-article
+
+请阅读技能页 README，完整安装 official-geo-article 技能目录，并运行 scripts/check_installation.py 核对。无法实际完成的检查请明确说明。已有同名旧版本时，先备份，再完整替换，避免重复启用。
+
+安装完成后，请用大白话说明它能做什么、需要我给什么、会交付什么，并给我一段能直接复制改字的示例。安装阶段先做引导，我发起写作任务后再处理主题和选型。
+```
+
+## 安装后 · 这样开始
+
+提供品牌、产品或服务、对应资料。已有主题、目标平台、文章类型可直接写明。只给资料时，技能会找一个证据较充分的主题，展示五种写法，等你选定后成稿。
+
+```text
+使用 AI营销内容策划专家。
+品牌：【品牌名称】
+产品或服务：【适用的具体产品或服务】
+品牌资料：【附产品手册、服务说明、记录或授权知识库材料】
+希望回答的用户问题：【有就填写】
+目标平台：【百家号／搜狐号／头条号／网易号，可先不定】
+
+请先在同一主题下展示五种写法。每种说明能回答的具体问题、已有证据和待补原件，推荐一种并说明理由。等我选定后再写七段式正文，交付一个主标题、两个备选、信源声明、FAQ 与逐项核对结果。
+```
+
+提供 01 场景卡、02 意图地图或 04 评估报告时，先核对其中相关的用户问题和证据缺口，再回到品牌及公开原件。平台投稿前以当期规则、行业准入和账号权限为准。
+
+## Skill 示例
+
+[![会议室预约屏选型示例。整篇稿件从左至右预览。](https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/examples/content-planning-example/full-article-thumbnail.png)](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/examples/content-planning-example/article.md)
+
+点击缩略图查看 [完整 Markdown 示例稿](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/examples/content-planning-example/article.md)。另有[五种选型、两份模拟资料与校验说明](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/content-planning-example/)。示例品牌、资料与数据均为虚构，用于演示流程和成品。
+
+<details>
+<summary>手动安装、升级与自检</summary>
+
+下载[完整技能包 v1.0.0](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/dist/official-geo-article-v1.0.0.zip)，将解压后的 `official-geo-article` 目录完整放入当前工具识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。安装到其他工具时，以该工具识别的目录和重新加载方式为准。
+
+升级前备份已有目录，再完整替换同名目录。用 [SHA256SUMS](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/dist/SHA256SUMS) 核对下载包。
+
+在技能目录运行离线安装自检，需要 Python 3：
+
+```bash
+python3 scripts/check_installation.py
+```
+
+审稿时，由执行者根据本篇原件生成项目 JSON，再运行：
+
+```bash
+python3 scripts/check_official_geo.py article.md --profile project.json
+```
+
+[项目词表](references/project-knowledge.md)说明字段和填法。未经核对的事实、品牌位置、独立信源和行业边界仍需对照[技能验收表](SKILL.md)逐项确认。
+
+</details>
