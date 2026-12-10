@@ -1,11 +1,13 @@
-# Skill 示例
+# 星辰汇智能科技 · 阶段监测模拟示例
 
-**AI营销阶段监测专家 · 远汀协作阶段累计监测**
+**本例所有问答、引用、链接与数值均为合成数据，不代表星辰汇智能科技的真实监测或交付成果。**
 
-[![整篇报告缩略图，三列从左至右连续阅读](full-report-thumbnail.png)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/stage-monitor-example/index.html)
+[![深蓝蓝紫动态科技风报告封面预览](preview.svg)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/stage-monitor-example/index.html)
 
-点击缩略图下载 HTML，浏览器打开即可查看。要在报告内下载 CSV，请下载并解压 [完整报告包](report-package.zip)，再打开其中的 `report.html`。
+[下载完整HTML](index.html) · [下载HTML与CSV报告包](report-package.zip)
 
-远汀协作是虚构的协作软件品牌，回答、台账、链接和数字均为合成示例。两期共 8 条豆包回答、15 次引用，其中 7 次匹配台账，分布在 5 条分期作品记录中，覆盖 4 道原题中的 3 道。报价明细一题两期都没有命中台账，报告据此示范怎样提出下一轮补证据的动作。
+右上角的节点网络会缓慢移动，光点沿连线流动；系统选择减少动态效果时停播。网页离线可打开，打印时隐藏装饰。
 
-[规范输入](normalized.json)和[编辑依据](editorial.json)可下载。安装 Skill 后，按 [生成命令](../../skills/ai-marketing-stage-monitor-expert/SKILL.md#生成和验收)复现报告。
+本例使用4道问题、两轮8份豆包合成回答：15次全部引用，7次命中3篇模拟台账内容，按期形成5条作品记录，首次之后重复引用2次，覆盖3道问题。合成输入还包含1条其他平台记录，用于演示排除。没有构造入企前对照，也不冒充真实增长。
+
+下载并解压报告包后打开 `report.html` 可核对CSV。[规范输入](normalized.json)与[编辑依据](editorial.json)均可复现。

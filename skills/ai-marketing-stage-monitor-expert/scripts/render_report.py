@@ -1,8 +1,9 @@
-"""Render verified accounting plus evidence-bound editorial into the locked green/gold skin."""
+"""Render verified accounting plus evidence-bound editorial into the deep-blue/violet animated network theme."""
 from pathlib import Path
 from html import escape
 from urllib.parse import urlsplit
 import argparse,base64,hashlib,json,math,re,shutil,zipfile
+from hero_art import network_markup
 
 ROOT=Path(__file__).resolve().parents[1]
 CORE=[('team','团队内容引用统计'),('team-articles','团队高收录作品明细（文章类）'),('team-nonarticles','团队高收录作品明细（非文章类）'),('team-insights','团队数据核心洞察及策略建议'),('market','大盘内容引用统计'),('market-articles','大盘高收录作品明细（文章类）'),('market-nonarticles','大盘高收录作品明细（非文章类）'),('market-insights','大盘数据核心洞察及策略建议')]
@@ -87,6 +88,13 @@ def work_table(ident,works,team):
         rows.append(row)
     return table(ident,headers,rows)if rows else p('本次该类别未观察到符合范围的引用。','data-note')
 
+def source_bars(sites,total):
+    maximum=max((count for _,count in sites),default=1)
+    out='<ol id="sources-top10" aria-label="高收录信源前十名" style="list-style:none;padding:0">'
+    for rank,(name,count)in enumerate(sites,1):
+        out+='<li class="source-bar-row"><span class="source-rank">'+str(rank).zfill(2)+'</span><div><div class="source-bar-meta"><span>'+e(name)+'</span><span>'+str(count)+'次<small>'+pct(count,total)+'</small></span></div><div class="source-track" aria-hidden="true"><div class="source-bar-fill" style="width:'+str(100*count/maximum)+'%"></div></div></div></li>'
+    return out+'</ol>'+p('条长对比引用次数，占比以全部'+str(total)+'次引用为分母。','data-note')
+
 def core_panels(data,editorial,mode):
     result=[];mr=data['metrics'];rows=data['citation_rows'];matched=[r for r in rows if r['matched']]
     for ident,title in CORE:
@@ -102,7 +110,7 @@ def core_panels(data,editorial,mode):
         elif ident=='market':
             body=table('market-types',['内容类别','不同内容数','累计引用','引用贡献占比'],[[e(t),str(sum(w['content_type']==t for w in data['market_works'])),str(n),pct(n,mr['all_citations'])]for t,n in data['type_totals'].items()])
             sites={r['site']for r in rows};ss=sorted(sites,key=lambda name:-sum(r['site']==name for r in rows))[:10]
-            body+='<h3>高收录信源 Top 10</h3>'+table('sources-top10',['排名','网站／平台','累计引用','贡献占比'],[[str(i),e(name),str(sum(r['site']==name for r in rows)),pct(sum(r['site']==name for r in rows),mr['all_citations'])]for i,name in enumerate(ss,1)])
+            body+='<h3>高收录信源 Top 10</h3>'+source_bars([(name,sum(r['site']==name for r in rows))for name in ss],mr['all_citations'])
         elif ident.startswith('market-')and ident.endswith(('articles','nonarticles')):
             kind='非文章类'if ident.endswith('nonarticles')else'文章类'
             body=work_table(ident+'-table',[w for w in data['market_works']if w['content_type']==kind],False)
@@ -203,7 +211,14 @@ def render(data,ed,mode):
     sections.append(('next','下一阶段策略与执行计划',next_panel(ed))if mode=='overall'else('evidence','数据口径与完整证据',raw_evidence(data)))
     css=(ROOT/'assets/report.css').read_text(encoding='utf-8')
     nav=''.join('<a href="#'+ident+'"><span>'+e(name)+'</span></a>'for ident,name,_ in sections)
-    hero='<div class="hero"><p class="eyebrow">'+e(data['brand']+' · 豆包 · 累计截至'+data['cutoff'])+'</p><h2>'+e(ed['headline'])+'</h2>'+p(ed['lead'],'hero-subtitle')+'<h3 class="hero-metrics-title">累计监测成果</h3><div class="metrics hero-metrics" id="hero-cumulative">'
+    report_name='AI营销整体复盘报告'if mode=='overall'else'AI营销阶段监测报告'
+    simulated=bool(ed.get('simulation',False))
+    notice=p('模拟演示：本页问答、引用、链接与数值均为合成数据，不代表'+data['brand']+'的真实监测或交付成果。','simulation-notice')if simulated else''
+    hero='<div class="hero">'+network_markup()+'<p class="eyebrow">'+e(('模拟演示 · 'if simulated else'')+'累计截至'+data['cutoff'])+'</p><h1 class="report-title"><span class="report-brand">'+e(data['brand'])+'</span><span class="report-name">'+e(report_name)+'</span></h1>'
+    published=ed.get('published_count')
+    if published is not None and (type(published)is not int or published<0):raise ValueError('published_count must be a verified nonnegative integer')
+    hero+=p(('累计登记'+str(published)+'篇内容 · 'if published is not None else'')+'团队累计引用'+str(m['team_r'])+'次','report-subtitle')+p(ed['headline'],'hero-summary')+notice+'</div>'
+    hero+='<div class="performance-panel"><h2 class="performance-heading">累计监测成果</h2><p class="performance-meta">'+e(data['brand']+' · 豆包 · '+str(m['answers'])+'份回答')+'</p><div class="metrics" id="hero-cumulative">'
     for key,label,unit in LABELS:
         hero+='<div class="metric"><div class="metric-label">'+e(label)+'</div><div class="num" data-metric="'+key+'">'+str(m[key])+'<span class="unit">'+unit+'</span></div>'
         if mode=='stage':
@@ -212,7 +227,7 @@ def render(data,ed,mode):
         hero+='</div>'
     hero+='</div>'+p(data['scope_note'],'hero-basis')+'</div>'
     body=''.join(panel(*section)for section in sections)
-    return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>'+e(title)+'</title><style>'+css+'</style></head><body><aside class="sidebar"><div class="sidebar-brand"><span class="brand-mark">'+e(data['brand'][:1])+'</span><div><strong>'+e(data['brand'])+'</strong><span>豆包内容引用监测</span></div></div><div class="nav-heading">'+e(data['cutoff'])+'</div><nav aria-label="报告目录">'+nav+'</nav></aside><main><header class="page-header"><h1>'+e(title)+'</h1><button id="print">打印报告</button></header>'+hero+'<div class="dashboard-grid">'+body+'</div></main><script>'+JS+'</script></body></html>',[x[0]for x in sections]
+    return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>'+e(title)+'</title><style>'+css+'</style></head><body class="report-refined"><aside class="sidebar"><div class="sidebar-brand"><span class="brand-mark">'+e(data['brand'][:1])+'</span><div><strong>'+e(data['brand'])+'</strong><span>豆包内容引用监测</span></div></div><div class="nav-heading">'+e(data['cutoff'])+'</div><nav aria-label="报告目录">'+nav+'</nav></aside><main><header class="page-header"><p class="page-context">'+e(title)+'</p><button id="print">打印报告</button></header>'+hero+'<div class="dashboard-grid">'+body+'</div></main><script>'+JS+'</script></body></html>',[x[0]for x in sections]
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--analysis',required=True);ap.add_argument('--editorial',required=True);ap.add_argument('--out',required=True);a=ap.parse_args()
@@ -220,7 +235,7 @@ def main():
     source=Path(a.analysis);data=json.loads(source.read_text());ed=json.loads(Path(a.editorial).read_text());out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
     result,sections=render(data,ed,mode);target=out/'report.html';target.write_text(result,encoding='utf-8')
     for pth in source.parent.glob('*.csv'):shutil.copy2(pth,out/pth.name)
-    manifest={'mode':mode,'brand':data['brand'],'cutoff':data['cutoff'],'sections':sections,'hero_metrics':{k:data['metrics'][k]for k,_,_ in LABELS},'css_sha256':hashlib.sha256((ROOT/'assets/report.css').read_bytes()).hexdigest(),'report_sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'baseline_present':bool(data.get('baseline')),'browser_visual_check_performed':False,'scope_note':data['scope_note']}
+    manifest={'simulation':bool(ed.get('simulation',False)),'mode':mode,'brand':data['brand'],'cutoff':data['cutoff'],'sections':sections,'hero_metrics':{k:data['metrics'][k]for k,_,_ in LABELS},'css_sha256':hashlib.sha256((ROOT/'assets/report.css').read_bytes()).hexdigest(),'report_sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'baseline_present':bool(data.get('baseline')),'browser_visual_check_performed':False,'scope_note':data['scope_note']}
     (out/'report-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
     with zipfile.ZipFile(out/'report-package.zip','w',zipfile.ZIP_DEFLATED)as z:
         for pth in[target,*sorted(out.glob('*.csv'))]:z.write(pth,pth.name)

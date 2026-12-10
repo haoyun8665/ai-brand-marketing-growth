@@ -2,7 +2,7 @@
 name: ai-marketing-stage-monitor-expert
 description: AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。
 metadata:
-  version: "1.0.1"
+  version: "1.1.0"
   display-name: Step 06 - AI营销阶段监测专家
 ---
 
@@ -25,6 +25,12 @@ metadata:
 4. 结合原答与作品核对品牌进入了哪些选择场景、哪些答案用了具体证据、哪些题仍有缺口。提出下一轮的具体内容、证据和同题复测方法。保留样本量、题库与截止日；真实同口径前测才支持前后对照。AI 描述与企业交付、咨询和成交各自需要相应证据。
 5. 对照 [版式与编辑契约](references/report-contract.md) 写 `editorial.json`，用原答 ID、作品 ID 或已核读来源支撑团队和大盘洞察。只有标题时，把对原作写法的判断留待核实。
 
+## 默认视觉
+
+深蓝底、蓝紫光感、右上角动态节点网络，目录与长表格保持清楚可读。动效由内嵌 CSS/SVG 生成，离线可用，遵循系统减少动态效果设置，打印时隐藏。数据图只按原始数字绘制。
+
+仅当用户明确要求模拟时使用合成记录，并设置 `editorial.json` 的 `simulation: true`；页面醒目标注模拟，链接使用保留示例域名。正式成果使用真实输入，不沿用示例数字。
+
 ## 生成和验收
 
 使用 Python 3.9 或以上版本。路径以已安装技能目录和本次任务目录为准。
@@ -35,6 +41,6 @@ python3 "$SKILL_DIR/scripts/render_report.py" --analysis 统计/analysis.json --
 python3 "$SKILL_DIR/scripts/verify_report.py" --report-dir 正式交付 --analysis 统计/analysis.json
 ```
 
-交付绿金版 `report.html`、引用和作品等 CSV、便携 `report-package.zip`。统计中间文件保留原件映射、排除记录和核对依据。核对引用分类之和、命中逐次记录、分期作品数、重复引用及原题分母。抽查文章、非文章和台账外源行，缺少某类时注明。打开报告验证目录、原答筛选和窄屏阅读条件。
+交付深蓝蓝紫科技风 `report.html`、引用和作品等 CSV、便携 `report-package.zip`。统计中间文件保留原件映射、排除记录和核对依据。交付前严格扫描整份HTML（含折叠原答）和全部CSV的UTF-8编码、替换符及异常控制字符，不能只抽查首屏。核对引用分类之和、命中逐次记录、分期作品数、重复引用及原题分母。抽查文章、非文章和台账外源行，缺少某类时注明。打开报告验证目录、原答筛选和窄屏阅读条件。
 
 安装后运行 `python3 "$SKILL_DIR/scripts/self_test.py"`，用合成记录验证引擎、渲染与勾稽。客户数据分析使用已提供或已授权的资料。重新采集、外发报告和上线由独立任务触发。

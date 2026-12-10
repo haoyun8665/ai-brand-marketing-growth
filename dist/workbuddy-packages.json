@@ -54,10 +54,10 @@
     "id": "ai-marketing-stage-monitor-expert",
     "title": "Step 06 - AI营销阶段监测专家",
     "description": "AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。",
-    "version": "1.0.1",
-    "archive": "ai-marketing-stage-monitor-expert-v1.0.1.zip",
-    "files": 14,
-    "sha256": "424dddb13d1e6628b13b434ba1f51bd71285e885ae41f148e5503cc0b360895a"
+    "version": "1.1.0",
+    "archive": "ai-marketing-stage-monitor-expert-v1.1.0.zip",
+    "files": 15,
+    "sha256": "4e0fd85fdfc1b8e67a79ee5ef8fc6a877c8ae7d2f81950735db447fed077288e"
   },
   {
     "step": "07",

@@ -52,7 +52,7 @@ WorkBuddy 安装列表统一使用「Step 序号 - 原中文专家名」，下�
 
 ![AI营销阶段监测专家使用流程](skills/ai-marketing-stage-monitor-expert/assets/guide-workflow.png)
 
-把各阶段的豆包原答、逐次引用和指定台账逐条核对，交付绿金累计报告、作品底稿和下一轮内容动作。
+把各阶段的豆包原答、逐次引用和指定台账逐条核对，交付深蓝蓝紫动态科技风累计报告、作品底稿和下一轮内容动作。
 
 ### 07 · AI营销官网架构专家
 
@@ -68,7 +68,7 @@ WorkBuddy 安装列表统一使用「Step 序号 - 原中文专家名」，下�
 - [AI营销意图洞察专家：星辰汇实际报告、截图与逐图解读](examples/starlink-intent-discovery/)
 - [AI营销声誉评估专家：查看蓝色初监报告缩略图和完整示例](examples/reputation-evaluation-example/)
 - [AI营销内容策划专家：同题五种选型、整篇缩略图与 Markdown 稿件](examples/content-planning-example/)
-- [AI营销阶段监测专家：查看绿金累计报告缩略图和完整示例](examples/stage-monitor-example/)
+- [AI营销阶段监测专家：查看深蓝蓝紫动态科技风累计报告缩略图和完整示例](examples/stage-monitor-example/)
 
 ## 03 · AI营销平台监测专家
 

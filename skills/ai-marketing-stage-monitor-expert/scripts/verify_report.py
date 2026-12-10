@@ -21,6 +21,10 @@ class Audit(HTMLParser):
 
 def verify(directory,analysis=None,node=None):
     directory=Path(directory);p=directory/'report.html';text=p.read_text();manifest=json.loads((directory/'report-manifest.json').read_text());d=Audit();d.feed(text)
+    for source in [p,*directory.glob('*.csv')]:
+        full=source.read_bytes().decode('utf-8-sig','strict')
+        assert not re.search(r'[\u0080-\u009f\ufffd\x00-\x08\x0b\x0c\x0e-\x1f]',full),'Damaged encoding or control character: '+source.name
+    if manifest.get('simulation'):assert '模拟演示' in text,'Simulation must be visible in the report'
     assert len(d.ids)==len(set(d.ids)),'Duplicate HTML anchors'
     assert d.sections==manifest['sections'],'Section order changed'
     for h in d.hrefs:

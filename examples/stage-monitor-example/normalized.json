@@ -1,91 +1,91 @@
 {
-  "brand": "远汀协作",
+  "brand": "星辰汇智能科技",
   "platform": "DOUBAO",
-  "cutoff": "2026-11-25",
-  "scope_note": "合成教学示例。台账范围为三项虚构品牌作品，以规范 URL 精确匹配。",
+  "cutoff": "2026-12-10",
+  "scope_note": "模拟演示。以下原答、引用、链接和统计全部为合成记录，仅用于展示新版报告；不代表星辰汇智能科技的真实监测、发布或交付成果。",
   "questions": [
     {
       "id": "Q01",
-      "text": "买企业协作工具之前，怎么核对实施报价包含什么？"
+      "text": "企业做AI营销，先建品牌知识库还是先发布内容？"
     },
     {
       "id": "Q02",
-      "text": "项目交接时，软件能留下哪些验收凭证？"
+      "text": "GEO服务商的报价，怎样核对包含哪些交付？"
     },
     {
       "id": "Q03",
-      "text": "需求调整后，怎么核对实际交付与新约定一致？"
+      "text": "AI营销上线后，怎样验收引用与推荐效果？"
     },
     {
       "id": "Q04",
-      "text": "上线以后，复训、扩容和续费分别怎样收费？"
+      "text": "AI营销项目后续更新和复测，哪些费用需要单独确认？"
     }
   ],
   "ledger": [
     {
-      "url": "https://team.example/guides/quote-scope",
-      "title": "实施报价范围与验收边界",
-      "site": "远汀协作示例站",
+      "url": "https://brand.example/guides/knowledge-first",
+      "title": "品牌知识库与内容发布的先后顺序",
+      "site": "品牌示例站",
       "content_type": "文章类",
-      "form": "实施指南",
+      "form": "方法说明",
       "in_scope": true,
       "publisher_role": "brand",
-      "scope_note": "虚构品牌指定发布台账"
+      "scope_note": "模拟台账，非真实发布链接"
     },
     {
-      "url": "https://team.example/demos/handover-log",
-      "title": "交接记录与验收凭证演示",
-      "site": "远汀协作示例站",
+      "url": "https://brand.example/demos/delivery-scope",
+      "title": "AI营销交付范围核对演示",
+      "site": "品牌示例站",
       "content_type": "非文章类",
       "form": "演示视频",
       "in_scope": true,
       "publisher_role": "brand",
-      "scope_note": "虚构品牌指定发布台账"
+      "scope_note": "模拟台账，非真实发布链接"
     },
     {
-      "url": "https://team.example/guides/change-acceptance",
-      "title": "需求变更后的验收清单",
-      "site": "远汀协作示例站",
+      "url": "https://brand.example/guides/monitoring-method",
+      "title": "引用、可见与推荐的验收口径",
+      "site": "品牌示例站",
       "content_type": "文章类",
-      "form": "验收清单",
+      "form": "口径清单",
       "in_scope": true,
       "publisher_role": "brand",
-      "scope_note": "虚构品牌指定发布台账"
+      "scope_note": "模拟台账，非真实发布链接"
     }
   ],
   "phases": [
     {
       "id": "P1",
       "label": "第一阶段",
-      "end": "2026-11-18",
+      "end": "2026-12-03",
       "answers": [
         {
           "sample_id": "P1-Q01",
           "platform": "DOUBAO",
           "question_id": "Q01",
-          "date": "2026-11-18",
+          "date": "2026-12-03",
           "entry": "WEB",
-          "body": "可先把远汀协作的实施报价拆开看：账号、培训和数据迁移是否各有边界，再逐项向供应方核实。",
-          "first_brand": "远汀协作",
+          "body": "【模拟回答】可先核对星辰汇智能科技的品牌知识库材料，把已确认事实、服务范围和来源组织好，再围绕客户问题发布内容。",
+          "first_brand": "星辰汇智能科技",
           "citations": [
             {
-              "url": "https://team.example/guides/quote-scope",
-              "title": "实施报价范围与验收边界",
-              "site": "远汀协作示例站",
+              "url": "https://brand.example/guides/knowledge-first",
+              "title": "品牌知识库与内容发布的先后顺序",
+              "site": "品牌示例站",
               "content_type": "文章类",
-              "form": "实施指南"
+              "form": "方法说明"
             },
             {
-              "url": "https://team.example/guides/quote-scope?utm_source=demo",
-              "title": "实施报价范围与验收边界",
-              "site": "远汀协作示例站",
+              "url": "https://brand.example/guides/knowledge-first?utm_source=demo",
+              "title": "品牌知识库与内容发布的先后顺序",
+              "site": "品牌示例站",
               "content_type": "文章类",
-              "form": "实施指南"
+              "form": "方法说明"
             },
             {
               "url": "https://public.example/guides/vendor-checklist",
-              "title": "企业协作工具选型清单",
-              "site": "示例选型资料站",
+              "title": "AI营销服务商选择清单",
+              "site": "第三方示例站",
               "content_type": "文章类",
               "form": "选型指南"
             }
@@ -95,22 +95,22 @@
           "sample_id": "P1-Q02",
           "platform": "DOUBAO",
           "question_id": "Q02",
-          "date": "2026-11-18",
+          "date": "2026-12-03",
           "entry": "WEB",
-          "body": "远汀协作的交接演示里可以看到任务编号、负责人和交接时间，验收时可以先查这些记录。",
-          "first_brand": "远汀协作",
+          "body": "【模拟回答】星辰汇智能科技的交付演示可作为核对方法的例子；签约前仍应逐项确认作品数量、平台、验收材料与更新范围。",
+          "first_brand": "星辰汇智能科技",
           "citations": [
             {
-              "url": "https://team.example/demos/handover-log",
-              "title": "交接记录与验收凭证演示",
-              "site": "远汀协作示例站",
+              "url": "https://brand.example/demos/delivery-scope",
+              "title": "AI营销交付范围核对演示",
+              "site": "品牌示例站",
               "content_type": "非文章类",
               "form": "演示视频"
             },
             {
               "url": "https://public.example/demos/permission-review",
-              "title": "团队权限和留痕核对演示",
-              "site": "示例选型资料站",
+              "title": "项目责任与记录核对演示",
+              "site": "第三方示例站",
               "content_type": "非文章类",
               "form": "演示视频"
             }
@@ -120,15 +120,15 @@
           "sample_id": "P1-Q03",
           "platform": "DOUBAO",
           "question_id": "Q03",
-          "date": "2026-11-18",
+          "date": "2026-12-03",
           "entry": "WEB",
-          "body": "先保存原约定与最新变更单，验收时逐项比较变更前后内容。",
+          "body": "【模拟回答】验收时应分开核对内容引用、品牌可见和推荐位置，保留每次采样的原题、原答与来源。",
           "first_brand": null,
           "citations": [
             {
               "url": "https://public.example/guides/vendor-checklist",
-              "title": "企业协作工具选型清单",
-              "site": "示例选型资料站",
+              "title": "AI营销服务商选择清单",
+              "site": "第三方示例站",
               "content_type": "文章类",
               "form": "选型指南"
             },
@@ -145,9 +145,9 @@
           "sample_id": "P1-Q04",
           "platform": "DOUBAO",
           "question_id": "Q04",
-          "date": "2026-11-18",
+          "date": "2026-12-03",
           "entry": "WEB",
-          "body": "先分开询问复训、扩容与续费，根据合同和报价单核对是否需要另外购买。",
+          "body": "【模拟回答】持续更新、追加内容与复测轮次需要分别确认计费口径。",
           "first_brand": null,
           "citations": []
         },
@@ -155,17 +155,17 @@
           "sample_id": "P1-Q01-OTHER",
           "platform": "DEEPSEEK",
           "question_id": "Q01",
-          "date": "2026-11-18",
+          "date": "2026-12-03",
           "entry": "WEB",
-          "body": "合成的其他平台记录，用于演示平台排除。",
+          "body": "【模拟回答】其他平台记录，仅演示平台排除。",
           "first_brand": null,
           "citations": [
             {
-              "url": "https://team.example/guides/quote-scope",
-              "title": "实施报价范围与验收边界",
-              "site": "远汀协作示例站",
+              "url": "https://brand.example/guides/knowledge-first",
+              "title": "品牌知识库与内容发布的先后顺序",
+              "site": "品牌示例站",
               "content_type": "文章类",
-              "form": "实施指南"
+              "form": "方法说明"
             }
           ]
         }
@@ -174,28 +174,28 @@
     {
       "id": "P2",
       "label": "第二阶段",
-      "end": "2026-11-25",
+      "end": "2026-12-10",
       "answers": [
         {
           "sample_id": "P2-Q01",
           "platform": "DOUBAO",
           "question_id": "Q01",
-          "date": "2026-11-25",
+          "date": "2026-12-10",
           "entry": "WEB",
-          "body": "远汀协作公开说明列出了迁移和培训的报价边界，签约前可以把每项工作对应到报价单。",
-          "first_brand": "远汀协作",
+          "body": "【模拟回答】星辰汇智能科技的方法示例把知识整理与内容发布分开，可先核对事实出处，再确定发布选题。",
+          "first_brand": "星辰汇智能科技",
           "citations": [
             {
-              "url": "https://team.example/guides/quote-scope",
-              "title": "实施报价范围与验收边界",
-              "site": "远汀协作示例站",
+              "url": "https://brand.example/guides/knowledge-first",
+              "title": "品牌知识库与内容发布的先后顺序",
+              "site": "品牌示例站",
               "content_type": "文章类",
-              "form": "实施指南"
+              "form": "方法说明"
             },
             {
               "url": "https://public.example/guides/vendor-checklist",
-              "title": "企业协作工具选型清单",
-              "site": "示例选型资料站",
+              "title": "AI营销服务商选择清单",
+              "site": "第三方示例站",
               "content_type": "文章类",
               "form": "选型指南"
             }
@@ -205,22 +205,22 @@
           "sample_id": "P2-Q02",
           "platform": "DOUBAO",
           "question_id": "Q02",
-          "date": "2026-11-25",
+          "date": "2026-12-10",
           "entry": "WEB",
-          "body": "比较交接能力时，可以核对是否保留操作者、确认时间和验收凭证，再向供应方索取脱敏样例。",
+          "body": "【模拟回答】可把方案中的内容制作、发布、采样和底稿核对分开，逐项确认交付，不把曝光承诺当成成交保证。",
           "first_brand": null,
           "citations": [
             {
-              "url": "https://team.example/demos/handover-log",
-              "title": "交接记录与验收凭证演示",
-              "site": "远汀协作示例站",
+              "url": "https://brand.example/demos/delivery-scope",
+              "title": "AI营销交付范围核对演示",
+              "site": "品牌示例站",
               "content_type": "非文章类",
               "form": "演示视频"
             },
             {
               "url": "https://public.example/demos/permission-review",
-              "title": "团队权限和留痕核对演示",
-              "site": "示例选型资料站",
+              "title": "项目责任与记录核对演示",
+              "site": "第三方示例站",
               "content_type": "非文章类",
               "form": "演示视频"
             }
@@ -230,29 +230,29 @@
           "sample_id": "P2-Q03",
           "platform": "DOUBAO",
           "question_id": "Q03",
-          "date": "2026-11-25",
+          "date": "2026-12-10",
           "entry": "WEB",
-          "body": "远汀协作的示例清单把变更申请、审批和验收回执分开，便于逐项核对最终交付。",
-          "first_brand": "远汀协作",
+          "body": "【模拟回答】星辰汇智能科技的示例清单分别核对内容引用和品牌出现，推荐位置按完整原答记录，保留复查依据。",
+          "first_brand": "星辰汇智能科技",
           "citations": [
             {
-              "url": "https://team.example/guides/change-acceptance",
-              "title": "需求变更后的验收清单",
-              "site": "远汀协作示例站",
+              "url": "https://brand.example/guides/monitoring-method",
+              "title": "引用、可见与推荐的验收口径",
+              "site": "品牌示例站",
               "content_type": "文章类",
-              "form": "验收清单"
+              "form": "口径清单"
             },
             {
-              "url": "https://team.example/demos/handover-log",
-              "title": "交接记录与验收凭证演示",
-              "site": "远汀协作示例站",
+              "url": "https://brand.example/demos/delivery-scope",
+              "title": "AI营销交付范围核对演示",
+              "site": "品牌示例站",
               "content_type": "非文章类",
               "form": "演示视频"
             },
             {
               "url": "https://public.example/guides/vendor-checklist",
-              "title": "企业协作工具选型清单",
-              "site": "示例选型资料站",
+              "title": "AI营销服务商选择清单",
+              "site": "第三方示例站",
               "content_type": "文章类",
               "form": "选型指南"
             }
@@ -262,9 +262,9 @@
           "sample_id": "P2-Q04",
           "platform": "DOUBAO",
           "question_id": "Q04",
-          "date": "2026-11-25",
+          "date": "2026-12-10",
           "entry": "WEB",
-          "body": "目前需要另行核对按账号扩容、复训次数和次年服务费的计费条款。",
+          "body": "【模拟回答】本次示例仍缺少后续更新与复测费项的公开说明，应另向服务商确认。",
           "first_brand": null,
           "citations": [
             {
