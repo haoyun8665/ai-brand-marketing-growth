@@ -2,7 +2,7 @@
 name: brandchecker
 description: AI营销平台监测专家：采集四个AI平台的回答与引用，正式检测按积分结算。
 metadata:
-  version: "0.1.13-series.2"
+  version: "0.1.13-series.3"
   display-name: 03Brand Checker
   upstream-version: 0.1.13
 ---

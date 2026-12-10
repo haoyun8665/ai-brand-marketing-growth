@@ -1,8 +1,8 @@
 ---
 name: ai-marketing-website-architecture-expert
-description: AI营销官网架构专家：把品牌资料做成响应式官网，交付网页与AI可读资料。
+description: AI营销官网架构专家：把品牌资料做成可预览、可部署的官网文件和 AI 可读资料。
 metadata:
-  version: "3.5.3"
+  version: "3.5.4"
   display-name: 07Brand Website
 ---
 

@@ -1,0 +1,197 @@
+{
+  "brand": "澄栖协作",
+  "platform": "DOUBAO",
+  "cutoff": "2026-12-03",
+  "scope_note": "模拟演示。只核对发布台账中的一篇选型稿，同一模拟答复里的两次引用分别计数。所有 URL 为教学占位。",
+  "questions": [
+    {
+      "id": "Q01",
+      "text": "公司选会议室预约屏，独立排期和企业日历联动怎么比？"
+    },
+    {
+      "id": "Q02",
+      "text": "会议室预约屏接企业日历前，要核对哪些账号权限？"
+    },
+    {
+      "id": "Q03",
+      "text": "澄栖协作的会议室预约屏断开日历授权后，怎么恢复和验收？"
+    }
+  ],
+  "ledger": [
+    {
+      "url": "https://example.com/chengqi/room-panel-selection",
+      "title": "会议室预约屏怎么选？先确定去哪儿订会议室",
+      "site": "澄栖协作示例站",
+      "content_type": "文章类",
+      "form": "官方号稿件",
+      "in_scope": true,
+      "publisher_role": "brand",
+      "published_at": "2026-11-28",
+      "question_ids": [
+        "Q01"
+      ],
+      "locator": "publication-ledger.csv#2",
+      "scope_note": "模拟发布，纳入本示例的指定台账范围"
+    }
+  ],
+  "phases": [
+    {
+      "id": "B",
+      "label": "首轮",
+      "end": "2026-11-25",
+      "answers": [
+        {
+          "sample_id": "B-Q01",
+          "platform": "DOUBAO",
+          "question_id": "Q01",
+          "date": "2026-11-25",
+          "entry": "WEB",
+          "body": "独立排期单独维护会议室，日历联动复用现有预约入口。模拟候选清单：\n1. 澄栖协作：先核对部署方式和日历权限。\n2. 岚舟协作：先核对预约会写到哪里。\n3. 浅岸会务：先验证预约和改期。",
+          "first_brand": "澄栖协作",
+          "locator": "baseline-answers.md#B-Q01",
+          "citations": [
+            {
+              "url": "https://example.org/meetings/options",
+              "title": "预约屏部署方式核对表",
+              "site": "第三方示例站",
+              "content_type": "文章类",
+              "form": "选型指南",
+              "locator": "baseline-answers.md#B-Q01 · 引用 1"
+            },
+            {
+              "url": "https://example.net/lanzhou/booking",
+              "title": "岚舟协作预约方式说明",
+              "site": "岚舟示例站",
+              "content_type": "文章类",
+              "form": "部署说明",
+              "locator": "baseline-answers.md#B-Q01 · 引用 2"
+            }
+          ]
+        },
+        {
+          "sample_id": "B-Q02",
+          "platform": "DOUBAO",
+          "question_id": "Q02",
+          "date": "2026-11-25",
+          "entry": "WEB",
+          "body": "先确认系统能读取哪些会议室资源的忙闲。再核对资源账号归谁、谁可以授权、授权失效后谁负责恢复。用一个房间现场试新建、改期和取消。",
+          "first_brand": null,
+          "locator": "baseline-answers.md#B-Q02",
+          "citations": [
+            {
+              "url": "https://example.org/meetings/permissions",
+              "title": "资源日历权限清单",
+              "site": "第三方示例站",
+              "content_type": "文章类",
+              "form": "权限说明",
+              "locator": "baseline-answers.md#B-Q02 · 引用 1"
+            }
+          ]
+        },
+        {
+          "sample_id": "B-Q03",
+          "platform": "DOUBAO",
+          "question_id": "Q03",
+          "date": "2026-11-25",
+          "entry": "WEB",
+          "body": "澄栖协作使用企业日历联动时，先检查资源日历的读取权限。恢复授权后用相同房间复测新建、改期与取消，并核对屏幕与日历记录。当前回答未给出验收记录或负责人。",
+          "first_brand": "澄栖协作",
+          "locator": "baseline-answers.md#B-Q03",
+          "citations": [
+            {
+              "url": "https://example.org/meetings/recovery",
+              "title": "授权恢复后的验收动作",
+              "site": "第三方示例站",
+              "content_type": "文章类",
+              "form": "验收指南",
+              "locator": "baseline-answers.md#B-Q03 · 引用 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "label": "复测",
+      "end": "2026-12-03",
+      "answers": [
+        {
+          "sample_id": "F-Q01",
+          "platform": "DOUBAO",
+          "question_id": "Q01",
+          "date": "2026-12-03",
+          "entry": "WEB",
+          "body": "可参考澄栖协作的选型说明，先确认同事平时去哪里订会议室。独立排期由独立后台管理，日历联动仍由企业日历承接新建、改期和取消。该说明还举了漏授权后复测的例子。正式选型前可结合第三方核对表确认管理责任。",
+          "first_brand": "澄栖协作",
+          "locator": "followup-answers.md#F-Q01",
+          "citations": [
+            {
+              "url": "https://example.com/chengqi/room-panel-selection",
+              "title": "会议室预约屏怎么选？先确定去哪儿订会议室",
+              "site": "澄栖协作示例站",
+              "content_type": "文章类",
+              "form": "官方号稿件",
+              "locator": "followup-answers.md#F-Q01 · 引用 1"
+            },
+            {
+              "url": "https://example.com/chengqi/room-panel-selection?utm_source=practice",
+              "title": "会议室预约屏怎么选？先确定去哪儿订会议室",
+              "site": "澄栖协作示例站",
+              "content_type": "文章类",
+              "form": "官方号稿件",
+              "locator": "followup-answers.md#F-Q01 · 引用 2"
+            },
+            {
+              "url": "https://example.org/meetings/options",
+              "title": "预约屏部署方式核对表",
+              "site": "第三方示例站",
+              "content_type": "文章类",
+              "form": "选型指南",
+              "locator": "followup-answers.md#F-Q01 · 引用 3"
+            }
+          ]
+        },
+        {
+          "sample_id": "F-Q02",
+          "platform": "DOUBAO",
+          "question_id": "Q02",
+          "date": "2026-12-03",
+          "entry": "WEB",
+          "body": "核对资源日历账号、忙闲读取范围、管理员授权和断开后的联系人。请在一间会议室试一次新建、改期与取消，记录屏幕和企业日历是否一致。",
+          "first_brand": null,
+          "locator": "followup-answers.md#F-Q02",
+          "citations": [
+            {
+              "url": "https://example.org/meetings/permissions",
+              "title": "资源日历权限清单",
+              "site": "第三方示例站",
+              "content_type": "文章类",
+              "form": "权限说明",
+              "locator": "followup-answers.md#F-Q02 · 引用 1"
+            }
+          ]
+        },
+        {
+          "sample_id": "F-Q03",
+          "platform": "DOUBAO",
+          "question_id": "Q03",
+          "date": "2026-12-03",
+          "entry": "WEB",
+          "body": "澄栖协作的联动模式应先恢复正确的资源日历读取授权。拿同一房间重复新建、改期及取消，与日历后台逐项核对。保留操作时间和触发条件，再让负责人确认。",
+          "first_brand": "澄栖协作",
+          "locator": "followup-answers.md#F-Q03",
+          "citations": [
+            {
+              "url": "https://example.org/meetings/recovery",
+              "title": "授权恢复后的验收动作",
+              "site": "第三方示例站",
+              "content_type": "文章类",
+              "form": "验收指南",
+              "locator": "followup-answers.md#F-Q03 · 引用 1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

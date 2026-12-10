@@ -4,9 +4,9 @@
 
 客户向 AI 问「怎么选」时，先用原题实测平台怎样回答、推荐谁、引用什么。根据初监发现补齐品牌事实、官方内容和官网页面。内容发布后，用同一批核心问题复测，按原答和引用核对变化。
 
-打开下表的 Skill 链接，可查看安装包和可复制的使用提示词。
+点下表的 Skill 链接，页面顶部可以直接下载 ZIP。在 WorkBuddy 里上传 ZIP 后，去「已安装」确认名称，再到对话框输入 `/` 选用。
 
-[WorkBuddy 安装与升级](guides/workbuddy-installation.md) · [查看完整工作流程和验收](guides/workflow.md)
+[WorkBuddy 安装与升级](guides/workbuddy-installation.md) · [跟做三题同题示例](examples/first-project/) · [完整工作流程和验收](guides/workflow.md)
 
 ## 七个 Skill 一览
 
@@ -18,7 +18,7 @@
 | AI营销声誉评估专家 | [04Brand Assessment](skills/ai-marketing-reputation-evaluation-expert/) | 首次监测的原题、完整回答和逐次引用 | 品牌声誉初监报告、六项后续工作 |
 | AI营销内容策划专家 | [05Brand Create](skills/official-geo-article/) | 优先回答的客户问题和经核实的品牌证据 | 内容选型、官方号审阅稿、标题、信源和 FAQ |
 | AI营销阶段监测专家 | [06Brand Tracker](skills/ai-marketing-stage-monitor-expert/) | 分阶段的豆包原答、原题和实际发布台账 | 阶段监测报告、引用与作品 CSV、下一轮内容动作 |
-| AI营销官网架构专家 | [07Brand Website](skills/ai-marketing-website-architecture-expert/) | 经审核的品牌、服务、证据和联系资料 | 响应式官网、`llms.txt`、`schema.jsonld` |
+| AI营销官网架构专家 | [07Brand Website](skills/ai-marketing-website-architecture-expert/) | 经审核的品牌、服务、证据和联系资料 | 可预览、可部署的官网文件、`llms.txt`、`schema.jsonld` |
 
 ## 七个 Skill 怎么串起来
 
@@ -55,7 +55,7 @@
 
 ![配置采集环境，设置检测范围，预估积分后检测，保存回答与引用](assets/platform-monitor-workflow.png)
 
-[安装与用法](skills/ai-marketing-platform-monitor-expert/) · [采集与积分说明](guides/ai-marketing-platform-monitor.md) · [官方桌面客户端下载](https://brandcheck.starlinkgeo.cn/site/download.html)
+[安装与用法](skills/ai-marketing-platform-monitor-expert/) · [采集与积分说明](guides/ai-marketing-platform-monitor.md) · [BrandChecker 独立桌面端及官方原版入口](https://brandcheck.starlinkgeo.cn/site/download.html)
 
 <details>
 <summary>初始化、积分与旧版识别</summary>
@@ -66,7 +66,7 @@
 帮我初始化 AI营销平台监测专家，先配置账号和采集浏览器。
 ```
 
-初始化免扣点。正式采集前会展示题目、目标平台、账户余额和预计最高积分消耗，确认后开始。完成后提供实际扣点回执，费用以当次报价和账号权益为准。 [官方 Skill 说明](https://brandcheck.starlinkgeo.cn/site/skills/brandchecker.zip)
+初始化免扣点。正式采集前会展示题目、目标平台、账户余额和预计最高积分消耗，确认后开始。完成后提供实际扣点回执，费用以当次报价和账号权益为准。 [官方原版 Skill ZIP](https://brandcheck.starlinkgeo.cn/site/skills/brandchecker.zip)
 
 如果技能列表仍显示旧名称「BrandChecker 品牌检测」，按[旧版修复说明](guides/workbuddy-installation.md)用本系列完整包覆盖更新。
 
@@ -74,7 +74,7 @@
 
 ### 04 · AI营销声誉评估专家
 
-第一次采集完成后，用初监报告看品牌在哪些需求里被看见、有没有进前三推荐，以及客户点名查品牌时哪些说法还缺证据。
+第一次采集完成后，用初监报告看品牌在哪些需求里被看见、有没有进前三推荐，以及客户点名查品牌时哪些说法还缺证据。附发布台账后，内容引用率按命中自家内容的回答份数除以有效回答总数计算。
 
 ![读取首次原答，复算可见度、前三与引用，判断认知缺口，交付初监报告](skills/ai-marketing-reputation-evaluation-expert/assets/guide-workflow.png)
 
@@ -90,7 +90,7 @@
 
 ### 06 · AI营销阶段监测专家
 
-内容上线后，用同题的豆包原答与发布台账核对哪篇作品在哪道题、哪个阶段被引用，也能看到哪些问题还缺资料。有同口径前测时，可以继续核对前后变化。
+内容上线后，用同题的豆包原答与发布台账核对哪篇作品在哪道题、哪个阶段被引用，也能看到哪些问题还缺资料。团队引用份额按命中台账的引用次数除以全部引用次数计算。有同口径前测时，可以继续核对前后变化。
 
 ![准备豆包原答与发布台账，逐次匹配引用，查看阶段表现，交付阶段报告与 CSV](skills/ai-marketing-stage-monitor-expert/assets/guide-workflow.png)
 

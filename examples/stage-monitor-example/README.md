@@ -4,7 +4,7 @@
 
 [![深蓝蓝紫动态科技风报告封面预览](preview.svg)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/stage-monitor-example/index.html)
 
-[下载完整HTML](index.html) · [下载HTML与CSV报告包](report-package.zip)
+[下载报告 HTML](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/stage-monitor-example/index.html) · [下载报告与底稿 ZIP](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/stage-monitor-example/report-package.zip)
 
 右上角的节点网络会缓慢移动，光点沿连线流动；系统选择减少动态效果时停播。网页离线可打开，打印时隐藏装饰。
 

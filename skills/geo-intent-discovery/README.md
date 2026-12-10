@@ -1,8 +1,17 @@
 # AI营销意图洞察专家
 
-**系列名称｜02Brand Discover**
+**Skill · 02Brand Discover**
 
 AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。
+
+## 安装到 WorkBuddy
+
+1. [下载 Skill ZIP · v1.0.5](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/geo-intent-discovery-v1.0.5.zip)
+2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
+3. 打开「已安装」，搜索 **02Brand Discover**。
+4. 在对话框输入 `/`，选中 **02Brand Discover**。通过「更多操作 → 添加文件」附上任务资料，再按下方示例发送。
+
+许可涵盖自有品牌内部使用。第三方商业交付或收费集成须按版权方条款另取授权。 [查看 02 许可](LICENSE)
 
 **弄清客户怎样提问、正在做什么决定，以及品牌还需要补齐哪些证据。**
 
@@ -23,21 +32,7 @@ AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI�
 
 五大类分别是：品类需求、品牌验证、竞品对比、交付使用与售后、行业认知与科普。它们是整理问题的角度，客户不必依次经历五个阶段。
 
-## WorkBuddy：复制安装
-
-在WorkBuddy中发送：
-
-```text
-帮我安装「AI营销意图洞察专家」，安装后名称为「02Brand Discover」。
-完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/geo-intent-discovery-v1.0.4.zip
-
-下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
-运行离线安装自检：python3 -B scripts/check_installation.py。
-安装后重新读取实际文件并核对列表：名称为「02Brand Discover」，说明为「AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。」。不能观察到实际列表时，分别说明文件检查和注册状态。
-最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
-```
-
-## 安装后：这样开始
+## 第一次怎么用
 
 必填两项是**品牌名、主营产品或服务的通用叫法**。官网或品牌资料、服务城市、常见竞品、客服与销售原问有就附上。全国线上业务不因总部所在地而只分析一个城市。
 
@@ -59,6 +54,8 @@ AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI�
 - 企业服务：“我们是【公司】，做【业务】，客户通常会比较【替代方案】。结合所附销售原问，整理采购方的决策意图、证据缺口和AI监测题。”
 - 本地门店：“分析【城市】【品牌】的【服务】。区分当地同名主体，结合官网和咨询问题，整理选店、费用、体验及售后意图。”
 
+把生成的 监测题单_可直接导入模型.txt 附给 03，也可每行粘贴一道题。请 03 保留原题和顺序，便于后续同题复测。 [跟做三题示例](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/first-project)
+
 ## Skill示例：星辰汇AI实际跑一遍
 
 使用星辰汇智能科技（南京）有限公司的官网与公司手册服务结构，聚焦GEO优化服务、GEO培训，实际运行了采集、语义归类和渲染。没有导入客户聊天，也没有执行AI平台检测。
@@ -73,11 +70,11 @@ AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI�
 
 **一个簇怎样变成行动：** “收费明细”等问法背后是计算完整预算。截图里的解法依次说明用户任务、AI回答核对标准、内容方向与所需事实：先取得现行分项报价，分清工具积分、服务费和渠道费，再做可复算的费用说明。“缺失”只表示本次输入尚未取得原件，不是断言企业没有材料。
 
-[查看完整示例、生成核验题截图与逐图解读](../../examples/starlink-intent-discovery/) · [下载完整HTML](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/starlink-intent-discovery/index.html) · [查看监测题单](../../examples/starlink-intent-discovery/monitor-prompts.txt)
+[查看完整示例、生成核验题截图与逐图解读](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/starlink-intent-discovery) · [下载完整HTML](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/starlink-intent-discovery/index.html) · [查看监测题单](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/examples/starlink-intent-discovery/monitor-prompts.txt)
 
 ## 与第一个Skill怎样衔接
 
-[AI营销价值场景专家](../ai-marketing-value-scenario-expert/)帮助你解释“客户在什么情况下付费、品牌凭什么进入比较”。本技能进一步整理“这些决定会怎样被提问、拿什么问题监测AI、回答还缺什么证据”。两项可以独立使用；已有场景分析时，把其中的购买任务、适用条件和客户疑问作为本次背景资料。
+[AI营销价值场景专家](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-value-scenario-expert)帮助你解释“客户在什么情况下付费、品牌凭什么进入比较”。本技能进一步整理“这些决定会怎样被提问、拿什么问题监测AI、回答还缺什么证据”。两项可以独立使用；已有场景分析时，把其中的购买任务、适用条件和客户疑问作为本次背景资料。
 
 拿到意图报告后：先用代表问题测试AI现状，保留原问、日期、答案与信源；补齐品牌事实和关键承诺依据，再按决策簇制作内容，通常在2–4周后用同题复测并解释变化。
 
@@ -93,11 +90,9 @@ AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI�
 
 本页 ZIP 为 WorkBuddy 完整安装包。Codex 用户可使用仓库源码完整目录，展示字段由 `agents/openai.yaml` 提供。
 
-下载[完整技能包v1.0.4](../../dist/geo-intent-discovery-v1.0.4.zip)，将解压后的 `geo-intent-discovery` 完整目录放入当前Agent识别的skills目录。Codex用户级目录通常为 `~/.codex/skills/`；其他工具按自身环境安装并重新加载。
+用于手动管理时，将解压后的 `geo-intent-discovery` 完整目录放入当前Agent识别的skills目录。Codex用户级目录通常为 `~/.codex/skills/`；其他工具按自身环境安装并重新加载。
 
-v1.0.2统一安装展示名与中文说明；保留流程图、星辰汇实际示例和原有分析逻辑。
-
-已有同名版本时先备份，再完整替换；中文展示名变化无需重复安装第二份。运行需要Python 3.9+。Skill内的采集、分析辅助与渲染脚本使用标准库，无需另装pip依赖。[SHA256SUMS](../../dist/SHA256SUMS)用于核对下载包。
+已有同一技能时，请按升级说明备份并完整替换。运行需要Python 3.9+。Skill内的采集、分析辅助与渲染脚本使用标准库，无需另装pip依赖。[SHA256SUMS](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/dist/SHA256SUMS)用于核对下载包。
 
 在技能目录运行安装自检：
 
@@ -119,4 +114,21 @@ python3 scripts/run_pipeline.py --check-env --check-network
 
 许可沿用 [LICENSE](LICENSE)：个人学习和企业对自有品牌的内部使用享有免费许可；第三方商业交付与转售须另行获得版权方授权。
 
-安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](../../guides/workbuddy-installation.md)处理。
+安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/workbuddy-installation.md)处理。
+
+<details>
+<summary>通过对话安装（备用）</summary>
+
+在WorkBuddy中发送：
+
+```text
+帮我安装「AI营销意图洞察专家」，安装后名称为「02Brand Discover」。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/geo-intent-discovery-v1.0.5.zip
+
+下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
+运行离线安装自检：python3 -B scripts/check_installation.py。
+安装后重新读取实际文件并核对列表：名称为「02Brand Discover」，说明为「AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
+```
+
+</details>

@@ -1,8 +1,15 @@
 # AI营销阶段监测专家
 
-**系列名称｜06Brand Tracker**
+**Skill · 06Brand Tracker**
 
 AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。
+
+## 安装到 WorkBuddy
+
+1. [下载 Skill ZIP · v1.1.3](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.1.3.zip)
+2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
+3. 打开「已安装」，搜索 **06Brand Tracker**。
+4. 在对话框输入 `/`，选中 **06Brand Tracker**。通过「更多操作 → 添加文件」附上任务资料，再按下方示例发送。
 
 **从 AI 的真实回答里，找出哪些内容被反复引用，哪些问题还缺证据。**
 
@@ -19,23 +26,9 @@ AI品牌营销增长系列第 **06** 个专家。面向企业负责人、品牌�
 - 台账内外分别有哪些常见信源，客户在哪些问题上仍缺少可核对的选择依据。
 - 下一轮要维护哪篇作品、补哪类材料、用哪些原题来复测。
 
-报告保留原题、回答编号和来源位置。团队台账按 URL 或作品 ID 匹配。真实重复引用计入累计引用，作品记录按阶段计算。有同口径前测时才判断前后变化。
+报告保留原题、回答编号和来源位置。团队引用份额按次数计算，分子是台账命中的引用次数，分母是全部引用次数。若要与初监比较回答覆盖比例，请用命中台账的回答份数除以同口径的有效回答份数。团队台账按 URL 或作品 ID 匹配。真实重复引用计入累计引用，作品记录按阶段计算。有同口径前测时才判断前后变化。
 
-## WorkBuddy 安装提示词
-
-在 WorkBuddy 中发送：
-
-```text
-帮我安装「AI营销阶段监测专家」，安装后名称为「06Brand Tracker」。
-完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.1.2.zip
-
-下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
-运行离线安装自检：python3 -B scripts/self_test.py。
-安装后重新读取实际文件并核对列表：名称为「06Brand Tracker」，说明为「AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。」。不能观察到实际列表时，分别说明文件检查和注册状态。
-最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
-```
-
-## 安装后这样开始
+## 第一次怎么用
 
 准备品牌、阶段与截止日、原题清单、豆包原答和逐条引用、指定发布台账。若原题与回答已在同一个导出文件里，可直接提供原文件。已有同题前测或前期原答与引用明细时一并给出，便于续算。
 
@@ -48,14 +41,16 @@ AI品牌营销增长系列第 **06** 个专家。面向企业负责人、品牌�
 前期原答或同题前测：【有就附上】
 重点问题：【哪些作品持续被引用，哪些题仍缺证据】
 
-请核对豆包原答、逐次引用与台账 URL，给出团队和大盘洞察、下一轮内容动作与同题复测建议。交付深蓝蓝紫科技风 HTML 及可复查的 CSV 底稿。
+请核对豆包原答、逐次引用与台账 URL，说清台账中的作品被引用了多少次，以及全部来源中还有哪些值得关注、下一轮内容动作与同题复测建议。交付深蓝蓝紫科技风 HTML 及可复查的 CSV 底稿。
 ```
 
 第 03 个专家的多平台导出可作为输入。宿主先按[数据契约](references/data-contract.md)整理原件，保留原题、回答 ID、平台与原件定位，统计脚本只纳入豆包回答。发布台账记录实际 URL、发布主体和本次纳入范围。缺正文或同口径前测时，相应结论保留未知。报告中的引用变化对应本批样本。
 
+交回 05 或 07 时，请带上原题、能回查的原答编号、被引用的作品和仍缺的证据。要比较前后变化，先核对两轮的题组、平台、入口和分母。 [跟做三题示例](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/first-project)
+
 ## Skill 示例
 
-[下载完整 HTML](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/stage-monitor-example/index.html) · [下载 HTML 和 CSV 底稿](../../examples/stage-monitor-example/report-package.zip) · [查看示例数据及复现说明](../../examples/stage-monitor-example/)
+[下载完整 HTML](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/stage-monitor-example/index.html) · [下载 HTML 和 CSV 底稿](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/examples/stage-monitor-example/report-package.zip) · [查看示例数据及复现说明](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/stage-monitor-example)
 
 示例使用“星辰汇智能科技”的名称，问答、引用和数字均为合成记录，展示从两期原答和作品台账到累计报告的过程。
 
@@ -64,7 +59,7 @@ AI品牌营销增长系列第 **06** 个专家。面向企业负责人、品牌�
 
 本页 ZIP 为 WorkBuddy 完整安装包。Codex 用户可使用仓库源码完整目录，展示字段由 `agents/openai.yaml` 提供。
 
-下载 [完整技能包 v1.1.2](../../dist/ai-marketing-stage-monitor-expert-v1.1.2.zip)，将解压后的 `ai-marketing-stage-monitor-expert` 完整目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。其他工具按当前环境安装并重新加载。运行脚本需要 Python 3.9+，原始 Excel 和其他导出由宿主读取。[SHA256SUMS](../../dist/SHA256SUMS) 可用于校验下载包。
+下载 [完整技能包 v1.1.3](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/dist/ai-marketing-stage-monitor-expert-v1.1.3.zip)，将解压后的 `ai-marketing-stage-monitor-expert` 完整目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。其他工具按当前环境安装并重新加载。运行脚本需要 Python 3.9+，原始 Excel 和其他导出由宿主读取。[SHA256SUMS](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/dist/SHA256SUMS) 可用于校验下载包。
 
 在技能目录运行：
 
@@ -76,4 +71,21 @@ python3 scripts/self_test.py
 
 </details>
 
-安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](../../guides/workbuddy-installation.md)处理。
+安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/workbuddy-installation.md)处理。
+
+<details>
+<summary>通过对话安装（备用）</summary>
+
+在 WorkBuddy 中发送：
+
+```text
+帮我安装「AI营销阶段监测专家」，安装后名称为「06Brand Tracker」。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.1.3.zip
+
+下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
+运行离线安装自检：python3 -B scripts/self_test.py。
+安装后重新读取实际文件并核对列表：名称为「06Brand Tracker」，说明为「AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
+```
+
+</details>

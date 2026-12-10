@@ -1,49 +1,44 @@
 # WorkBuddy 安装与升级
 
-在 WorkBuddy 技能列表中，按 `01Brand Value` 到 `07Brand Website` 的系列名称查找。每项附有中文用途说明。
+每个 Skill 都有独立 ZIP。先点下表对应的 Skill，在详情页顶部下载需要的一项。第一次使用 WorkBuddy 可先安装桌面客户端。 [WorkBuddy 官网](https://www.workbuddy.cn/)
 
-| 中文名称 | 系列名称 | 用途 |
+| 角色 | Skill | 第一次能做什么 |
 | --- | --- | --- |
-| AI营销价值场景专家 | 01Brand Value | 找准客户为什么买，输出品牌价值场景卡。 |
-| AI营销意图洞察专家 | 02Brand Discover | 整理客户会怎么问，输出意图地图和AI监测题单。 |
-| AI营销平台监测专家 | 03Brand Checker | 采集四个AI平台的回答与引用，正式检测按积分结算。 |
-| AI营销声誉评估专家 | 04Brand Assessment | 分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。 |
-| AI营销内容策划专家 | 05Brand Create | 把客户问题和品牌证据，写成可发布的GEO文章。 |
-| AI营销阶段监测专家 | 06Brand Tracker | 核对内容台账与AI引用，评估阶段成果和下一步动作。 |
-| AI营销官网架构专家 | 07Brand Website | 把品牌资料做成响应式官网，交付网页与AI可读资料。 |
+| AI营销价值场景专家 | [01Brand Value](../skills/ai-marketing-value-scenario-expert/) | 梳理客户的购买场景，拿到品牌价值场景卡。 |
+| AI营销意图洞察专家 | [02Brand Discover](../skills/geo-intent-discovery/) | 整理客户怎么问，拿到意图地图和监测题单。 |
+| AI营销平台监测专家 | [03Brand Checker](../skills/ai-marketing-platform-monitor-expert/) | 实测选定平台的回答和引用。首次使用还需初始化采集。 |
+| AI营销声誉评估专家 | [04Brand Assessment](../skills/ai-marketing-reputation-evaluation-expert/) | 用首轮原答做初监，找出需要优先补齐的资料。 |
+| AI营销内容策划专家 | [05Brand Create](../skills/official-geo-article/) | 把一个客户问题写成供审核的官方号 GEO 稿件。 |
+| AI营销阶段监测专家 | [06Brand Tracker](../skills/ai-marketing-stage-monitor-expert/) | 将分期豆包原答和发布台账核对，定位被引用的作品。 |
+| AI营销官网架构专家 | [07Brand Website](../skills/ai-marketing-website-architecture-expert/) | 把品牌资料做成可预览、可部署的官网文件和 AI 可读资料。 |
 
-## 新安装
+## 第一次安装
 
-1. 打开对应技能页，复制“WorkBuddy 安装提示词”，或下载该页链接的最新完整 ZIP。
-2. 导入整个包，保留 SKILL.md、scripts、references、assets 和 agents，不要把 GitHub 网页或 README 当成技能入口。
-3. 安装后在 WorkBuddy 的“专家·技能·连接器 → 技能 → 已安装”检查名称和中文说明，再按该技能页运行离线检查。只通过文件检查时，不能说已经在界面注册成功。
+1. 打开对应 Skill，点击页首「下载 Skill ZIP」。
+2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择下载的 ZIP。
+3. 打开「已安装」，搜索上表对应的 Skill 名称。
+4. 在对话框输入 `/`，选中该 Skill。用「更多操作 → 添加文件」交任务资料，按该页的「第一次怎么用」发送。
 
-## 已安装的旧版本
+想试完整流程，可以用同一份三题题单从首轮诊断练到复测。 [跟做三题示例](../examples/first-project/) · [WorkBuddy 技能导入说明](https://cloud.tencent.com/document/product/1831/134432)
 
-先把同一技能的旧目录备份到 **skills 扫描目录之外**，再完整替换。不要把 -old、-backup 或备份子目录继续放在 skills 中；不要删除历史报告、账号授权或采集浏览器配置。重新打开技能列表；缓存未更新时按当前客户端提供的重新加载方式操作。
+## 03 Brand Checker 首次使用
 
-第一项曾用过 `1-chang-jing-dong-cha-zhuan-jia-skill` 和带 `-old` 的目录。第二项的内部标识是 `geo-intent-discovery`。第三项沿用 `brandchecker` 的底层账号与采集器。它们都是同一能力的旧名或内部标识，不应重复启用。
+在 WorkBuddy 里选择 **03Brand Checker**，按技能页做账号和采集浏览器初始化。需要 Node.js 18 或以上、Chrome 或 Edge、星辰汇统一账号。正式采集前确认题单、平台和本次报价。独立桌面端和官方原版 Skill 从 BrandChecker 官网获取。 [03 平台、账号及积分说明](ai-marketing-platform-monitor.md)
 
-## 给已安装用户的修复提示词
+## 升级已有技能
 
-```text
-请按这个仓库各技能页的最新完整安装包，修复我已安装的 AI品牌营销增长系列技能：
-https://github.com/haoyun8665/ai-brand-marketing-growth
+先备份同一技能的旧目录到技能扫描范围外，再导入新版 ZIP 或完整换包。安装后从「已安装」核对是否启用了正确的 Skill。升级时保留旧报告、账号授权和采集浏览器配置。
 
-只升级我已经安装的项，保留账号、采集浏览器和历史报告。先把旧技能目录备份到 skills 扫描目录之外，再完整替换。不要按网页重写 SKILL.md，不要把备份作为另一个技能安装。
+原有的 `1-chang-jing-dong-cha-zhuan-jia-skill`、`geo-intent-discovery`、`brandchecker` 等名称可用于识别旧安装或内部标识。已有同一个 Skill 时，按上面的方法升级。
 
-完成后逐项重新读取已安装文件，核对系列名称、编号与中文说明，并检查 WorkBuddy 的实际列表。只完成文件验证时如实说明；本次不发起客户分析或积分采集。
-```
+<details>
+<summary>通过对话安装与排错</summary>
 
-## 安装包为什么与源码不同
+各 Skill 页底部有可复制的安装提示词。采用这条路径后，也回到「已安装」确认对应名称。显示异常时先核对解压后的完整目录、`SKILL.md` 和包内资源，再按客户端方式刷新技能列表。
 
-内部标识是工具识别和升级用的，展示名是给人看的。修改 ZIP 文件名或 README 标题不会自动修正安装列表。
+用户级或项目级手动安装时，放入的是包含 `SKILL.md` 的完整技能目录。WorkBuddy 包中的 `display_name` 和 `description_zh` 用于展示。Codex 的展示字段来自 `agents/openai.yaml`。旧目录曾带 UTF-8 BOM 时，可重新下载完整 ZIP 修复。
 
-仓库的标准 SKILL.md 保留兼容的内部标识，使用简短中文 description；Codex 展示名由 agents/openai.yaml 提供。WorkBuddy 完整包在同一份源码上补入其原生 display_name、displayName 和中文 description_zh 字段。对应配置保存在 agents/workbuddy.json，使用 scripts/build_workbuddy_packages.py 可离线重建，不依赖安装时临时改写。
+可用包清单和 SHA256 核对下载文件。各 Skill 页列有针对该包的离线检查。 [安装包清单](../dist/workbuddy-packages.json) · [SHA256 校验清单](../dist/SHA256SUMS) · [WorkBuddy 开放平台字段说明](https://open.workbuddy.cn/docs/skill)
 
-WorkBuddy ZIP 使用 UTF-8 无 BOM 格式。旧版第一项曾带 BOM，可能令读取器无法识别开头的 YAML 标记，把整段元数据当作说明显示。新版源文件与安装包均检查这一点。
-
-第 03 项的本系列包只调整展示字段与说明，保留官方启动器、版本信任文件和采集契约；官网原包仍可能显示其底层产品名，使用本仓库链接的系列包才能获得统一名称。官网桌面程序入口仍保留在对应技能页。
-
-字段依据：[WorkBuddy 官方技能说明](https://open.workbuddy.cn/docs/skill)。新版完整包已逐个解压核对系列名称。不同客户端版本的实际显示，以导入后的技能列表为准。
+</details>
 

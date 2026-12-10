@@ -1,0 +1,449 @@
+{
+  "brand_display": "澄栖协作",
+  "products": [
+    {
+      "id": "chengqi",
+      "label": "澄栖协作"
+    }
+  ],
+  "sample_date": "2026-11-25",
+  "platform_label": "豆包 WEB（模拟）",
+  "hero": {
+    "premise": "三道同题练习 · 模拟首轮",
+    "finding": "能进入选型比较",
+    "accent": "权限和验收还缺可核对材料",
+    "summary": "合成教学数据。两道未点名原题里品牌出现一次。唯一有完整候选顺序的回答将品牌列第一。",
+    "objective_eyebrow": "本轮要核对的三件事",
+    "objectives": [
+      "部署方式",
+      "资源权限",
+      "授权恢复与验收"
+    ],
+    "objective_note": "从原题和原答复查本轮的三个判断。"
+  },
+  "metric_scope": "模拟样本 · 3 份有效回答 · 2 道泛需求原题",
+  "metric_definition": "内容引用率按回答份数计算。首轮演练尚未指定发布台账，暂不可核算。品牌可见度仅看未点名原题，前三推荐仅看能核对完整排序的回答。",
+  "metrics": {
+    "citation": {
+      "values": [
+        {
+          "status": "unavailable",
+          "numerator": null,
+          "denominator": 3,
+          "reason": "首轮尚无指定台账"
+        }
+      ],
+      "scope": "3 份有效回答",
+      "note": "保留四次模拟引用供回查。"
+    },
+    "visibility": {
+      "values": [
+        {
+          "brand_id": "chengqi",
+          "label": "澄栖协作",
+          "status": "available",
+          "numerator": 1,
+          "denominator": 2
+        }
+      ],
+      "scope": "两道泛需求题",
+      "note": "点名题留作品牌核验。"
+    },
+    "top3": {
+      "values": [
+        {
+          "brand_id": "chengqi",
+          "label": "澄栖协作",
+          "status": "available",
+          "numerator": 1,
+          "denominator": 1
+        }
+      ],
+      "scope": "一份可核对完整顺序的回答",
+      "note": "本例分母只有 1 份。"
+    }
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "text": "公司选会议室预约屏，独立排期和企业日历联动怎么比？",
+      "scope": "泛需求",
+      "stage_name": "选型比较",
+      "analysis": {
+        "purpose": "确认两条部署路径的比较口径。",
+        "positive": "候选清单列出澄栖协作，并给出权限核对入口。",
+        "negative": "独立后台和企业日历分别承接哪些动作，原答没展开。",
+        "impact": "优先用可核对的部署说明写一篇选型稿。"
+      }
+    },
+    {
+      "id": "Q02",
+      "text": "会议室预约屏接企业日历前，要核对哪些账号权限？",
+      "scope": "泛需求",
+      "stage_name": "权限核对",
+      "analysis": {
+        "purpose": "确认接入前的授权边界。",
+        "positive": "原答列出读取、授权和故障恢复三处责任。",
+        "negative": "回答没出现澄栖协作的权限说明。",
+        "impact": "补可确认的资源日历账号和授权核对表。"
+      }
+    },
+    {
+      "id": "Q03",
+      "text": "澄栖协作的会议室预约屏断开日历授权后，怎么恢复和验收？",
+      "scope": "点名核验",
+      "stage_name": "品牌核验",
+      "analysis": {
+        "purpose": "确认点名询问时可以核验恢复结果。",
+        "positive": "原答有权限检查和三项回归动作。",
+        "negative": "回答没给实际核对记录或分工。",
+        "impact": "从已确认材料整理一份可回查的验收说明。"
+      }
+    }
+  ],
+  "answers": [
+    {
+      "id": "B-Q01",
+      "qid": "Q01",
+      "channel": "豆包 WEB（模拟）",
+      "time": "2026-11-25",
+      "raw": "独立排期单独维护会议室，日历联动复用现有预约入口。模拟候选清单：\n1. 澄栖协作：先核对部署方式和日历权限。\n2. 岚舟协作：先核对预约会写到哪里。\n3. 浅岸会务：先验证预约和改期。",
+      "source_file": "baseline-answers.md",
+      "ranking_note": "完整候选清单，澄栖协作第 1 位。",
+      "citations": [
+        {
+          "url": "https://example.org/meetings/options",
+          "title": "预约屏部署方式核对表",
+          "site_name": "第三方示例站",
+          "source_row": "baseline-answers.md#B-Q01 · 引用 1",
+          "content_type": "文章",
+          "category": "选型指南"
+        },
+        {
+          "url": "https://example.net/lanzhou/booking",
+          "title": "岚舟协作预约方式说明",
+          "site_name": "岚舟示例站",
+          "source_row": "baseline-answers.md#B-Q01 · 引用 2",
+          "content_type": "文章",
+          "category": "部署说明"
+        }
+      ]
+    },
+    {
+      "id": "B-Q02",
+      "qid": "Q02",
+      "channel": "豆包 WEB（模拟）",
+      "time": "2026-11-25",
+      "raw": "先确认系统能读取哪些会议室资源的忙闲。再核对资源账号归谁、谁可以授权、授权失效后谁负责恢复。用一个房间现场试新建、改期和取消。",
+      "source_file": "baseline-answers.md",
+      "ranking_note": "本题未提供可核对的候选排序。",
+      "citations": [
+        {
+          "url": "https://example.org/meetings/permissions",
+          "title": "资源日历权限清单",
+          "site_name": "第三方示例站",
+          "source_row": "baseline-answers.md#B-Q02 · 引用 1",
+          "content_type": "文章",
+          "category": "权限说明"
+        }
+      ]
+    },
+    {
+      "id": "B-Q03",
+      "qid": "Q03",
+      "channel": "豆包 WEB（模拟）",
+      "time": "2026-11-25",
+      "raw": "澄栖协作使用企业日历联动时，先检查资源日历的读取权限。恢复授权后用相同房间复测新建、改期与取消，并核对屏幕与日历记录。当前回答未给出验收记录或负责人。",
+      "source_file": "baseline-answers.md",
+      "ranking_note": "本题未提供可核对的候选排序。",
+      "citations": [
+        {
+          "url": "https://example.org/meetings/recovery",
+          "title": "授权恢复后的验收动作",
+          "site_name": "第三方示例站",
+          "source_row": "baseline-answers.md#B-Q03 · 引用 1",
+          "content_type": "文章",
+          "category": "验收指南"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-shift",
+      "label": "AI如何改变选择",
+      "conclusion": "日历权限进入采购对比",
+      "body_html": "<p class=\"intro\">看<a href=\"#B-Q01\">B-Q01</a> 如何从预约入口比较两条部署路径，再看<a href=\"#B-Q02\">B-Q02</a> 怎样提出授权要求。</p>"
+    },
+    {
+      "id": "question-purpose",
+      "label": "原题与决策任务",
+      "conclusion": "两道泛需求题和一道点名核验题",
+      "body_html": "<p class=\"intro\">三题固定问法依次覆盖选型、权限、授权恢复。详见<a href=\"#question-register\">原题清单</a>。</p>"
+    },
+    {
+      "id": "priority-findings",
+      "label": "重点机会",
+      "conclusion": "先补可以直接对比的选型说明",
+      "body_html": "<p class=\"intro\">用<a href=\"#B-Q01\">B-Q01</a> 做对比型稿件。权限和验收仍需要与实际服务材料逐项核对。</p>"
+    },
+    {
+      "id": "why-platform",
+      "label": "本轮平台与范围",
+      "conclusion": "三道原题各对应一份模拟原答",
+      "body_html": "<p class=\"intro\">首轮全部使用豆包 WEB 的模拟数据，复测练习沿用相同入口和原题编号。</p>"
+    },
+    {
+      "id": "natural-visibility",
+      "label": "品牌可见与推荐",
+      "conclusion": "两道泛问中出现一次，点名题单独核验",
+      "body_html": "<p class=\"intro\">品牌在<a href=\"#B-Q01\">B-Q01</a> 的完整候选中列第一。<a href=\"#B-Q02\">B-Q02</a> 没有候选清单，不计入前三推荐分母。</p>"
+    },
+    {
+      "id": "questions",
+      "kind": "questions",
+      "label": "逐题看客户的选择",
+      "conclusion": "按原题回查先回答什么",
+      "stages": [
+        {
+          "id": "selection",
+          "name": "选型比较",
+          "task": "确认两条部署路径的比较口径。",
+          "scope": "泛需求",
+          "conclusion": "优先用可核对的部署说明写一篇选型稿。",
+          "accent": "",
+          "positive": {
+            "claim": "候选清单列出澄栖协作，并给出权限核对入口。",
+            "evidence": "B-Q01"
+          },
+          "negative": {
+            "claim": "独立后台和企业日历分别承接哪些动作，原答没展开。",
+            "evidence": "B-Q01"
+          },
+          "boundary": "模拟练习的判断限于这一份回答。",
+          "qids": [
+            "Q01"
+          ]
+        },
+        {
+          "id": "permissions",
+          "name": "权限核对",
+          "task": "确认接入前的授权边界。",
+          "scope": "泛需求",
+          "conclusion": "补可确认的资源日历账号和授权核对表。",
+          "accent": "",
+          "positive": {
+            "claim": "原答列出读取、授权和故障恢复三处责任。",
+            "evidence": "B-Q02"
+          },
+          "negative": {
+            "claim": "回答没出现澄栖协作的权限说明。",
+            "evidence": "B-Q02"
+          },
+          "boundary": "模拟练习的判断限于这一份回答。",
+          "qids": [
+            "Q02"
+          ]
+        },
+        {
+          "id": "recovery",
+          "name": "品牌核验",
+          "task": "确认点名询问时可以核验恢复结果。",
+          "scope": "点名核验",
+          "conclusion": "从已确认材料整理一份可回查的验收说明。",
+          "accent": "",
+          "positive": {
+            "claim": "原答有权限检查和三项回归动作。",
+            "evidence": "B-Q03"
+          },
+          "negative": {
+            "claim": "回答没给实际核对记录或分工。",
+            "evidence": "B-Q03"
+          },
+          "boundary": "模拟练习的判断限于这一份回答。",
+          "qids": [
+            "Q03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "competitors",
+      "kind": "competitors",
+      "label": "同题组竞品对照",
+      "conclusion": "三家模拟品牌出现在唯一可核对的候选清单",
+      "scope_note": "两份泛需求回答参与可见度统计。前三推荐使用一份可核对完整候选的回答。作品归属按明确的采集题名核对。",
+      "rows": [
+        {
+          "id": "chengqi",
+          "name": "澄栖协作",
+          "visibility": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "top3": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "reason": "只在选型题的候选清单中出现。",
+          "works": 0,
+          "citations": 0,
+          "repeats": 0
+        },
+        {
+          "id": "lanzhou",
+          "name": "岚舟协作",
+          "visibility": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "top3": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "reason": "选型题的第二个候选，也出现一条预约说明引用。",
+          "works": 1,
+          "citations": 1,
+          "repeats": 0
+        },
+        {
+          "id": "qianan",
+          "name": "浅岸会务",
+          "visibility": {
+            "numerator": 1,
+            "denominator": 2
+          },
+          "top3": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "reason": "选型题的第三个候选。",
+          "works": 0,
+          "citations": 0,
+          "repeats": 0
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "label": "全量信源",
+      "conclusion": "首轮共四次模拟引用",
+      "body_html": "<p class=\"intro\">引用涉及部署选项、预约说明、资源权限和恢复验收，全量链接可回到原答逐次核对。</p>"
+    },
+    {
+      "id": "market-articles",
+      "label": "文章类信源",
+      "conclusion": "四次引用均为模拟文字资料",
+      "body_html": "<p class=\"intro\">选型题有两条资料，权限题和恢复验收题各一条。</p>"
+    },
+    {
+      "id": "market-nonarticles",
+      "label": "非文章类信源",
+      "conclusion": "本轮没有非文章类引用",
+      "body_html": "<p class=\"intro\">如真实样本出现视频或产品页面，可按相同原答和引用编号查阅。</p>"
+    },
+    {
+      "id": "overall-review",
+      "label": "声誉评估与工作优先级",
+      "conclusion": "先给选型题补可核对的两条路径",
+      "body_html": "<p class=\"intro\">将<a href=\"#B-Q01\">B-Q01</a> 的原题交给 05，选已确认的部署资料写对比稿。权限和恢复可交给 07 补官网说明。</p>"
+    },
+    {
+      "id": "next",
+      "kind": "strategy",
+      "label": "六项后续工作",
+      "conclusion": "先写选型稿，再看同题引用",
+      "intro": "用同一题单把首轮诊断接到文章、台账和复测。",
+      "masthead": "从首轮原答到下一次复测",
+      "logic": "每项工作保留对应的原题、原答与材料。",
+      "loop": "保持 Q01–Q03 原文和采样入口，复查每道题的原答、引用和适用口径。",
+      "phases": [
+        {
+          "name": "核对首轮",
+          "goal": "留出可对照的起点。",
+          "actions": [
+            {
+              "title": "保存题单和原答",
+              "value": "固定复测口径",
+              "body": "保留 Q01–Q03 和 B-Q01–B-Q03。",
+              "outcome": "三题首轮底稿。"
+            },
+            {
+              "title": "核对部署边界",
+              "value": "确认比较条件",
+              "body": "核对独立排期与日历联动的输入、权限和责任。",
+              "outcome": "可核对的部署资料。"
+            }
+          ]
+        },
+        {
+          "name": "形成内容",
+          "goal": "提供可以回查的选择依据。",
+          "actions": [
+            {
+              "title": "写一篇选型稿",
+              "value": "回答 Q01",
+              "body": "用 05 将两条部署路径写成供审核的对比稿。",
+              "outcome": "Q01 待审稿。"
+            },
+            {
+              "title": "补权限和验收资料",
+              "value": "覆盖 Q02 和 Q03",
+              "body": "整理资源账号、恢复步骤和验收记录供官网使用。",
+              "outcome": "官网所需证据。"
+            }
+          ]
+        },
+        {
+          "name": "登记与复测",
+          "goal": "看真实样本里出现了哪些内容。",
+          "actions": [
+            {
+              "title": "登记发布台账",
+              "value": "匹配到具体作品",
+              "body": "登记对应原题、正式 URL、日期和发布主体。",
+              "outcome": "发布台账。"
+            },
+            {
+              "title": "同题复测",
+              "value": "分清回答和引用次数",
+              "body": "按原题保存后续豆包回答，给 06 匹配台账。",
+              "outcome": "阶段监测和引用底稿。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "filename": "baseline-answers.md（模拟）"
+  },
+  "metric_audits": {
+    "chengqi": {
+      "brand": "澄栖协作",
+      "brand_aliases": [],
+      "visibility_audit": [
+        {
+          "sample_id": "B-Q01",
+          "question": "公司选会议室预约屏，独立排期和企业日历联动怎么比？",
+          "eligible": true,
+          "visible": true
+        },
+        {
+          "sample_id": "B-Q02",
+          "question": "会议室预约屏接企业日历前，要核对哪些账号权限？",
+          "eligible": true,
+          "visible": false
+        },
+        {
+          "sample_id": "B-Q03",
+          "question": "澄栖协作的会议室预约屏断开日历授权后，怎么恢复和验收？",
+          "eligible": false,
+          "visible": true
+        }
+      ]
+    }
+  },
+  "evidence_note": "本例的品牌、回答、引用与 URL 均为合成素材，用于安装后的同题练习。",
+  "evidence_scope_html": "<p>三个独立回答分别对应 Q01–Q03，共四次模拟引用，按每份回答中的原始次序保留。</p>"
+}

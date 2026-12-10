@@ -1,0 +1,3 @@
+﻿phase_id,sample_id,date,entry,question_id,question,work_key,url,title,site,content_type,form,matched,scope_note,ledger_locator,locator
+F,F-Q01,2026-12-03,WEB,Q01,公司选会议室预约屏，独立排期和企业日历联动怎么比？,//example.com/chengqi/room-panel-selection,https://example.com/chengqi/room-panel-selection,会议室预约屏怎么选？先确定去哪儿订会议室,澄栖协作示例站,文章类,官方号稿件,True,模拟发布，纳入本示例的指定台账范围,publication-ledger.csv#2,followup-answers.md#F-Q01 · 引用 1
+F,F-Q01,2026-12-03,WEB,Q01,公司选会议室预约屏，独立排期和企业日历联动怎么比？,//example.com/chengqi/room-panel-selection,https://example.com/chengqi/room-panel-selection?utm_source=practice,会议室预约屏怎么选？先确定去哪儿订会议室,澄栖协作示例站,文章类,官方号稿件,True,模拟发布，纳入本示例的指定台账范围,publication-ledger.csv#2,followup-answers.md#F-Q01 · 引用 2

@@ -1,18 +1,54 @@
 # AI营销平台监测专家
 
-**系列名称｜03Brand Checker**
+**Skill · 03Brand Checker**
 
 AI营销平台监测专家：采集四个AI平台的回答与引用，正式检测按积分结算。
+
+## 安装到 WorkBuddy
+
+1. [下载 Skill ZIP · v0.1.13-series.3](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/brandchecker-v0.1.13-series.3.zip)
+2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
+3. 打开「已安装」，搜索 **03Brand Checker**。
+4. 在对话框输入 `/`，选中 **03Brand Checker**。通过「更多操作 → 添加文件」附上任务资料，再按下方示例发送。
+
+首次使用还需配置星辰汇账号与采集浏览器。具体步骤在下方。
 
 把客户的问题交给豆包、DeepSeek、腾讯元宝和通义千问，保存各平台的完整回答与引用。正式检测按积分规则结算。
 
 ![使用流程](assets/guide-workflow.png)
 
-## WorkBuddy：复制安装
+## 第一次怎么用
+
+```text
+帮我初始化 AI营销平台监测专家，先配置账号和采集浏览器。
+```
+
+选中 **03Brand Checker**，再单独做初始化。准备 Node.js 18 或以上、Chrome 或 Edge、星辰汇统一账号。按提示完成采集浏览器配置，必要时在采集窗口登录目标平台。
+
+初始化免扣检测积分。正式采集前核对题目、平台、报价和结果保存范围，确认后再开始。
+
+把 02 的 TXT 题单作为附件，写清这次测哪些平台。首轮保留完整原答、每次引用和任务回执，附给 04。计划做阶段复盘时，也请保留同题豆包的后续原答，和实际发布台账一起交给 06。跨平台 Excel 至少需要两个平台，单测豆包时保留 Markdown 和任务快照即可。 [跟做三题示例](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/first-project)
+
+[BrandChecker 独立桌面端及官方原版入口](https://brandcheck.starlinkgeo.cn/site/download.html) · [平台与积分说明](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/ai-marketing-platform-monitor.md)
+
+本仓库安装包使用官方采集器与账号规则。已有账号和浏览器配置可继续使用。包内记录了官方源版本和本仓库安装包版本。
+
+<details><summary>手动安装与验收</summary>
+
+已有安装可参考统一升级说明，先备份到技能扫描目录之外，再导入新 ZIP。用 [SHA256SUMS](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/dist/SHA256SUMS) 核对包文件。
+
+安装后的标题和说明以本页顶部为准。Node.js 启动器可用 `node --check scripts/launcher.cjs` 做离线语法检查。正式账号初始化、采集器下载或采集等待对应任务指令。
+
+</details>
+
+安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/workbuddy-installation.md)处理。
+
+<details>
+<summary>通过对话安装（备用）</summary>
 
 ```text
 帮我安装「AI营销平台监测专家」，安装后名称为「03Brand Checker」。
-完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/brandchecker-v0.1.13-series.2.zip
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/brandchecker-v0.1.13-series.3.zip
 
 下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
 只核对完整文件、元数据与启动器语法，不初始化账号或发起采集。
@@ -20,24 +56,4 @@ AI营销平台监测专家：采集四个AI平台的回答与引用，正式检�
 最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ```
 
-## 安装后这样开始
-
-```text
-帮我初始化 AI营销平台监测专家，先配置账号和采集浏览器。
-```
-
-初始化免扣点。采集前由官方采集器核对账号、浏览器、题目、平台与当次积分报价。安装验收只检查文件和元数据，不发起采集。
-
-[官网下载页](https://brandcheck.starlinkgeo.cn/site/download.html) · [平台与积分说明](../../guides/ai-marketing-platform-monitor.md)
-
-本包根据官方完整 Skill 改装安装展示字段；启动器、版本信任文件和采集契约保留原样。底层产品标识 `brandchecker` 保留，已有账号和浏览器配置可继续使用。官方源版本记录在 `agents/workbuddy.json`，本系列包版本独立标记。
-
-<details><summary>手动安装与验收</summary>
-
-下载 [完整安装包](../../dist/brandchecker-v0.1.13-series.2.zip)，将完整 `brandchecker` 目录导入 WorkBuddy。已有安装先备份到技能扫描目录之外，再替换。核对 [SHA256SUMS](../../dist/SHA256SUMS)。
-
-安装后的标题和说明以本页顶部为准。Node.js 启动器可用 `node --check scripts/launcher.cjs` 做离线语法检查。正式账号初始化、采集器下载或采集等待对应任务指令。
-
 </details>
-
-安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](../../guides/workbuddy-installation.md)处理。

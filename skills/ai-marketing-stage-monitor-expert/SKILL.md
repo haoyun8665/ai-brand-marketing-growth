@@ -2,7 +2,7 @@
 name: ai-marketing-stage-monitor-expert
 description: AI营销阶段监测专家：核对内容台账与AI引用，评估阶段成果和下一步动作。
 metadata:
-  version: "1.1.2"
+  version: "1.1.3"
   display-name: 06Brand Tracker
 ---
 

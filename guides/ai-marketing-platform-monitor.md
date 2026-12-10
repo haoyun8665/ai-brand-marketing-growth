@@ -1,6 +1,8 @@
 # AI营销平台监测专家
 
-**系列名称｜03Brand Checker** WorkBuddy 安装请使用[本系列完整包与提示词](../skills/ai-marketing-platform-monitor-expert/)。它保留官方采集器与账号规则，补齐本系列的展示名和中文简介；官网原包仍可能显示底层产品名。
+**Skill · 03Brand Checker**
+
+要在 WorkBuddy 使用，请从技能页顶部下载本仓库 ZIP，再用「技能 → 添加技能 → 上传技能」导入。 [03 安装与用法](../skills/ai-marketing-platform-monitor-expert/)
 
 **把客户的问题交给AI实测，看平台现在怎样回答、引用哪些来源。**
 
@@ -10,7 +12,7 @@
 
 图解：先配置账号与采集浏览器，再确定题目和平台；第三步先看积分预估、确认检测范围，第四步保留原回答、引用与实际结算记录，供后续同题复测。此图说明操作流程，不是已经执行的检测结果。
 
-[下载AI营销平台监测专家](https://brandcheck.starlinkgeo.cn/site/download.html)
+[BrandChecker 独立桌面端及官方原版入口](https://brandcheck.starlinkgeo.cn/site/download.html)
 
 ## 三个Skill怎样衔接
 
@@ -18,7 +20,7 @@
 | --- | --- | --- |
 | 01 · 价值场景 | 客户在哪个决定中需要这类服务，品牌凭什么进入比较？ | [AI营销价值场景专家](../skills/ai-marketing-value-scenario-expert/) |
 | 02 · 意图洞察 | 客户会怎样提问，需要什么证据才能回答？ | [AI营销意图洞察专家](../skills/geo-intent-discovery/) |
-| 03 · 平台监测 | 这些问题放进AI后，现在实际得到什么回答和来源？ | [AI营销平台监测专家](https://brandcheck.starlinkgeo.cn/site/download.html) |
+| 03 · 平台监测 | 这些问题放进AI后，现在实际得到什么回答和来源？ | [03Brand Checker](../skills/ai-marketing-platform-monitor-expert/) |
 
 意图洞察形成要验证的问题，平台监测保存实际回答。结合原始资料核对这些回答，可以检查品牌是否被提及、信息是否准确、引用了哪些来源，以及还需要补齐哪些事实。采集结果与分析判断应分别保留。
 
@@ -31,9 +33,9 @@
 
 原始记录用于进一步核验与比较。一次检测反映该次条件下的回答；优化前后复测尽量保持题单、平台和可控设置一致，并记录日期及模式变化。回答变化还可能来自模型、联网资料或会话条件，不能仅凭前后差异认定是内容带来的效果。
 
-## WorkBuddy：选择并安装
+## 在 WorkBuddy 里初始化采集工具
 
-在WorkBuddy中安装并选中该技能，使用名称统一为 **AI营销平台监测专家**。
+在 WorkBuddy 的「已安装」里确认 **03Brand Checker**。进入对话后输入斜杠，选择同名 Skill。
 
 安装后，在对话中发送：
 
@@ -43,12 +45,12 @@
 
 初始化会检查所需采集组件、完成工具账号的网页授权，并选择Chrome或Edge作为采集浏览器。需要安装组件、登录或人工验证时，按工具提示完成。
 
-若使用其他支持Skill的Agent，可从[官方下载页](https://brandcheck.starlinkgeo.cn/site/download.html)获取官方Skill安装指令或ZIP，任选一种方式安装即可。下载页也提供桌面应用与浏览器插件入口。
+如果需要 BrandChecker 的独立桌面端、浏览器插件或官方原版 Skill，从官网下载。 [官方产品下载页](https://brandcheck.starlinkgeo.cn/site/download.html)
 
 <details>
 <summary>WorkBuddy现有安装的识别说明</summary>
 
-如果已有安装仍显示旧名称“BrandChecker 品牌检测”，选中这一项继续使用即可，无需重复安装。本系列的介绍、讲课与使用名称统一为“AI营销平台监测专家”；此处旧名仅用于识别现有安装。
+「BrandChecker 品牌检测」是官方原版或旧版可能显示的名称。要在 WorkBuddy 列表中显示 **03Brand Checker**，用本仓库的 ZIP 按升级说明替换同一项。 [安装与升级](workbuddy-installation.md)
 
 </details>
 
@@ -73,7 +75,7 @@
 ## 有意图报告后：可复制的检测提示词
 
 ```text
-使用AI营销平台监测专家。
+使用已选中的 03Brand Checker。
 品牌：【品牌名称／公司全称】
 题单：【附上第二步生成的监测题单，或列出本次问题】
 目标平台：【豆包／DeepSeek／腾讯元宝／通义千问，可选多个】
@@ -90,7 +92,7 @@
 >
 > 这些原始记录能帮助我们找出需要核实和补齐的地方，也能作为后续同题复测的参照。
 >
-> 使用时，在WorkBuddy里选中“AI营销平台监测专家”，然后发一句：“帮我初始化 AI营销平台监测专家，先配置账号和采集浏览器。”
+> 使用时，在 WorkBuddy 里选中「03Brand Checker」，然后发一句：“帮我初始化 AI营销平台监测专家，先配置账号和采集浏览器。”
 >
 > 初始化免扣点，正式检测会使用积分。开始前先看题目、平台、余额和预计最高消耗；确认后开始，完成后查看实际结算回执。
 
@@ -98,6 +100,6 @@
 
 - [官方产品与导出说明](https://brandcheck.starlinkgeo.cn/)：四平台实际回答、引用与Markdown／Excel导出。
 - [官方下载页](https://brandcheck.starlinkgeo.cn/site/download.html)：桌面、插件及Agent Skill入口。
-- [官方Skill ZIP](https://brandcheck.starlinkgeo.cn/site/skills/brandchecker.zip)：本页初始化、报价、积分和结果同步流程核对自2026-12-10获取的Skill v0.1.13及其调用合同。具体执行以安装版本和当次任务返回为准。
+- [官方原版 Skill ZIP](https://brandcheck.starlinkgeo.cn/site/skills/brandchecker.zip)：本页初始化、报价、积分和结果同步流程核对自2026-12-10获取的Skill v0.1.13及其调用合同。具体执行以安装版本和当次任务返回为准。
 
 本页是使用指引，不会替用户注册、购买或发起付费检测。

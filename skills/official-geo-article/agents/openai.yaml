@@ -1,4 +1,4 @@
 interface:
   display_name: "05Brand Create"
-  short_description: "AI营销内容策划专家：把客户问题和品牌证据，写成可发布的GEO文章。"
+  short_description: "AI营销内容策划专家：把客户问题和品牌证据写成供审核的官方号 GEO 稿件。"
   default_prompt: "使用 $official-geo-article 根据我的品牌资料，为同一主题给出五种写法供我选，确认后写成官方号 GEO 文章。"

@@ -1,8 +1,15 @@
 # 05 · AI营销内容策划专家
 
-**系列名称｜05Brand Create**
+**Skill · 05Brand Create**
 
-AI营销内容策划专家：把客户问题和品牌证据，写成可发布的GEO文章。
+AI营销内容策划专家：把客户问题和品牌证据写成供审核的官方号 GEO 稿件。
+
+## 安装到 WorkBuddy
+
+1. [下载 Skill ZIP · v1.0.3](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/official-geo-article-v1.0.3.zip)
+2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
+3. 打开「已安装」，搜索 **05Brand Create**。
+4. 在对话框输入 `/`，选中 **05Brand Create**。通过「更多操作 → 添加文件」附上任务资料，再按下方示例发送。
 
 ![05 AI营销内容策划专家。跨行业官方号 GEO 文章，从同题选型到有据成稿。](assets/cover.png)
 
@@ -20,21 +27,7 @@ AI营销内容策划专家：把客户问题和品牌证据，写成可发布的
 
 01 产出的购买场景可以用来选题，02 的意图清单可以提供真实问法，04 的评估可以指明该补的事实。也可从你的品牌产品资料独立开始。
 
-## WorkBuddy · 复制安装
-
-在 WorkBuddy 中发送：
-
-```text
-帮我安装「AI营销内容策划专家」，安装后名称为「05Brand Create」。
-完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/official-geo-article-v1.0.2.zip
-
-下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
-运行离线安装自检：python3 -B scripts/check_installation.py。
-安装后重新读取实际文件并核对列表：名称为「05Brand Create」，说明为「AI营销内容策划专家：把客户问题和品牌证据，写成可发布的GEO文章。」。不能观察到实际列表时，分别说明文件检查和注册状态。
-最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
-```
-
-## 安装后 · 这样开始
+## 第一次怎么用
 
 提供品牌、产品或服务、对应资料。已有主题、目标平台、文章类型可直接写明。只给资料时，技能会找一个证据较充分的主题，展示五种写法，等你选定后成稿。
 
@@ -51,6 +44,8 @@ AI营销内容策划专家：把客户问题和品牌证据，写成可发布的
 
 提供 01 场景卡、02 意图地图或 04 评估报告时，先核对其中相关的用户问题和证据缺口，再回到品牌及公开原件。平台投稿前以当期规则、行业准入和账号权限为准。
 
+稿件审核并实际发布后，把正式 URL、标题、发布时间、发布主体和对应题号写进发布台账。与后续豆包原答一起附给 06。 [跟做三题示例](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/first-project)
+
 ## Skill 示例
 
 [![会议室预约屏选型示例。整篇稿件从左至右预览。](https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/examples/content-planning-example/full-article-thumbnail.png)](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/examples/content-planning-example/article.md)
@@ -62,7 +57,7 @@ AI营销内容策划专家：把客户问题和品牌证据，写成可发布的
 
 本页 ZIP 为 WorkBuddy 完整安装包。Codex 用户可使用仓库源码完整目录，展示字段由 `agents/openai.yaml` 提供。
 
-下载[完整技能包 v1.0.2](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/dist/official-geo-article-v1.0.2.zip)，将解压后的 `official-geo-article` 目录完整放入当前工具识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。安装到其他工具时，以该工具识别的目录和重新加载方式为准。
+用于手动管理时，将解压后的 `official-geo-article` 目录完整放入当前工具识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。安装到其他工具时，以该工具识别的目录和重新加载方式为准。
 
 升级前备份已有目录，再完整替换同名目录。用 [SHA256SUMS](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/dist/SHA256SUMS) 核对下载包。
 
@@ -82,4 +77,21 @@ python3 scripts/check_official_geo.py article.md --profile project.json
 
 </details>
 
-安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](../../guides/workbuddy-installation.md)处理。
+安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/workbuddy-installation.md)处理。
+
+<details>
+<summary>通过对话安装（备用）</summary>
+
+在 WorkBuddy 中发送：
+
+```text
+帮我安装「AI营销内容策划专家」，安装后名称为「05Brand Create」。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/official-geo-article-v1.0.3.zip
+
+下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
+运行离线安装自检：python3 -B scripts/check_installation.py。
+安装后重新读取实际文件并核对列表：名称为「05Brand Create」，说明为「AI营销内容策划专家：把客户问题和品牌证据写成供审核的官方号 GEO 稿件。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
+```
+
+</details>
