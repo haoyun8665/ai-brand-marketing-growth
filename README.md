@@ -76,7 +76,7 @@
 
 第一次采集完成后，用初监报告看品牌在哪些需求里被看见、有没有进前三推荐，以及客户点名查品牌时哪些说法还缺证据。
 
-![读取首次原答，复算可见度、前三与引用，判断认知缺口，交付初监报告](assets/reputation-evaluation-workflow.png)
+![读取首次原答，复算可见度、前三与引用，判断认知缺口，交付初监报告](skills/ai-marketing-reputation-evaluation-expert/assets/guide-workflow.png)
 
 [安装与用法](skills/ai-marketing-reputation-evaluation-expert/) · [查看星辰汇真实初监报告和截图解读](examples/reputation-evaluation-example/)
 
@@ -84,7 +84,7 @@
 
 确定了一个值得优先回答的客户问题后，用现有证据比较五种写法。选定角度后，产出供品牌审阅的官方号 GEO 稿件。
 
-![提供品牌资料，同题选定写法，核实证据写七段，审校后交付稿件](assets/content-planning-workflow.png)
+![提供品牌资料，同题选定写法，核实证据写七段，审校后交付稿件](skills/official-geo-article/assets/guide-workflow.png)
 
 [安装与用法](skills/official-geo-article/) · [查看五种选型和完整示例稿](examples/content-planning-example/)
 
@@ -92,7 +92,7 @@
 
 内容上线后，用同题的豆包原答与发布台账核对哪篇作品在哪道题、哪个阶段被引用，也能看到哪些问题还缺资料。有同口径前测时，可以继续核对前后变化。
 
-![准备豆包原答与发布台账，逐次匹配引用，查看阶段表现，交付阶段报告与 CSV](assets/stage-monitor-workflow.png)
+![准备豆包原答与发布台账，逐次匹配引用，查看阶段表现，交付阶段报告与 CSV](skills/ai-marketing-stage-monitor-expert/assets/guide-workflow.png)
 
 [安装与用法](skills/ai-marketing-stage-monitor-expert/) · [查看阶段报告和 CSV 底稿示例（合成数据）](examples/stage-monitor-example/)
 
