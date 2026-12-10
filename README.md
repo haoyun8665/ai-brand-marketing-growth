@@ -11,14 +11,39 @@
 
 01帮你找准客户的购买场景。02把购买决定展开成监测问题。03用原题采集各平台的实际回答。04把豆包原答和引用对回指定台账，判断该维护哪些作品、补什么证据、怎样同题复测。四项可按任务分别使用。
 
+## 四个Skill的使用流程
+
+### 01 · AI营销价值场景专家
+
 ![AI营销价值场景专家使用流程](skills/ai-marketing-value-scenario-expert/assets/guide-workflow.png)
+
+从品牌与业务资料出发，补齐必要信息，分析客户的购买决定，交付可溯源场景卡。
+
+### 02 · AI营销意图洞察专家
+
+![AI营销意图洞察专家使用流程](skills/geo-intent-discovery/assets/guide-workflow.png)
+
+收集并清理问法，按客户的决定整理意图，再交付监测题单、内容方向和事实缺口。[查看星辰汇真实示例与截图解读](examples/starlink-intent-discovery/)
+
+### 03 · AI营销平台监测专家
+
+![AI营销平台监测专家使用流程](assets/platform-monitor-workflow.png)
+
+先完成账号与采集浏览器配置，再导入题单与平台；预估积分后采集，保存原始回答、引用和结算回执。初始化免扣点，正式检测按当前规则结算。
+
+### 04 · AI营销深域评估专家
+
+![AI营销深域评估专家使用流程](skills/ai-marketing-deep-evaluation-expert/assets/guide-workflow.png)
+
+把豆包原答、逐次引用与指定台账核对，输出累计指标、作品证据和下一轮内容动作。
+
 
 打开各技能页，即可查看介绍、成品说明，以及可直接复制到 **WorkBuddy** 的安装和使用提示词。
 
 ## Skill示例
 
 - [AI营销价值场景专家：查看整篇缩略图与完整报告](examples/skill-example/)
-- [AI营销意图洞察专家：从客户问题到决策、证据与内容的教学示例](skills/geo-intent-discovery/#skill示例一个问题怎样变成行动)
+- [AI营销意图洞察专家：星辰汇实际报告、截图与逐图解读](examples/starlink-intent-discovery/)
 - [AI营销深域评估专家：查看阶段评估整篇缩略图与完整报告](examples/deep-evaluation-example/)
 
 ## 03 · AI营销平台监测专家

@@ -6,14 +6,9 @@
 
 又称“银洞察”，内部标识为 `geo-intent-discovery`。技能本身不需要另外配置模型API Key；采集和校验使用Python标准库，语义分析由运行它的AI助手完成。
 
-```mermaid
-flowchart LR
-  A[品牌与业务资料] --> B[收集公开线索与客户问题]
-  B --> C[去噪并保留来源]
-  C --> D[按用户决策整理意图]
-  D --> E[监测题单与事实缺口]
-  E --> F[补证据 做内容 同题复测]
-```
+![AI营销意图洞察专家使用流程](assets/guide-workflow.png)
+
+图中四步说明：提供资料，采集并保留来源，按客户决定归类，交付意图地图与监测题单。
 
 ## 你会得到什么
 
@@ -59,17 +54,21 @@ https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/geo-int
 - 企业服务：“我们是【公司】，做【业务】，客户通常会比较【替代方案】。结合所附销售原问，整理采购方的决策意图、证据缺口和AI监测题。”
 - 本地门店：“分析【城市】【品牌】的【服务】。区分当地同名主体，结合官网和咨询问题，整理选店、费用、体验及售后意图。”
 
-## Skill示例：一个问题怎样变成行动
+## Skill示例：星辰汇AI实际跑一遍
 
-以下为**虚构教学示例**，用于解释方法，不代表已经采集到这些问题，也不证明市场搜索量。
+使用星辰汇智能科技（南京）有限公司的官网与公司手册服务结构，聚焦GEO优化服务、GEO培训，实际运行了采集、语义归类和渲染。没有导入客户聊天，也没有执行AI平台检测。
 
-| 问法示例 | 客户可能在决定什么 | 应补的原始证据 | 可形成的内容 |
-| --- | --- | --- | --- |
-| 报价包含安装调试吗？ | 核算完整采购成本 | 现行报价附件、包含项与排除项 | 安装调试费用说明与算例 |
-| 设备达不到约定产能怎么办？ | 判断性能如何验收、谁承担整改责任 | 合同工况、测试方法与验收条款 | 产能验收流程及未达标处理 |
-| 单买和整套方案怎么选？ | 比较适用条件与总成本 | 同口径规格、报价及使用约束 | 按场景解释方案取舍 |
+这次得到 **35个意图簇、274条公开采集线索、15条生成核验题、36条推荐监测问**。品牌核验题和零采集问题的同行对比基线分别标注，不当成搜索需求。
 
-一个意图簇对应一个独立决策任务。簇内具体问法可作为内容的小标题与FAQ，不必一个词写一篇。意图是有依据的解释，客户原始语境能够修正它。
+[![星辰汇AI实际报告总览，点击下载完整HTML](https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/examples/starlink-intent-discovery/report-overview.png)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/starlink-intent-discovery/index.html)
+
+**这张图怎么看：** 顶部先分清采集线索与生成题；中间五类卡片切换问题视角；右上“复制监测问（36）”用于下一环节实测。P0–P2是相对信号强度，热度不是搜索量。“品牌词线索较少”也不等于AI不认识公司。
+
+![服务价格与完整预算簇的实际截图](https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/examples/starlink-intent-discovery/report-price-detail.png)
+
+**一个簇怎样变成行动：** “收费明细”等问法背后是计算完整预算。截图里的解法依次说明用户任务、AI回答核对标准、内容方向与所需事实：先取得现行分项报价，分清工具积分、服务费和渠道费，再做可复算的费用说明。“缺失”只表示本次输入尚未取得原件，不是断言企业没有材料。
+
+[查看完整示例、生成核验题截图与逐图解读](../../examples/starlink-intent-discovery/) · [下载完整HTML](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/starlink-intent-discovery/index.html) · [查看监测题单](../../examples/starlink-intent-discovery/monitor-prompts.txt)
 
 ## 与第一个Skill怎样衔接
 
@@ -87,7 +86,9 @@ https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/geo-int
 <details>
 <summary>手动安装、升级与自检</summary>
 
-下载[完整技能包v1.0.0](../../dist/geo-intent-discovery-v1.0.0.zip)，将解压后的 `geo-intent-discovery` 完整目录放入当前Agent识别的skills目录。Codex用户级目录通常为 `~/.codex/skills/`；其他工具按自身环境安装并重新加载。
+下载[完整技能包v1.0.1](../../dist/geo-intent-discovery-v1.0.1.zip)，将解压后的 `geo-intent-discovery` 完整目录放入当前Agent识别的skills目录。Codex用户级目录通常为 `~/.codex/skills/`；其他工具按自身环境安装并重新加载。
+
+v1.0.1补充流程解释图、星辰汇实际示例与截图解读，采集与聚类规则保持原逻辑。
 
 已有同名版本时先备份，再完整替换；中文展示名变化无需重复安装第二份。运行需要Python 3.9+。Skill内的采集、分析辅助与渲染脚本使用标准库，无需另装pip依赖。[SHA256SUMS](../../dist/SHA256SUMS)用于核对下载包。
 

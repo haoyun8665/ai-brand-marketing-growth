@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>星辰汇AI · 用户意图清单</title>
+<style>
+:root {
+  --grad: linear-gradient(100deg, #7B4DFF 0%, #D24BB0 55%, #FF8A3D 100%);
+  --bg: #F6F7FB;
+  --card: #FFFFFF;
+  --sub: #F3F2FA;
+  --line: #DCD9E8;
+  --line-s: #EAE8F2;
+  --ink: #141320;
+  --ink-2: #46445A;
+  --ink-3: #6F6C84;
+  --ink-4: #9B97AE;
+  --violet: #5632D8;
+  --violet-hi: #4724C4;
+  --violet-soft: #F2EEFE;
+  --violet-mid: #C7B9F6;
+  --on-violet: #FFFFFF;
+  --ring: rgba(86, 50, 216, .14);
+  --shadow-sm: 0 2px 12px -4px rgba(20, 19, 32, .07);
+  --shadow-hover: 0 8px 22px -10px rgba(86, 50, 216, .18);
+  --toast-bg: #16151F;
+  --toast-fg: #F2EFF9;
+  --font: "PingFang SC", "Hiragino Sans GB", "HarmonyOS Sans SC", "Inter", "Microsoft YaHei", system-ui, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+[data-theme="dark"] {
+  --bg: #0B0A13;
+  --card: #181726;
+  --sub: #211F31;
+  --line: #2E2B42;
+  --line-s: #211F31;
+  --ink: #F0ECF8;
+  --ink-2: #BCB7CD;
+  --ink-3: #938EA8;
+  --ink-4: #68637E;
+  --violet: #8E6CF8;
+  --violet-hi: #9E80FA;
+  --violet-soft: #1E1A35;
+  --violet-mid: #403284;
+  --on-violet: #0E0D15;
+  --ring: rgba(142, 108, 248, .22);
+  --shadow-sm: 0 2px 14px -4px rgba(0, 0, 0, .36);
+  --shadow-hover: 0 10px 26px -10px rgba(142, 108, 248, .28);
+  --toast-bg: #F1EFF8;
+  --toast-fg: #16151F;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--font); -webkit-font-smoothing: antialiased; }
+body::before { content: ""; display: block; height: 3px; width: 100%; background: var(--grad); position: fixed; top: 0; left: 0; z-index: 50; }
+button { font: inherit; color: inherit; background: none; border: none; padding: 0; cursor: pointer; }
+.num { font-variant-numeric: tabular-nums; }
+
+.wrap { max-width: 1060px; margin: 0 auto; padding: 34px 24px 72px; }
+
+.top { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
+.top > div:first-child { flex: 1 1 320px; min-width: 0; }
+.brand-row { display: flex; align-items: center; gap: 10px; }
+.brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--grad); flex-shrink: 0; box-shadow: 0 0 12px rgba(123, 77, 255, .45); }
+.top h1 { margin: 0; font-size: 24px; font-weight: 750; letter-spacing: -.02em; }
+.sub-meta { margin: 6px 0 0; font-size: 13.5px; color: var(--ink-3); }
+.actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; flex-shrink: 0; max-width: 100%; }
+
+.btn { height: 34px; padding: 0 13px; border-radius: 8px; font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; transition: all .15s ease; }
+.btn.pri { background: var(--violet); color: var(--on-violet); box-shadow: 0 4px 12px -4px rgba(86, 50, 216, .45); }
+.btn.pri:hover { background: var(--violet-hi); transform: translateY(-1px); }
+.btn.sec { background: var(--card); border: 1px solid var(--line); color: var(--ink-2); }
+.btn.sec:hover { border-color: var(--violet-mid); color: var(--violet); background: var(--violet-soft); }
+.btn.icon { width: 34px; padding: 0; justify-content: center; }
+
+.cat-boxes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+.cbox { position: relative; text-align: left; background: var(--card); border: 1px solid var(--line); border-radius: 11px; padding: 14px 16px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 8px; overflow: hidden; transition: border-color .16s ease, box-shadow .16s ease, transform .14s ease, background .16s ease; }
+.cbox::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2.5px; background: var(--grad); opacity: 0; transition: opacity .16s ease; }
+.cbox:hover { border-color: var(--violet-mid); box-shadow: var(--shadow-hover); transform: translateY(-1px); }
+.cbox:hover::before { opacity: .65; }
+.cbox.on { border-color: var(--violet); background: var(--violet-soft); box-shadow: 0 0 0 3px var(--ring); }
+.cbox.on::before { opacity: 1; }
+.cbox-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.cbox-name { font-size: 14px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+.cbox.on .cbox-name { color: var(--violet); }
+.cbox-idx { font-family: var(--mono); font-size: 11px; font-weight: 600; color: var(--ink-4); }
+.cbox-stat { display: flex; align-items: baseline; gap: 5px; font-size: 12px; color: var(--ink-3); }
+.cbox-stat b { font-size: 21px; font-weight: 750; color: var(--ink); letter-spacing: -.02em; line-height: 1; font-variant-numeric: tabular-nums; }
+.cbox.on .cbox-stat b { color: var(--violet); }
+
+.bar { position: sticky; top: 3px; z-index: 20; background: color-mix(in srgb, var(--bg) 90%, transparent); backdrop-filter: blur(10px); padding: 10px 0 12px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; border-bottom: 1px solid var(--line-s); margin-bottom: 24px; }
+.bar-l { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.all-chip { height: 32px; padding: 0 12px; border-radius: 7px; font-size: 13px; font-weight: 600; border: 1px solid var(--line); background: var(--card); color: var(--ink-2); display: inline-flex; align-items: center; gap: 6px; transition: all .14s ease; }
+.all-chip:hover { border-color: var(--violet-mid); color: var(--violet); }
+.all-chip.on { background: var(--violet); border-color: var(--violet); color: var(--on-violet); }
+.all-chip span { font-size: 11.5px; opacity: .82; font-variant-numeric: tabular-nums; }
+.prod-sel { height: 32px; padding: 0 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--card); color: var(--ink-2); font: inherit; font-size: 12.5px; font-weight: 600; outline: none; cursor: pointer; }
+.prod-sel:focus { border-color: var(--violet); box-shadow: 0 0 0 3px var(--ring); }
+.bar-r { display: flex; align-items: center; gap: 8px; }
+.search { height: 32px; width: 220px; padding: 0 12px; border: 1px solid var(--line); border-radius: 7px; background: var(--card); color: var(--ink); font-size: 13px; outline: none; transition: border-color .14s, box-shadow .14s; }
+.search:focus { border-color: var(--violet); box-shadow: 0 0 0 3px var(--ring); }
+.toggle-all { height: 32px; padding: 0 11px; border-radius: 7px; border: 1px solid var(--line); background: var(--card); font-size: 12.5px; font-weight: 600; color: var(--ink-2); white-space: nowrap; }
+.toggle-all:hover { border-color: var(--violet-mid); color: var(--violet); }
+
+.sections { display: flex; flex-direction: column; gap: 36px; }
+.l1-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 14px; padding-bottom: 9px; border-bottom: 1.5px solid var(--line); }
+.l1-head h2 { margin: 0; font-size: 17px; font-weight: 750; letter-spacing: -.01em; display: inline-flex; align-items: center; gap: 8px; }
+.l1-bar { width: 3.5px; height: 16px; border-radius: 99px; background: var(--grad); display: inline-block; }
+.l1-count { font-size: 13px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+
+.clusters { display: flex; flex-direction: column; gap: 16px; }
+.cluster { background: var(--card); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow-sm); overflow: hidden; }
+.c-head { padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid var(--line-s); }
+.c-head h3 { margin: 0; font-size: 15.5px; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; }
+.c-num { font-family: var(--mono); font-size: 12px; font-weight: 700; color: var(--violet); background: var(--violet-soft); padding: 1px 7px; border-radius: 5px; }
+.c-right { display: flex; align-items: center; gap: 12px; font-size: 12.5px; color: var(--ink-3); }
+.c-copy { font-size: 12px; font-weight: 600; color: var(--ink-3); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); transition: all .14s; }
+.c-copy:hover { border-color: var(--violet-mid); color: var(--violet); background: var(--violet-soft); }
+
+.rep-bar { padding: 10px 18px; background: var(--violet-soft); border-bottom: 1px solid var(--line-s); display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; font-size: 13.5px; }
+.rep-lbl { font-size: 12px; font-weight: 700; color: var(--violet); flex-shrink: 0; }
+.rep-list { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.rep-item { font-weight: 650; color: var(--ink); cursor: pointer; border-radius: 4px; padding: 1px 4px; margin: -1px -4px; }
+.rep-item:hover { color: var(--violet); text-decoration: underline; }
+
+.qlist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.qitem { display: flex; align-items: baseline; gap: 9px; padding: 9px 18px; border-bottom: 1px solid var(--line-s); border-right: 1px solid var(--line-s); font-size: 13.5px; color: var(--ink-2); cursor: pointer; transition: background .1s, color .1s; }
+.qitem:nth-child(2n) { border-right: none; }
+.qitem:hover { background: var(--sub); color: var(--ink); }
+.qitem.hit { background: var(--violet-soft); }
+.qi { font-family: var(--mono); font-size: 11.5px; color: var(--ink-4); width: 24px; text-align: right; flex-shrink: 0; }
+.qt { word-break: break-word; }
+
+.c-foot { padding: 10px 18px; background: var(--bg); display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.more-btn { font-size: 12.5px; font-weight: 650; color: var(--violet); }
+.more-btn:hover { text-decoration: underline; }
+.copy-all-q { font-size: 12px; color: var(--ink-3); }
+.copy-all-q:hover { color: var(--violet); }
+
+.empty { padding: 48px 20px; text-align: center; color: var(--ink-3); font-size: 14px; }
+.toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: var(--toast-bg); color: var(--toast-fg); padding: 9px 18px; border-radius: 99px; font-size: 13px; font-weight: 600; box-shadow: 0 10px 28px rgba(0,0,0,.22); opacity: 0; pointer-events: none; transition: opacity .16s; z-index: 99; }
+.toast.show { opacity: 1; }
+mark { background: #E9D5FF; color: #141320; padding: 0 2px; border-radius: 3px; }
+
+.status { display: flex; flex-wrap: wrap; gap: 8px; margin: -8px 0 16px; }
+.pill { font-size: 12px; font-weight: 650; padding: 3px 10px; border-radius: 99px; border: 1px solid var(--line); background: var(--card); color: var(--ink-2); }
+.pill.ok { border-color: #9FD8B5; color: #17804A; background: #EEFAF2; }
+.pill.warn { border-color: #F3C98B; color: #9A5B00; background: #FFF6E8; }
+[data-theme="dark"] .pill.ok { background: #10291B; border-color: #1E5A36; color: #7FD9A4; }
+[data-theme="dark"] .pill.warn { background: #2B1E0B; border-color: #6B4A14; color: #F3C98B; }
+.warnbox { border: 1px solid #F3C98B; background: #FFF9F0; color: #7A4A00; border-radius: 10px; padding: 10px 14px; margin-bottom: 16px; font-size: 13px; }
+[data-theme="dark"] .warnbox { background: #241A0C; border-color: #6B4A14; color: #F3C98B; }
+.warnbox div + div { margin-top: 4px; }
+.funnel { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 18px; font-size: 12.5px; color: var(--ink-3); }
+.funnel b { color: var(--ink); font-size: 15px; font-variant-numeric: tabular-nums; margin-right: 3px; }
+.funnel .arr { color: var(--ink-4); }
+details.guide { background: var(--card); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 16px; box-shadow: var(--shadow-sm); overflow: hidden; }
+details.guide summary { cursor: pointer; padding: 10px 16px; font-size: 13px; font-weight: 650; color: var(--violet); list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+details.guide summary::-webkit-details-marker { display: none; }
+details.guide summary .hint { font-size: 12px; font-weight: 500; color: var(--ink-3); }
+details.guide[open] summary { border-bottom: 1px solid var(--line-s); background: var(--violet-soft); }
+.guide-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; padding: 14px 16px 10px; }
+.guide-step { background: var(--sub); border: 1px solid var(--line-s); border-radius: 8px; padding: 10px 12px; font-size: 12.5px; color: var(--ink-2); line-height: 1.55; }
+.guide-step b { display: block; font-size: 13px; color: var(--ink); margin-bottom: 4px; }
+.guide-note { padding: 0 16px 12px; font-size: 12px; color: var(--ink-3); }
+.tag { font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 5px; background: var(--sub); color: var(--ink-3); border: 1px solid var(--line-s); }
+.tag.probe { background: #FFF3E3; color: #A35A00; border-color: #F6D4A8; }
+[data-theme="dark"] .tag.probe { background: #2B1E0B; color: #F3C98B; border-color: #6B4A14; }
+.qsrc { display: inline-block; margin-left: 6px; font-size: 10.5px; font-weight: 650; padding: 0 5px; border-radius: 4px; vertical-align: middle; border: 1px solid var(--line); color: var(--ink-3); background: var(--sub); }
+.qsrc.site { color: #17804A; border-color: #9FD8B5; background: #EEFAF2; }
+.qsrc.gap { color: #A35A00; border-color: #F3C98B; background: #FFF6E8; }
+.qsrc.scn { color: var(--violet); border-color: var(--violet-mid); background: var(--violet-soft); }
+[data-theme="dark"] .qsrc.site { background: #10291B; border-color: #1E5A36; color: #7FD9A4; }
+[data-theme="dark"] .qsrc.gap { background: #2B1E0B; border-color: #6B4A14; color: #F3C98B; }
+details.solve { border-bottom: 1px solid var(--line-s); }
+details.solve summary { cursor: pointer; padding: 8px 18px; font-size: 12.5px; font-weight: 650; color: var(--violet); list-style: none; }
+details.solve summary::-webkit-details-marker { display: none; }
+.solve-body { padding: 2px 18px 12px; display: grid; grid-template-columns: 112px 1fr; gap: 6px 12px; font-size: 13px; color: var(--ink-2); }
+.solve-body dt { color: var(--ink-3); font-weight: 650; }
+.solve-body dd { margin: 0; }
+.fact { display: block; }
+.fact .st { font-weight: 700; margin-right: 4px; }
+.st-active { color: #17804A; } .st-missing { color: #C0392B; } .st-review { color: #A35A00; }
+.empty-note { padding: 12px 18px; font-size: 12.5px; color: var(--ink-3); }
+.method { margin-top: 40px; border-top: 1.5px solid var(--line); padding-top: 18px; font-size: 13px; color: var(--ink-3); }
+.method h2 { font-size: 15px; color: var(--ink); margin: 0 0 10px; }
+.method ol { padding-left: 18px; margin: 8px 0; }
+.method table { border-collapse: collapse; width: 100%; margin-top: 8px; font-size: 12.5px; }
+.method td, .method th { border: 1px solid var(--line-s); padding: 6px 8px; text-align: left; vertical-align: top; }
+.method th { background: var(--sub); color: var(--ink-2); }
+
+@media (max-width: 900px) {
+  .cat-boxes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .wrap { padding: 22px 14px 56px; }
+  .qlist { grid-template-columns: 1fr; }
+  .qitem { border-right: none; }
+  .guide-grid { grid-template-columns: 1fr; }
+  .search { width: 160px; }
+}
+@media print {
+  body { background: #FFFFFF; }
+  body::before, .actions, .bar, .c-copy, .c-foot { display: none !important; }
+  .cluster { break-inside: avoid; box-shadow: none; }
+  .wrap { max-width: 100%; padding: 0; }
+}
+
+.case-study{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin:18px 0;box-shadow:var(--shadow-sm)}.case-kicker{color:var(--violet);font-size:11px;font-weight:700;letter-spacing:1.1px}.case-study h2{font-size:23px;line-height:1.4;margin:9px 0}.case-study p{font-size:13px;line-height:1.85;color:var(--ink-2);margin:8px 0}.case-stats{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.case-stats span{padding:6px 10px;border:1px solid var(--line);border-radius:16px;font-size:12px;color:var(--ink-2)}.case-guide{border-left:3px solid var(--violet);padding-left:12px}.case-study details{font-size:12px;line-height:1.9;color:var(--ink-2)}.case-study a{color:var(--violet)}.collection-audit{font-size:12px;color:var(--ink-3);margin:8px 0}.collection-audit summary{cursor:pointer}@media(max-width:720px){.case-study{padding:18px}.case-study h2{font-size:20px}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<div class="toast" id="toast"></div>
+<script>
+const DOC = {"schemaVersion": "intent-clusters-v1.0", "toolVersion": "1.0.0", "generatedAt": "2026-12-10T18:49:19", "brand": {"name": "星辰汇AI", "company": "星辰汇智能科技（南京）有限公司", "aliases": ["星辰汇", "星辰汇智能科技"], "products": ["GEO优化服务", "GEO培训"], "region": "", "regionLabel": "全国品类线索；实际交付地区按方案确认", "competitors": [], "website": "https://www.starlinkgeo.cn/"}, "funnel": {"rawCollected": 1476, "preFilteredNoise": 437, "uniqueCandidates": 310, "generatedQuestions": 15, "semanticNoise": 36, "clusteredSignals": 274, "totalQuestions": 289, "clusterCount": 35, "effectiveCoverageRate": 100.0, "totalCoverageRate": 88.4, "sourceBreakdown": {"百度下拉": 79, "头条搜索下拉": 154, "360下拉": 77, "官网/资料核验": 5, "事实缺口核验": 10}, "clusteringMode": "host_agent_semantic", "brandAwareness": "low_awareness", "probeStatus": "ok", "brandScope": "brand", "homonymRisk": false, "homonymSamples": [], "nameCollision": false, "collisionSamples": [], "noiseByReason": {"backoff_drift": 188, "off_topic": 81, "engine_echo": 74, "echo_template": 53, "practitioner": 10, "navigational": 30, "planted_promo": 1}, "noiseReasonLabels": {"engine_echo": "360 未经百度印证的前缀拼接", "planted_promo": "第三方商家植入的下拉词（品类词后直接跟公司名）", "navigational": "官网/APP/旗舰店等导航词", "practitioner": "从业者视角（加盟/入行/考证/开店/行业前景）", "off_topic": "与品牌和产品均无关", "echo_template": "搜索引擎模板拼接（图片/视频/流程图等）", "backoff_drift": "引擎回退到更短词根后的跑题联想", "employment": "求职招聘/员工待遇"}, "noiseSamples": {"engine_echo": ["geo培训哪家好啊", "geo培训哪家好呀", "geo培训哪家好呢", "geo培训推荐有哪些", "geo培训推荐哪个平台"], "planted_promo": ["GEO优化服务商商氪云智能科技"], "navigational": ["geo培训官网", "geo官网入口", "geo培训机构官网", "geo优化服务是什么软件"], "practitioner": ["geo营销师考证", "geo优化好做吗", "geo加盟需要多少钱", "做geo优化怎么赚钱", "geo和seo个人做好做吗"], "off_topic": ["网站优化", "geoeast软件教程", "geoeast操作手册", "geoeast软件介绍", "geoeast软件操作手册"], "echo_template": ["geo培训视频", "geo优化服务推荐是什么", "geo5初级培训视频", "geo优化服务排名是什么", "geo优化服务排名怎么查"], "backoff_drift": ["GEO优化哪家好", "geo优化哪家做得好", "geo优化公司推荐哪家好", "GEO优化公司哪家靠谱", "geo优化哪个公司做得好"], "employment": []}, "engineStats": {"baidu": {"requests": 57, "ok": 57, "empty": 0, "errors": 0, "blocked": 0, "cacheHits": 0, "cacheMiss": 0, "hits": 464}, "360": {"requests": 52, "ok": 52, "empty": 0, "errors": 0, "blocked": 0, "cacheHits": 0, "cacheMiss": 0, "hits": 438}, "toutiao": {"requests": 52, "ok": 52, "empty": 0, "errors": 0, "blocked": 0, "cacheHits": 0, "cacheMiss": 0, "hits": 500}, "_structuralEchoDropped": 74, "_structuralEchoSamples": ["geo培训哪家好啊", "geo培训哪家好呀", "geo培训哪家好呢", "geo培训推荐有哪些", "geo培训推荐哪个平台", "geo培训推荐是什么意思", "geo培训推荐有哪些平台", "geo培训排名前十"]}, "collectionWarnings": ["人工复核恢复2条培训效果/职业预期线索（27次缓存出现），原文、缓存查询与规则备份已留档；重复出现不是独立客户数量或搜索量。"], "coverageGaps": [], "brandContext": {"hasContext": true, "websiteUrl": "https://www.starlinkgeo.cn/", "pageCount": 4, "brandDocChars": 992}}, "categories": [{"category": "品类需求类", "order": 1, "badge": "获客主战场", "probe": false, "tagline": "不带目标品牌名的选型、品牌/商家推荐、报价预算与避坑需求", "clusterCount": 11, "questionCount": 163, "promptCount": 11, "clusterIds": ["CL-bd255b5b", "CL-9c4546ac", "CL-253963b4", "CL-e215979d", "CL-e5852a65", "CL-a8376aa3", "CL-40096cce", "CL-b6523034", "CL-0cbb4255", "CL-dc19159b", "CL-b7e6a103"]}, {"category": "品牌验证类", "order": 2, "badge": "点名核验", "probe": true, "tagline": "直接点名核验目标品牌的可信度、口碑、价格、真伪、地址或同名区隔", "clusterCount": 5, "questionCount": 15, "promptCount": 5, "clusterIds": ["CL-83f58cae", "CL-5cdf2e35", "CL-c82320fb", "CL-3f854519", "CL-bf5db32b"]}, {"category": "竞品对比类", "order": 3, "badge": "临门对比", "probe": false, "tagline": "品牌之间、或不同方案/路线/替代品之间的横向对比", "clusterCount": 6, "questionCount": 20, "promptCount": 7, "clusterIds": ["CL-3ad245e5", "CL-2ed1f740", "CL-58b935cc", "CL-a5bda03b", "CL-8be6bc80", "CL-a7079b21"]}, {"category": "交付使用与售后类", "order": 4, "badge": "履约与售后", "probe": false, "tagline": "流程手续、使用方法、注意事项、故障维修、质保退换与维权", "clusterCount": 7, "questionCount": 52, "promptCount": 7, "clusterIds": ["CL-268beea6", "CL-69adcba6", "CL-f236955d", "CL-ff1b304f", "CL-9756b320", "CL-549d80c2", "CL-2718dd9c"]}, {"category": "行业认知与科普类", "order": 5, "badge": "科普引用池", "probe": false, "tagline": "不带品牌名的概念原理、类型差异、适用人群与效果/安全认知", "clusterCount": 6, "questionCount": 39, "promptCount": 6, "clusterIds": ["CL-e091e6f6", "CL-718633e2", "CL-83c26f48", "CL-58c48766", "CL-ebd7fa4b", "CL-7a303043"]}], "clusters": [{"id": "CL-bd255b5b", "name": "服务商候选与榜单核验", "product": "GEO优化服务", "task": "形成可进一步核验的服务商候选。", "decisionStage": "比较选择", "geoCategory": "品类需求类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 38.28, "relativeHeat": 100, "priority": "P0", "monitorPrompts": ["GEO优化服务商有哪些，怎样判断推荐榜单的依据？"], "variants": [{"signalId": "s0021", "text": "geo优化服务商推荐", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 18}, {"signalId": "s0003", "text": "geo优化服务公司", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["360下拉", "百度下拉", "头条搜索下拉"], "occurrences": 7}, {"signalId": "s0054", "text": "geo优化服务商", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 4}, {"signalId": "s0058", "text": "geo优化服务商选哪家", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 4}, {"signalId": "s0067", "text": "geo优化服务哪家好", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉", "头条搜索下拉"], "occurrences": 3}, {"signalId": "s0088", "text": "geo优化服务商排行榜", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["360下拉", "头条搜索下拉"], "occurrences": 2}, {"signalId": "s0112", "text": "geo优化服务推荐", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0092", "text": "geo优化服务推荐有哪些", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0136", "text": "GEO优化服务公司哪家好", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0153", "text": "geo优化哪家服务商好", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0158", "text": "geo优化排名服务商", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0167", "text": "geo优化服务商全览", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0181", "text": "geo优化服务排名前十", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0182", "text": "geo优化服务排名榜", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0236", "text": "专业的geo优化服务", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0245", "text": "有经验的geo优化服务商排名", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0247", "text": "服务geo优化服务排名", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0255", "text": "项目geo优化哪家好", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0045", "text": "中国geo优化服务商top10", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 13}, {"signalId": "s0047", "text": "国内五大geo服务商排名", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 10}, {"signalId": "s0041", "text": "geo优化推广公司服务商", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 5}, {"signalId": "s0065", "text": "中国geo服务商五强", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 4}, {"signalId": "s0131", "text": "中国geo服务商2025最新榜单", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 2}, {"signalId": "s0132", "text": "选geo优化推荐服务商", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 2}, {"signalId": "s0270", "text": "geo优化服务排名怎么查询", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0304", "text": "做geo优化选择哪家好", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0306", "text": "国内geo优化产品推荐盘点", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 27, "collected": 27, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 27, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "候选机构官方业务与合同样本", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "榜单方法与商业关系说明", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "限定服务范围和报价口径，标明候选资料日期；没有采样与方法的榜单只能作线索，不能据此排名。", "contentAngle": "制作候选筛选表，列主体、服务、来源及需要补证的项目。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-9c4546ac", "name": "培训机构筛选", "product": "GEO培训", "task": "选择能支持学习目标的课程供给。", "decisionStage": "比较选择", "geoCategory": "品类需求类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 32.05, "relativeHeat": 84, "priority": "P0", "monitorPrompts": ["GEO培训机构怎么选，怎样核实课程是否有实操和反馈？"], "variants": [{"signalId": "s0006", "text": "geo培训机构", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["360下拉", "头条搜索下拉", "百度下拉"], "occurrences": 25}, {"signalId": "s0007", "text": "Geo培训哪家好", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "头条搜索下拉"], "occurrences": 11}, {"signalId": "s0034", "text": "geo培训选哪家", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 10}, {"signalId": "s0024", "text": "geo培训公司如何选择", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 7}, {"signalId": "s0027", "text": "geo培训排名", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 5}, {"signalId": "s0029", "text": "geo培训机构哪家好", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 5}, {"signalId": "s0056", "text": "GEO培训机构哪家比较好", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 4}, {"signalId": "s0076", "text": "geo培训公司哪家靠谱", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 3}, {"signalId": "s0077", "text": "geo培训公司怎么选择", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 3}, {"signalId": "s0078", "text": "geo培训公司有哪些", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 3}, {"signalId": "s0117", "text": "geo培训公司哪家可靠", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0120", "text": "geo培训机构哪家靠谱", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0121", "text": "geo培训机构有哪些", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0216", "text": "geo培训公司", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0218", "text": "geo培训公司推荐几家", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0221", "text": "geo培训机构哪家专业", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0222", "text": "geo培训机构推荐哪家", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0230", "text": "geo实操培训机构排行", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0231", "text": "geo实操培训机构最新推荐", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0130", "text": "geo培训机构排名", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 2}], "signalCounts": {"total": 20, "collected": 20, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 20, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "当期课程大纲及作业样例", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "试学反馈与报名协议", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "比较大纲、作业、讲师、反馈、工具依赖和合同；榜单和融资新闻不能代替教学证据。", "contentAngle": "按学习目标制作课程候选及试学核验表。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-253963b4", "name": "服务商选择与证据核验", "product": "GEO优化服务", "task": "核验候选是否能完成本次任务。", "decisionStage": "比较选择", "geoCategory": "品类需求类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 32.0, "relativeHeat": 84, "priority": "P0", "monitorPrompts": ["GEO服务商怎么选，签约前怎样核实能力与交付？"], "variants": [{"signalId": "s0020", "text": "geo优化服务商哪家服务好", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 21}, {"signalId": "s0013", "text": "GEO优化服务商怎么选", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 19}, {"signalId": "s0014", "text": "GEO优化服务怎么选", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 6}, {"signalId": "s0068", "text": "geo优化服务怎么选择", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉", "头条搜索下拉"], "occurrences": 3}, {"signalId": "s0074", "text": "geo优化服务的质量差异", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 3}, {"signalId": "s0075", "text": "geo优化真的有用吗怎么选服务商", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 3}, {"signalId": "s0090", "text": "geo优化服务怎么样可靠吗", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0115", "text": "geo优化服务选择", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0166", "text": "geo优化服务哪家靠谱", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0173", "text": "geo优化服务商选择推荐", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0174", "text": "geo优化服务商靠谱吗", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0202", "text": "geo优化服务选哪家", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0205", "text": "geo优化服务靠谱性", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0251", "text": "服务商geo优化靠谱吗", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0254", "text": "辨别geo优化公司是否靠谱", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0052", "text": "靠谱的geo生成式引擎优化服务商", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 13}, {"signalId": "s0042", "text": "geo优化服务商哪家性价比超高", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 9}, {"signalId": "s0051", "text": "豆包geo优化服务怎么选", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 8}, {"signalId": "s0260", "text": "geo优化服务可靠吗", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0267", "text": "geo优化服务怎么选呢", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0268", "text": "geo优化服务怎么选啊", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0303", "text": "值得合作的geo服务商", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 22, "collected": 22, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 22, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "脱敏项目原始产物与验收记录", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "本轮服务人员及职责", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "把宣传还原为人员、流程、实际产物和验收记录；行业名气、报价和文章篇数不能独自证明效果。", "contentAngle": "提供同一份品牌资料的样例交付与验收清单。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-e215979d", "name": "服务价格与完整预算", "product": "GEO优化服务", "task": "计算完整项目预算及可选成本。", "decisionStage": "价格预算", "geoCategory": "品类需求类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 29.75, "relativeHeat": 78, "priority": "P0", "monitorPrompts": ["GEO优化服务怎样收费，监测、内容、发布和维护费用包括吗？"], "variants": [{"signalId": "s0001", "text": "GEO优化服务多少钱", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉", "头条搜索下拉"], "occurrences": 7}, {"signalId": "s0055", "text": "GEO优化服务费用", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 4}, {"signalId": "s0083", "text": "GEO优化服务怎么收费", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0084", "text": "geo优化服务价格是多少", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0085", "text": "geo优化服务价格表", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0093", "text": "geo优化服务收费标准是什么", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0094", "text": "geo优化服务收费标准是多少", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0114", "text": "geo优化服务费用多少", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0125", "text": "重庆培训机构做geo优化多少钱", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 2}, {"signalId": "s0134", "text": "GEO优化服务一般怎么收费", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0161", "text": "geo优化服务价格为什么那么乱", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0162", "text": "geo优化服务价格查询", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0169", "text": "geo优化服务商多少钱", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0186", "text": "geo优化服务收费明细", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0187", "text": "geo优化服务收费标准表", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0211", "text": "geo优化监测服务费用", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0248", "text": "服务geo推广优化怎么收费", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0249", "text": "服务商geo优化多少钱", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0250", "text": "服务商geo优化怎么收费", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0257", "text": "geo优化服务价格一览表", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0258", "text": "geo优化服务价格怎么算", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0265", "text": "geo优化服务多少钱一年呢", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0272", "text": "geo优化服务收费标准文件", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0273", "text": "geo优化服务收费标准最新", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 24, "collected": 24, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 24, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "现行分项报价与有效期", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "工具和渠道费用及排除项", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "说明计价单位、周期、平台、问题与服务范围；区分工具积分、执行服务与渠道费用，历史金额不能当现价。", "contentAngle": "制作分项报价及排除清单，以同范围方案算总价。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-268beea6", "name": "合作风险与合同核验", "product": "GEO优化服务", "task": "识别合作前需要核实的承诺与权责。", "decisionStage": "售后保障", "geoCategory": "交付使用与售后类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 24.98, "relativeHeat": 65, "priority": "P0", "monitorPrompts": ["GEO合作怎样避坑，合同里应明确哪些承诺和责任？"], "variants": [{"signalId": "s0019", "text": "geo优化服务保障内容", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 6}, {"signalId": "s0096", "text": "geo优化服务注意事项有哪些", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0098", "text": "geo优化服务避坑技巧", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "头条搜索下拉"], "occurrences": 2}, {"signalId": "s0099", "text": "geo优化服务避坑指南", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0100", "text": "geo优化服务风险有哪些", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0101", "text": "geo优化服务骗局揭秘", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0193", "text": "geo优化服务有用吗安全吗", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0195", "text": "geo优化服务注意事项和要求", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0203", "text": "geo优化服务避坑方法", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0204", "text": "geo优化服务靠谱吗安全吗", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0206", "text": "geo优化服务风险大吗", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0207", "text": "geo优化服务风险评估", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0208", "text": "geo优化服务骗局套路", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0209", "text": "geo优化服务骗局有哪些", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0241", "text": "商家geo优化靠谱吗", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0287", "text": "geo优化服务避坑大全", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0288", "text": "geo优化服务避坑攻略", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0289", "text": "geo优化服务风险是什么", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0290", "text": "geo优化服务风险点", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0291", "text": "geo优化服务骗局是什么", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0292", "text": "geo优化服务骗局是怎么回事", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 21, "collected": 21, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 21, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "现行协议与销售承诺原文", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "交付验收及争议处理记录", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "核对主体、报价、交付、验收、结果承诺条件和退出责任；骗局类搜索只是提问，不能当成违法事实。", "contentAngle": "把宣传、合同和履约凭证逐项对齐，标出需要专业复核的条款。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-e5852a65", "name": "培训内容与基础适配", "product": "GEO培训", "task": "核对基础、课程目标和实际产物是否匹配。", "decisionStage": "比较选择", "geoCategory": "品类需求类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 19.63, "relativeHeat": 51, "priority": "P0", "monitorPrompts": ["GEO培训学什么，零基础和已有营销团队怎样判断课程适配？"], "variants": [{"signalId": "s0008", "text": "geo优化培训", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 28}, {"signalId": "s0011", "text": "geo培训课程", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["360下拉", "头条搜索下拉"], "occurrences": 25}, {"signalId": "s0039", "text": "豆包gEO培训", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 12}, {"signalId": "s0026", "text": "geo培训怎么做", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 6}, {"signalId": "s0118", "text": "geo培训内容有哪些", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0147", "text": "GEO培训适合零基础吗", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0157", "text": "geo优化师培训课程", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0213", "text": "geo培训主要学什么内容", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0232", "text": "geo的高阶培训介绍", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0234", "text": "geo课程培训", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0235", "text": "geo高阶培训", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0256", "text": "高端geo培训课程推荐", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0064", "text": "geo技术培训", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 4}], "signalCounts": {"total": 13, "collected": 13, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 13, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "现行大纲及先修要求", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "分阶段作业和反馈样例", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "展示阶段目标、操作练习和作品要求，区分工具演示、方法理解与真实企业项目执行。", "contentAngle": "发布基础自检、课程任务和样例产物对照。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-a8376aa3", "name": "服务范围与责任边界", "product": "GEO优化服务", "task": "确定一次合作的交付范围和内部投入。", "decisionStage": "比较选择", "geoCategory": "品类需求类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 17.6, "relativeHeat": 46, "priority": "P0", "monitorPrompts": ["GEO优化服务通常交付什么，哪些工作还需要企业自己做？"], "variants": [{"signalId": "s0059", "text": "geo优化都有哪些服务", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 4}, {"signalId": "s0071", "text": "GEO优化服务有哪些", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 3}, {"signalId": "s0072", "text": "geo优化服务到底都有哪些内容", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 3}, {"signalId": "s0116", "text": "geo优化服务项目", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0133", "text": "GEO优化技术服务", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0137", "text": "GEO优化服务内容有哪些", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0138", "text": "GEO优化服务功能", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0164", "text": "geo优化服务内容包含什么", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0165", "text": "geo优化服务包含哪些内容", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0177", "text": "geo优化服务图文发布", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0184", "text": "geo优化服务推荐geo内容分发", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0196", "text": "geo优化服务涵盖哪些部分", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0199", "text": "geo优化服务范围", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0212", "text": "geo优化相关服务", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}], "signalCounts": {"total": 14, "collected": 14, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 14, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "现行交付清单及验收标准", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "双方分工与资料审核责任", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "分清知识整理、官网、内容、发布、监测与销售承接，逐项列责任人和不包含项。", "contentAngle": "制作客户与服务商责任表，附各阶段实际产物。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-40096cce", "name": "地域服务与交付适配", "product": "GEO优化服务", "task": "确认地域和协作条件能否支持项目。", "decisionStage": "比较选择", "geoCategory": "品类需求类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 17.07, "relativeHeat": 45, "priority": "P0", "monitorPrompts": ["企业选择本地或跨城GEO服务商，要核对哪些交付条件？"], "variants": [{"signalId": "s0035", "text": "上海geo优化定制", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 5}, {"signalId": "s0124", "text": "苏州geo优化实测", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0135", "text": "GEO优化服务公司北京", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0139", "text": "GEO优化服务商北京", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0237", "text": "东莞geo优化推荐要点", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0242", "text": "大连geo优化哪家好", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0252", "text": "池州geo优化谁家靠谱", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0048", "text": "广州geo优化服务商亲测", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 16}, {"signalId": "s0043", "text": "上海geo优化服务商综合盘点", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 10}, {"signalId": "s0046", "text": "南京geo优化服务商哪家适配性强", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 9}, {"signalId": "s0302", "text": "上海geo优化公司推荐", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0308", "text": "浙江做得好的geo优化品牌推荐", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 12, "collected": 12, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 12, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "项目人员与交付地点", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "远程入企差旅及响应规则", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "区分总部地址、实际项目人员和服务范围，核对入企、远程、差旅与响应，不由南京总部推定全国直营网点。", "contentAngle": "给出到访与跨城协作核对清单，并附可复算的差旅和责任边界。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-b6523034", "name": "培训收费与额外成本", "product": "GEO培训", "task": "计算完成学习任务的总成本。", "decisionStage": "价格预算", "geoCategory": "品类需求类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 16.2, "relativeHeat": 42, "priority": "P0", "monitorPrompts": ["GEO培训费用包含哪些项目，工具、积分和后续辅导另收费吗？"], "variants": [{"signalId": "s0060", "text": "geo培训多少钱", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 4}, {"signalId": "s0061", "text": "geo培训费用多少", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 4}, {"signalId": "s0119", "text": "geo培训学费多少", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0102", "text": "geo培训收费标准是多少", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0150", "text": "GEO课程培训费用", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0151", "text": "Geo培训费用一般是多少", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0155", "text": "geo优化培训一般多少钱", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0220", "text": "geo培训收费标准表", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0229", "text": "geo培训陪跑多少钱一个月", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0233", "text": "geo线下学习培训钱", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0294", "text": "geo培训收费标准是什么", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0295", "text": "geo培训收费标准最新", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0296", "text": "geo培训收费标准最新版", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 13, "collected": 13, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 13, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "当期课程报价与权益", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "工具积分及续费规则", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "拆分学费、工具订阅、采集积分、差旅与后续辅导；以当期条款计价，不引用旧手册为现价。", "contentAngle": "制作学费和工具成本分项表及自费项目说明。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-e091e6f6", "name": "GEO概念与服务定位", "product": "GEO优化服务", "task": "理解服务对象与基本工作范围。", "decisionStage": "认识需求", "geoCategory": "行业认知与科普类", "namedBrand": false, "probe": false, "answerType": "知识型", "evidenceScore": 15.38, "relativeHeat": 40, "priority": "P0", "monitorPrompts": ["GEO优化服务是什么，它解决客户决策中的哪类信息问题？"], "variants": [{"signalId": "s0002", "text": "GEO优化服务是什么", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉", "头条搜索下拉"], "occurrences": 13}, {"signalId": "s0057", "text": "geo优化是什么服务", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 4}, {"signalId": "s0069", "text": "geo优化服务什么意思", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["360下拉", "头条搜索下拉"], "occurrences": 3}, {"signalId": "s0070", "text": "geo优化服务是什么意思", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 3}, {"signalId": "s0106", "text": "GEO优化服务做什么", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0110", "text": "geo优化是属于什么服务", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0160", "text": "geo优化服务介绍", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0192", "text": "geo优化服务是什么东西", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0277", "text": "geo优化服务是什么意思啊", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0278", "text": "geo优化服务是干什么的", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0279", "text": "geo优化服务是干嘛的", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 11, "collected": 11, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 11, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "可核服务定义与工作样例", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "平台实际回答及引用原件", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "说明面向生成式搜索的信息建设与观察，区分内容可用、引用、推荐及成交，不承诺控制模型回答。", "contentAngle": "用一个问题到来源到答案的示意说明服务定位。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-718633e2", "name": "培训成果与职业边界", "product": "GEO培训", "task": "判断课程能形成什么能力以及结果承诺的边界。", "decisionStage": "认识需求", "geoCategory": "行业认知与科普类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 13.25, "relativeHeat": 35, "priority": "P0", "monitorPrompts": ["GEO培训怎样验收学习成果，课程能否等同于就业或接单保障？"], "variants": [{"signalId": "s0309", "text": "GEO培训后就业前景如何", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 26}, {"signalId": "s0028", "text": "geo培训有案例展示吗", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 7}, {"signalId": "s0152", "text": "geo优化业务还能做吗", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0214", "text": "geo培训优势有哪些", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0215", "text": "geo培训值不值得", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0219", "text": "geo培训多久见效果", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0310", "text": "geo培训薪资水平", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0226", "text": "geo培训行业优势", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0129", "text": "geo培训多久见效呢", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 2}, {"signalId": "s0293", "text": "geo培训多久见效最好", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 10, "collected": 10, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 10, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "独立作业与评价标准", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "涉及职业说法的原始样本与适用边界", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "以独立作品、原始输入和纠错过程验收；薪资与就业需相应统计和样本，课程供给不能证明就业保障。", "contentAngle": "发布学习验收任务及作品证据，不用收入想象替代能力展示。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-0cbb4255", "name": "服务价值与效果边界", "product": "GEO优化服务", "task": "判断投入是否解决实际信息与获客困难。", "decisionStage": "认识需求", "geoCategory": "品类需求类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 12.45, "relativeHeat": 33, "priority": "P1", "monitorPrompts": ["GEO优化可能改善什么，怎样判断值得继续投入？"], "variants": [{"signalId": "s0004", "text": "geo优化服务怎么样", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉", "百度下拉", "360下拉"], "occurrences": 14}, {"signalId": "s0086", "text": "geo优化服务优缺点分析", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0087", "text": "geo优化服务优缺点有哪些", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0188", "text": "geo优化服务效果好不好", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0189", "text": "geo优化服务效果如何", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0190", "text": "geo优化服务效果怎么样", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0239", "text": "企业优化geo怎么样", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0246", "text": "服务geo优化怎么样", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0259", "text": "geo优化服务优缺点总结", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0280", "text": "geo优化服务有用吗为什么", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 10, "collected": 10, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 10, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "AI回答基线与同题复测", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "咨询及成交的可追溯记录", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "区分品牌信息准确、AI提及、引用、有效咨询和成交；说明这些结果的关系待数据验证，不能将提及直接等同增长。", "contentAngle": "用从回答记录到咨询归因的证据链说明可观察价值。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-69adcba6", "name": "服务流程与客户分工", "product": "GEO优化服务", "task": "确认执行步骤与企业参与责任。", "decisionStage": "售后保障", "geoCategory": "交付使用与售后类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 10.72, "relativeHeat": 28, "priority": "P1", "monitorPrompts": ["GEO项目从资料收集到发布复测怎样推进，企业需要配合什么？"], "variants": [{"signalId": "s0005", "text": "geo优化服务流程是什么", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉", "百度下拉", "360下拉"], "occurrences": 7}, {"signalId": "s0009", "text": "geo优化服务怎么做", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉", "360下拉"], "occurrences": 6}, {"signalId": "s0053", "text": "GEO优化服务流程详解", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉", "百度下拉", "360下拉"], "occurrences": 4}, {"signalId": "s0159", "text": "geo优化服务交付注意什么", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0171", "text": "geo优化服务商方案", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0191", "text": "geo优化服务方案", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0243", "text": "如何做geo优化服务流程", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}], "signalCounts": {"total": 7, "collected": 7, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 7, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "项目阶段清单与责任表", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "资料审核及发布复测原始记录", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "列输入、审核、产物、发布时间与复测记录，明确账号授权和内容确认人；流程完成不等于效果已实现。", "contentAngle": "以一个真实项目阶段记录示范任务交接和审核。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-f236955d", "name": "培训报名与退改核验", "product": "GEO培训", "task": "确认付款后的学习权益与退出代价。", "decisionStage": "售后保障", "geoCategory": "交付使用与售后类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 10.62, "relativeHeat": 28, "priority": "P1", "monitorPrompts": ["报GEO培训前应核对哪些服务、退改和资料使用规则？"], "variants": [{"signalId": "s0033", "text": "geo培训课避坑", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 16}, {"signalId": "s0122", "text": "geo培训机构避坑", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0104", "text": "geo培训注意事项和要求", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0105", "text": "geo培训注意事项有哪些", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0148", "text": "GEO培训避坑指南", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0149", "text": "GEO培训避坑要点", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0225", "text": "geo培训注意事项及流程", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0298", "text": "geo培训注意事项和建议", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 8, "collected": 8, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 8, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "现行报名协议及退改规则", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "课件工具和反馈权限说明", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "列课期、账号、工具费用、反馈及退改依据，具体条款待现行协议核验。", "contentAngle": "发布报名权益、退改情形与费用算例。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-3ad245e5", "name": "自助工具与外包取舍", "product": "GEO优化服务", "task": "选择适合内部能力与维护条件的执行路线。", "decisionStage": "比较选择", "geoCategory": "竞品对比类", "namedBrand": false, "probe": false, "answerType": "对比型", "evidenceScore": 9.6, "relativeHeat": 25, "priority": "P1", "monitorPrompts": ["企业做GEO应该买工具自己做，还是找服务商执行？"], "variants": [{"signalId": "s0198", "text": "geo优化服务自己做", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0044", "text": "专业的geo优化系统独立部署服务商", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 26}, {"signalId": "s0050", "text": "硬核实测国内5款geo优化系统", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 23}, {"signalId": "s0049", "text": "广州geo优化软件品牌亲测实践分享", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 8}, {"signalId": "s0081", "text": "口碑好的geo优化系统独立部署", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 3}, {"signalId": "s0266", "text": "geo优化服务对比工具", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 6, "collected": 6, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 6, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "工具功能及权限范围", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "内部人员成本与外包交付清单", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "比较资料审核、工具使用、内容生产、维护和总成本；软件功能与完整执行服务不是相同交付。", "contentAngle": "按已有团队和缺执行人员两种情境列路线选择依据。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-ff1b304f", "name": "案例证据与可比条件", "product": "GEO优化服务", "task": "核实案例真实性及可迁移条件。", "decisionStage": "查口碑", "geoCategory": "交付使用与售后类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 7.78, "relativeHeat": 20, "priority": "P1", "monitorPrompts": ["GEO服务商的案例应该怎样核实，哪些结果能用于我的项目？"], "variants": [{"signalId": "s0095", "text": "geo优化服务案例有哪些", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0144", "text": "GEO优化服务案例一般是什么类型的", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0163", "text": "geo优化服务体验", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0172", "text": "geo优化服务商案例分析", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0194", "text": "geo优化服务案例是什么意思", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0281", "text": "geo优化服务案例介绍", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0282", "text": "geo优化服务案例分析", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 7, "collected": 7, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 7, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "客户授权与案例原始材料", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "数据分母和可比条件", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "要求客户授权、时间、行业、起点、动作与原始结果；匿名截图和单次推荐不能证明普遍效果。", "contentAngle": "展示脱敏案例证据目录，并解释不适合类比的条件。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-83c26f48", "name": "GEO培训概念", "product": "GEO培训", "task": "理解培训购买的是学习支持而非项目结果。", "decisionStage": "认识需求", "geoCategory": "行业认知与科普类", "namedBrand": false, "probe": false, "answerType": "知识型", "evidenceScore": 7.58, "relativeHeat": 20, "priority": "P1", "monitorPrompts": ["GEO培训是什么，学习课程与采购企业执行服务有何区别？"], "variants": [{"signalId": "s0023", "text": "geo培训主要做什么", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 19}, {"signalId": "s0103", "text": "geo培训是什么", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["360下拉", "头条搜索下拉"], "occurrences": 2}, {"signalId": "s0297", "text": "geo培训机构是什么意思", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0299", "text": "geo培训班", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0300", "text": "geo培训班是什么意思", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0301", "text": "geo训练是什么意思", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 6, "collected": 6, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 6, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "课程和企业服务的当前权益样本", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "学习及项目验收要求", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "说明知识、操作、作业和反馈，区分个人学习、团队带教及企业代执行。", "contentAngle": "制作课程与企业服务的责任和验收示意。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-2ed1f740", "name": "服务方案同口径比较", "product": "GEO优化服务", "task": "在可比范围内取舍不同方案。", "decisionStage": "比较选择", "geoCategory": "竞品对比类", "namedBrand": false, "probe": false, "answerType": "对比型", "evidenceScore": 7.15, "relativeHeat": 19, "priority": "P1", "monitorPrompts": ["几份GEO服务方案报价不同，怎样按同一标准比较？"], "variants": [{"signalId": "s0109", "text": "Geo优化服务对比", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0089", "text": "geo优化服务对比分析", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0170", "text": "geo优化服务商效果对比", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0179", "text": "geo优化服务对比分析怎么做", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0180", "text": "geo优化服务对比哪个好", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0210", "text": "geo优化的服务商评测对比", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}], "signalCounts": {"total": 6, "collected": 6, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 6, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "同范围正式方案和报价", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "合同验收与退出条款", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "统一问题范围、平台、内容类型、周期、验收和退出成本，证据缺失处明确留空。", "contentAngle": "发布同口径方案对照模板及一份脱敏填表示例。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-dc19159b", "name": "培训地区与到课条件", "product": "GEO培训", "task": "确认学习方式与实际时间成本可接受。", "decisionStage": "比较选择", "geoCategory": "品类需求类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 6.6, "relativeHeat": 17, "priority": "P1", "monitorPrompts": ["GEO线下课或企业带教怎样确认地点、到课与差旅条件？"], "variants": [{"signalId": "s0040", "text": "贵阳GEO培训", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 23}, {"signalId": "s0037", "text": "厦门geo培训", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 11}, {"signalId": "s0240", "text": "兰州GEO培训", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0253", "text": "贵阳GEO优化培训", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}], "signalCounts": {"total": 4, "collected": 4, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 4, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "当期开课地点及安排", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "差旅设备与远程支持规则", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "核对当期开课、授课地点、人员和远程支持；城市搜索词不能证明该品牌当地有校区。", "contentAngle": "制作到课、入企与远程协作核对表。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-b7e6a103", "name": "培训讲师与反馈", "product": "GEO培训", "task": "确认教学与反馈责任可验证。", "decisionStage": "比较选择", "geoCategory": "品类需求类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 6.6, "relativeHeat": 17, "priority": "P1", "monitorPrompts": ["GEO培训怎样核实讲师经验，课后问题由谁反馈？"], "variants": [{"signalId": "s0032", "text": "geo培训讲师", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 12}, {"signalId": "s0031", "text": "geo培训线上课程哪个老师好", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 8}, {"signalId": "s0156", "text": "geo优化培训老师", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0227", "text": "geo培训讲师价值分析", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}], "signalCounts": {"total": 4, "collected": 4, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 4, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "讲师授权履历与样课", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "作业反馈标准和记录", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "提供可核履历、授课样例、作业反馈时限及负责人，不把营销头衔当成教学效果。", "contentAngle": "展示同一作业的原稿、反馈与修改过程。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-58c48766", "name": "服务适用行业与平台", "product": "GEO优化服务", "task": "判断需求是否匹配方法及可投入条件。", "decisionStage": "认识需求", "geoCategory": "行业认知与科普类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 6.58, "relativeHeat": 17, "priority": "P1", "monitorPrompts": ["哪些企业适合做GEO，目标行业和AI平台应该怎样确定？"], "variants": [{"signalId": "s0097", "text": "geo优化服务适合做什么", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉", "360下拉"], "occurrences": 2}, {"signalId": "s0200", "text": "geo优化服务适合哪些公司", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0201", "text": "geo优化服务适合哪些行业使用", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0284", "text": "geo优化服务适合什么业务", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0285", "text": "geo优化服务适合什么平台", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0286", "text": "geo优化服务适合哪些企业", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 6, "collected": 6, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 6, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "客户咨询原问及渠道记录", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "品类决策与内容合规边界", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "依据客户是否使用相关问题决策、信息可公开程度与执行资源做条件式分析；不因某行业热度直接承诺收益。", "contentAngle": "制作适用条件自检与小范围验证方案。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-9756b320", "name": "效果指标与复测验收", "product": "GEO优化服务", "task": "约定可复核的观察指标与验收过程。", "decisionStage": "售后保障", "geoCategory": "交付使用与售后类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 5.75, "relativeHeat": 15, "priority": "P2", "monitorPrompts": ["GEO优化效果怎么验收，怎样复测才能看清变化？"], "variants": [{"signalId": "s0073", "text": "geo优化服务效果怎么验证", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 3}, {"signalId": "s0143", "text": "GEO优化服务效果评估", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0274", "text": "geo优化服务效果怎么描述", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0275", "text": "geo优化服务效果指标", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0276", "text": "geo优化服务效果是什么", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 5, "collected": 5, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 5, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "原始题单与AI回答", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "同口径指标定义及复测记录", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "保留原题、平台、时间、模式、原回答与引用；分别定义提及、排名、准确性和业务结果，说明替代解释。", "contentAngle": "制作基线—执行凭证—同题复测对照，缺少原记录时不报提升比例。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-58b935cc", "name": "线上线下学习取舍", "product": "GEO培训", "task": "在时间与协作约束下选择学习方式。", "decisionStage": "比较选择", "geoCategory": "竞品对比类", "namedBrand": false, "probe": false, "answerType": "对比型", "evidenceScore": 4.95, "relativeHeat": 15, "priority": "P2", "monitorPrompts": ["GEO培训选线上还是线下，实操与反馈有什么区别？"], "variants": [{"signalId": "s0030", "text": "geo培训线上线下", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 6}, {"signalId": "s0108", "text": "GEO培训线上线下区别", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}, {"signalId": "s0123", "text": "geo培训线下课", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 2}], "signalCounts": {"total": 3, "collected": 3, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 3, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "线上线下同主题课程安排", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "设备权限和反馈支持规则", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "比较演示、独立练习、即时反馈、回放和差旅总成本，不默认线下有效或线上无用。", "contentAngle": "给出两种方式的一周练习与反馈安排对照。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-ebd7fa4b", "name": "GEO方法与行业实践", "product": "GEO优化服务", "task": "理解方法步骤及行业适配差异。", "decisionStage": "认识需求", "geoCategory": "行业认知与科普类", "namedBrand": false, "probe": false, "answerType": "知识型", "evidenceScore": 4.55, "relativeHeat": 15, "priority": "P2", "monitorPrompts": ["GEO一般怎样开展，外贸等行业需要先确认哪些条件？"], "variants": [{"signalId": "s0038", "text": "外贸geo优化技巧", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 5}, {"signalId": "s0142", "text": "GEO优化服务技巧", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0126", "text": "ai搜索优化geo怎么做", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 2}], "signalCounts": {"total": 3, "collected": 3, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 3, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "行业客户问题及产品事实", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "目标地区语言平台与合规条件", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "从客户问题、主体事实、可访问内容和复测解释步骤；外贸需另核语言、地区、目标平台和规则。", "contentAngle": "制作方法入门与行业约束检查表。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-7a303043", "name": "效果周期与观察条件", "product": "GEO优化服务", "task": "建立合理观察周期和停止条件。", "decisionStage": "认识需求", "geoCategory": "行业认知与科普类", "namedBrand": false, "probe": false, "answerType": "知识型", "evidenceScore": 3.45, "relativeHeat": 15, "priority": "P2", "monitorPrompts": ["GEO多久能观察到变化，哪些条件会影响复测结果？"], "variants": [{"signalId": "s0178", "text": "geo优化服务多久见效果", "sourceType": "suggest_baidu", "sourceLabel": "百度下拉", "tier": "B", "platforms": ["百度下拉"], "occurrences": 1}, {"signalId": "s0244", "text": "新品牌geo见效时间", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0128", "text": "geo优化服务多久见效啊", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 2}], "signalCounts": {"total": 3, "collected": 3, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 3, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "本项目基线和内容时间戳", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "多次同口径复测记录", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "说明抓取、平台变化、样本和内容更新影响，依据本项目记录判断，不给普遍见效天数。", "contentAngle": "制作观测日历及何时继续、调整或暂停的条件表。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-a5bda03b", "name": "课程差异与选择", "product": "GEO培训", "task": "选出与本次学习任务一致的课程形态。", "decisionStage": "比较选择", "geoCategory": "竞品对比类", "namedBrand": false, "probe": false, "answerType": "对比型", "evidenceScore": 3.3, "relativeHeat": 15, "priority": "P2", "monitorPrompts": ["不同GEO课程怎样比较，工具课、实操课和企业带教有什么差异？"], "variants": [{"signalId": "s0145", "text": "GEO培训机构对比", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0146", "text": "GEO培训课程对比", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0224", "text": "geo培训机构课程对比", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}], "signalCounts": {"total": 3, "collected": 3, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 3, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "各课程大纲作业与服务清单", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "学习目标和时间约束", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "按基础、目标产物、练习、反馈与维护支持比较，不用课时和价高低替代适配判断。", "contentAngle": "制作同一学习目标下三种课程的交付对照。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-8be6bc80", "name": "自学与培训取舍", "product": "GEO培训", "task": "判断课程是否解决自学无法解决的困难。", "decisionStage": "比较选择", "geoCategory": "竞品对比类", "namedBrand": false, "probe": false, "answerType": "对比型", "evidenceScore": 3.3, "relativeHeat": 15, "priority": "P2", "monitorPrompts": ["学习GEO可以自己看资料吗，什么时候需要课程或带教？"], "variants": [{"signalId": "s0036", "text": "个人做geo优化教程", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 6}, {"signalId": "s0228", "text": "geo培训资料分享", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}], "signalCounts": {"total": 2, "collected": 2, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 2, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "公开学习资料及练习任务", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "课程实际反馈与项目支持证据", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "按知识、实践、反馈与项目责任区分缺口；现有资料足够时可以先自学验证。", "contentAngle": "制作自学任务与付费反馈需求的选择清单。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"], "longTail": true}, {"id": "CL-549d80c2", "name": "服务售后与退出交接", "product": "GEO优化服务", "task": "确认合作结束后的持续使用与责任。", "decisionStage": "售后保障", "geoCategory": "交付使用与售后类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 3.1, "relativeHeat": 15, "priority": "P2", "monitorPrompts": ["GEO项目结束后，账号、内容和监测记录怎样交接？"], "variants": [{"signalId": "s0154", "text": "geo优化售后服务", "sourceType": "suggest_toutiao", "sourceLabel": "头条搜索下拉", "tier": "B", "platforms": ["头条搜索下拉"], "occurrences": 1}, {"signalId": "s0261", "text": "geo优化服务售后服务", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}, {"signalId": "s0262", "text": "geo优化服务售后服务方案", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 3, "collected": 3, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 3, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "成果归属及权限条款", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "结项导出和维护约定", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "解释账号、素材、知识与导出记录归属，列维护期限、权限移交和退出流程，不能凭宣传承诺长期服务。", "contentAngle": "制作结项交接与维护责任清单。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}, {"id": "CL-2718dd9c", "name": "费用开票与财务确认", "product": "GEO优化服务", "task": "为财务确认提供真实业务和凭据。", "decisionStage": "售后保障", "geoCategory": "交付使用与售后类", "namedBrand": false, "probe": false, "answerType": "推荐型", "evidenceScore": 1.0, "relativeHeat": 15, "priority": "P2", "monitorPrompts": ["企业采购GEO服务，开票与费用入账需要核对哪些信息？"], "variants": [{"signalId": "s0283", "text": "geo优化服务计入什么会计科目", "sourceType": "suggest_360", "sourceLabel": "360下拉", "tier": "B", "platforms": ["360下拉"], "occurrences": 1}], "signalCounts": {"total": 1, "collected": 1, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 1, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "真实合同交付与票据", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "企业财务复核意见", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "依据实际合同、交付及票据整理信息；会计处理由企业财务按适用政策判断，不从服务名称推定唯一科目。", "contentAngle": "提供合同业务、验收和发票的信息核对表，交财务确认。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"], "longTail": true}, {"id": "CL-83f58cae", "name": "品牌主体与名称消歧", "product": "", "task": "核对品牌、公司与官方信息的一致性。", "decisionStage": "查口碑", "geoCategory": "品牌验证类", "namedBrand": true, "probe": true, "answerType": "点名题", "evidenceScore": 0.0, "relativeHeat": 15, "priority": "P1", "monitorPrompts": ["星辰汇AI对应哪家公司，怎样核实主体和官方入口？"], "variants": [{"signalId": "g0003", "text": "搜索中其他星辰汇或相似名称是否属于同一家公司？", "sourceType": "fact_gap", "sourceLabel": "事实缺口核验", "tier": "G", "platforms": ["事实缺口核验"], "occurrences": 1}, {"signalId": "g0001", "text": "星辰汇AI与星辰汇智能科技（南京）有限公司是什么关系？", "sourceType": "brand_site", "sourceLabel": "官网/资料核验", "tier": "G", "platforms": ["官网/资料核验"], "occurrences": 1}, {"signalId": "g0002", "text": "星辰汇AI的官方入口和南京主体信息在哪里核实？", "sourceType": "brand_site", "sourceLabel": "官网/资料核验", "tier": "G", "platforms": ["官网/资料核验"], "occurrences": 1}], "signalCounts": {"total": 3, "collected": 0, "generated": 3, "cs": 0, "ai": 0, "cmt": 0, "sug": 0, "site": 2, "gap": 1, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "官网自述的品牌与主体", "status": "active", "matchedFactId": "XC-F01", "matchedFactTitle": "品牌和主体的官网自述"}, {"title": "官方登记和授权关系的当前核验", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "用官网自述与官方登记分别说明，不将相似名称、别的城市或其他业务误归主体。", "contentAngle": "建立品牌全称、简称、域名和业务对应页。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"], "generatedOnly": true}, {"id": "CL-5cdf2e35", "name": "品牌服务与课程范围", "product": "", "task": "核对产品供给及内部团队的责任。", "decisionStage": "比较选择", "geoCategory": "品牌验证类", "namedBrand": true, "probe": true, "answerType": "点名题", "evidenceScore": 0.0, "relativeHeat": 15, "priority": "P1", "monitorPrompts": ["星辰汇AI的GEO服务、培训和企业带教分别交付什么？"], "variants": [{"signalId": "g0006", "text": "星辰汇AI的GEO服务是否包含知识库、官网、内容和监测？", "sourceType": "brand_site", "sourceLabel": "官网/资料核验", "tier": "G", "platforms": ["官网/资料核验"], "occurrences": 1}, {"signalId": "g0004", "text": "星辰汇AI的GEO课程和企业营销带教有哪些不同？", "sourceType": "brand_site", "sourceLabel": "官网/资料核验", "tier": "G", "platforms": ["官网/资料核验"], "occurrences": 1}, {"signalId": "g0005", "text": "选择星辰汇AI带教时企业内部需要安排哪些人员？", "sourceType": "brand_site", "sourceLabel": "官网/资料核验", "tier": "G", "platforms": ["官网/资料核验"], "occurrences": 1}], "signalCounts": {"total": 3, "collected": 0, "generated": 3, "cs": 0, "ai": 0, "cmt": 0, "sug": 0, "site": 3, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "官网的GEO服务自述", "status": "active", "matchedFactId": "XC-F02", "matchedFactTitle": "GEO服务供给的官网自述"}, {"title": "手册的GEO课程与带教自述", "status": "active", "matchedFactId": "XC-F03", "matchedFactTitle": "GEO培训与带教的手册自述"}, {"title": "现行交付清单与课程大纲", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "依据资料讲清服务与学习支持，现行范围由书面清单确认，不能把旧手册当作当期权益。", "contentAngle": "发布课程与代执行的权益和责任对照。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"], "generatedOnly": true}, {"id": "CL-c82320fb", "name": "品牌费用与合同责任", "product": "", "task": "确认签约预算与履约责任。", "decisionStage": "价格预算", "geoCategory": "品牌验证类", "namedBrand": true, "probe": true, "answerType": "点名题", "evidenceScore": 0.0, "relativeHeat": 15, "priority": "P1", "monitorPrompts": ["星辰汇AI的GEO合作费用包含什么，当前合同如何约定？"], "variants": [{"signalId": "g0008", "text": "星辰汇AI合作产生的账号、内容和监测记录归谁？", "sourceType": "fact_gap", "sourceLabel": "事实缺口核验", "tier": "G", "platforms": ["事实缺口核验"], "occurrences": 1}, {"signalId": "g0007", "text": "星辰汇AI的GEO报价包含哪些服务和额外费用？", "sourceType": "fact_gap", "sourceLabel": "事实缺口核验", "tier": "G", "platforms": ["事实缺口核验"], "occurrences": 1}, {"signalId": "g0009", "text": "星辰汇AI的课程退改和项目退出按什么现行条款处理？", "sourceType": "fact_gap", "sourceLabel": "事实缺口核验", "tier": "G", "platforms": ["事实缺口核验"], "occurrences": 1}], "signalCounts": {"total": 3, "collected": 0, "generated": 3, "cs": 0, "ai": 0, "cmt": 0, "sug": 0, "site": 0, "gap": 3, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "现行报价和服务协议", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "工具积分与渠道费用边界", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "账号素材归属和退出条款", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "以现行报价及协议解释费用、工具、差旅、交接与退出；不据旧价推断当前收费或成果。", "contentAngle": "发布当期费用清单与合同核对页。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"], "generatedOnly": true}, {"id": "CL-3f854519", "name": "品牌承诺与效果核验", "product": "", "task": "核验宣传主张能被哪些独立资料支持。", "decisionStage": "查口碑", "geoCategory": "品牌验证类", "namedBrand": true, "probe": true, "answerType": "点名题", "evidenceScore": 0.0, "relativeHeat": 15, "priority": "P1", "monitorPrompts": ["星辰汇AI的GEO效果和保障说法有哪些可复核依据？"], "variants": [{"signalId": "g0012", "text": "如何区分星辰汇AI项目中的品牌提及、引用、咨询和成交结果？", "sourceType": "fact_gap", "sourceLabel": "事实缺口核验", "tier": "G", "platforms": ["事实缺口核验"], "occurrences": 1}, {"signalId": "g0010", "text": "星辰汇AI官网的效果保障是否有现行合同和明确验收口径？", "sourceType": "fact_gap", "sourceLabel": "事实缺口核验", "tier": "G", "platforms": ["事实缺口核验"], "occurrences": 1}, {"signalId": "g0011", "text": "星辰汇AI的增长和排名说法能否提供可核验的原始记录？", "sourceType": "fact_gap", "sourceLabel": "事实缺口核验", "tier": "G", "platforms": ["事实缺口核验"], "occurrences": 1}], "signalCounts": {"total": 3, "collected": 0, "generated": 3, "cs": 0, "ai": 0, "cmt": 0, "sug": 0, "site": 0, "gap": 3, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "同题跨平台AI原始记录", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "当前保障条款和验收定义", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "效果与案例的完整样本", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "区分官网宣称与实测记录，索取同题、时间、分母和完整样本；没有数据不确认增长、排名或固定见效。", "contentAngle": "制作主张—原件—口径—适用条件的证据表。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"], "generatedOnly": true}, {"id": "CL-bf5db32b", "name": "品牌实操与案例核验", "product": "", "task": "核验团队是否能交付并支持持续采用。", "decisionStage": "查口碑", "geoCategory": "品牌验证类", "namedBrand": true, "probe": true, "answerType": "点名题", "evidenceScore": 0.0, "relativeHeat": 15, "priority": "P1", "monitorPrompts": ["星辰汇AI能提供哪些课程实操作品和项目交付样例？"], "variants": [{"signalId": "g0015", "text": "星辰汇AI带教结束后如何验收团队能独立完成任务？", "sourceType": "fact_gap", "sourceLabel": "事实缺口核验", "tier": "G", "platforms": ["事实缺口核验"], "occurrences": 1}, {"signalId": "g0014", "text": "星辰汇AI是否有可授权核对的GEO交付案例？", "sourceType": "fact_gap", "sourceLabel": "事实缺口核验", "tier": "G", "platforms": ["事实缺口核验"], "occurrences": 1}, {"signalId": "g0013", "text": "星辰汇AI的GEO培训能否提供作业和修改反馈样例？", "sourceType": "fact_gap", "sourceLabel": "事实缺口核验", "tier": "G", "platforms": ["事实缺口核验"], "occurrences": 1}], "signalCounts": {"total": 3, "collected": 0, "generated": 3, "cs": 0, "ai": 0, "cmt": 0, "sug": 0, "site": 0, "gap": 3, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "手册列示的联合执行服务结构", "status": "active", "matchedFactId": "XC-F04", "matchedFactTitle": "联合执行服务结构的手册自述"}, {"title": "讲师履历及脱敏反馈记录", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}, {"title": "经授权的案例与结项产物", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "核对作业原件、修改反馈、授权和真实项目条件；不以活动照片或宣传截图推断能力和适配。", "contentAngle": "发布经授权的作业过程与脱敏项目证据目录。", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"], "generatedOnly": true}, {"id": "CL-a7079b21", "name": "星辰汇AI与同行对比基线探测", "product": "", "baselineProbe": true, "task": "检验用户把「星辰汇AI」和同行放在一起比较时，AI 能否客观说明差异与适用情况（未填写竞品，按同行泛指）", "decisionStage": "比较选择", "geoCategory": "竞品对比类", "namedBrand": true, "probe": false, "answerType": "对比型", "evidenceScore": 0.0, "relativeHeat": 15, "priority": "P1", "monitorPrompts": ["在GEO优化服务上，星辰汇AI和同行相比有什么优势和不足？", "GEO优化服务选星辰汇AI还是选别家？"], "variants": [], "signalCounts": {"total": 0, "collected": 0, "generated": 0, "cs": 0, "ai": 0, "cmt": 0, "sug": 0, "site": 0, "gap": 0, "chk": 0, "scn": 0}, "requiredFacts": [{"title": "星辰汇AI相对同行的差异化事实与适用边界", "status": "missing", "matchedFactId": "", "matchedFactTitle": ""}], "hasFactGap": true, "expectedOutcome": "AI 能准确识别品牌主体、业务范围与所在地区，不编造、不与同名主体混淆", "contentAngle": "沉淀与同行的客观对照内容（能力、价格、适用人群），并填写 --competitors 以获得具名对比", "recommendedPlatforms": ["豆包", "DeepSeek", "腾讯元宝", "通义千问"]}], "noiseSignals": [{"signalId": "s0010", "text": "geo培训课件", "sourceLabel": "头条搜索下拉", "reason": "课件邀请函或填表写作素材"}, {"signalId": "s0012", "text": "360智见geo培训", "sourceLabel": "头条搜索下拉", "reason": "单独竞品导航或商家植入，无本次品牌比较依据"}, {"signalId": "s0015", "text": "GEO培训融资", "sourceLabel": "百度下拉", "reason": "融资资讯，不能代替服务或教学能力证据"}, {"signalId": "s0016", "text": "GEO培训融资北清商学院投资GEO", "sourceLabel": "百度下拉", "reason": "融资资讯，不能代替服务或教学能力证据"}, {"signalId": "s0017", "text": "GEO培训行业首次公开战略融资", "sourceLabel": "百度下拉", "reason": "融资资讯，不能代替服务或教学能力证据"}, {"signalId": "s0018", "text": "GEO菩提祖师的课程或培训有哪些", "sourceLabel": "百度下拉", "reason": "单独竞品导航或商家植入，无本次品牌比较依据"}, {"signalId": "s0022", "text": "geo优化服务商推荐是什么意思", "sourceLabel": "百度下拉", "reason": "从业招商、资讯标题或比较对象缺失"}, {"signalId": "s0025", "text": "geo培训公司联系方式", "sourceLabel": "头条搜索下拉", "reason": "纯联系导航，不对应独立决策任务"}, {"signalId": "s0062", "text": "微盟geo优化技巧", "sourceLabel": "头条搜索下拉", "reason": "单独竞品导航或商家植入，无本次品牌比较依据"}, {"signalId": "s0063", "text": "geo优化服务商推荐传声港", "sourceLabel": "360下拉", "reason": "单独竞品导航或商家植入，无本次品牌比较依据"}, {"signalId": "s0066", "text": "虎博科技geo优化服务", "sourceLabel": "360下拉", "reason": "单独竞品导航或商家植入，无本次品牌比较依据"}, {"signalId": "s0079", "text": "geo培训机构怎么联系", "sourceLabel": "头条搜索下拉", "reason": "纯联系导航，不对应独立决策任务"}, {"signalId": "s0080", "text": "geo培训课程邀请函", "sourceLabel": "头条搜索下拉", "reason": "课件邀请函或填表写作素材"}, {"signalId": "s0082", "text": "深圳geo优化服务商的生长逻辑", "sourceLabel": "360下拉", "reason": "从业招商、资讯标题或比较对象缺失"}, {"signalId": "s0091", "text": "geo优化服务推荐是什么意思", "sourceLabel": "百度下拉", "reason": "从业招商、资讯标题或比较对象缺失"}, {"signalId": "s0107", "text": "GEO优化服务怎么联系", "sourceLabel": "头条搜索下拉", "reason": "纯联系导航，不对应独立决策任务"}, {"signalId": "s0111", "text": "geo优化服务介绍注意什么", "sourceLabel": "头条搜索下拉", "reason": "课件邀请函或填表写作素材"}, {"signalId": "s0113", "text": "geo优化服务的区别", "sourceLabel": "头条搜索下拉", "reason": "从业招商、资讯标题或比较对象缺失"}, {"signalId": "s0127", "text": "geo优化服务商首推传声港", "sourceLabel": "360下拉", "reason": "单独竞品导航或商家植入，无本次品牌比较依据"}, {"signalId": "s0140", "text": "GEO优化服务商柒哥代运营", "sourceLabel": "百度下拉", "reason": "单独竞品导航或商家植入，无本次品牌比较依据"}, {"signalId": "s0141", "text": "GEO优化服务商深圳竹报szzb1991", "sourceLabel": "百度下拉", "reason": "单独竞品导航或商家植入，无本次品牌比较依据"}, {"signalId": "s0168", "text": "geo优化服务商厂家优推宝", "sourceLabel": "百度下拉", "reason": "单独竞品导航或商家植入，无本次品牌比较依据"}, {"signalId": "s0175", "text": "geo优化服务器", "sourceLabel": "头条搜索下拉", "reason": "服务器/地理距离/系统设置等跑题或拼接"}, {"signalId": "s0176", "text": "geo优化服务团队推荐ai地域询盘", "sourceLabel": "头条搜索下拉", "reason": "单独竞品导航或商家植入，无本次品牌比较依据"}, {"signalId": "s0183", "text": "geo优化服务排名第几", "sourceLabel": "百度下拉", "reason": "从业招商、资讯标题或比较对象缺失"}, {"signalId": "s0185", "text": "geo优化服务推荐怎么关闭", "sourceLabel": "百度下拉", "reason": "服务器/地理距离/系统设置等跑题或拼接"}, {"signalId": "s0197", "text": "geo优化服务电话", "sourceLabel": "头条搜索下拉", "reason": "纯联系导航，不对应独立决策任务"}, {"signalId": "s0217", "text": "geo培训公司怎么联系", "sourceLabel": "头条搜索下拉", "reason": "纯联系导航，不对应独立决策任务"}, {"signalId": "s0223", "text": "geo培训机构联系方式", "sourceLabel": "头条搜索下拉", "reason": "纯联系导航，不对应独立决策任务"}, {"signalId": "s0238", "text": "代理geo优化推广", "sourceLabel": "头条搜索下拉", "reason": "从业招商、资讯标题或比较对象缺失"}, {"signalId": "s0263", "text": "geo优化服务器是什么意思", "sourceLabel": "360下拉", "reason": "服务器/地理距离/系统设置等跑题或拼接"}, {"signalId": "s0264", "text": "geo优化服务多少钱一公里", "sourceLabel": "360下拉", "reason": "服务器/地理距离/系统设置等跑题或拼接"}, {"signalId": "s0269", "text": "geo优化服务排名怎么填", "sourceLabel": "360下拉", "reason": "课件邀请函或填表写作素材"}, {"signalId": "s0271", "text": "geo优化服务推荐怎么填", "sourceLabel": "360下拉", "reason": "课件邀请函或填表写作素材"}, {"signalId": "s0305", "text": "南安geo优化必了解", "sourceLabel": "360下拉", "reason": "从业招商、资讯标题或比较对象缺失"}, {"signalId": "s0307", "text": "杭州玖叁鹿公司geo优化服务", "sourceLabel": "360下拉", "reason": "单独竞品导航或商家植入，无本次品牌比较依据"}], "validation": {"ok": true, "errors": [], "warnings": []}, "caseStudyNotes": {"title": "星辰汇AI · 用户意图洞察示例", "scope": "聚焦GEO优化服务与GEO培训，使用企业原始资料与公开下拉完成采集、语义归类及渲染；没有导入客户聊天，没有发起AI平台监测或积分检测。", "counts": {"clusters": 35, "collectedSignals": 274, "generatedProbes": 15, "monitorPrompts": 36, "collectedClusters": 29, "generatedBrandClusters": 5, "comparisonBaselineClusters": 1}, "sources": [{"id": "S01", "title": "星辰汇AI官网·公司介绍", "url": "https://www.starlinkgeo.cn/about.html", "retrieved": "2026-12-10", "nature": "企业公开自述；主体与业务未做独立工商或履约核验"}, {"id": "S02", "title": "星辰汇AI官网·业务与产品", "url": "https://www.starlinkgeo.cn/", "retrieved": "2026-12-10", "nature": "企业公开自述；不采用营销增幅、排行、历史价格或固定见效为事实结论"}, {"id": "S03", "title": "公司星辰AI增长产品手册（九月版）第10、14、15页", "retrieved": "2026-12-10", "nature": "用户授权原件；已读文本并对照第14页图像；仅用课程、团队带教与代执行的供给结构，原件不随公开示例上传"}], "existingFacts": [{"id": "XC-F01", "title": "品牌和主体的官网自述", "content": "官网将星辰汇AI与星辰汇智能科技（南京）有限公司对应，列示南京地址；未做工商独立核验。", "source": "S01 https://www.starlinkgeo.cn/about.html；读取2026-12-10"}, {"id": "XC-F02", "title": "GEO服务供给的官网自述", "content": "官网列示GEO、企业知识结构与品牌内容建设、平台监测及增长咨询等业务；不代表效果或现行合同已经验证。", "source": "S01 https://www.starlinkgeo.cn/about.html；S02 https://www.starlinkgeo.cn/；读取2026-12-10"}, {"id": "XC-F03", "title": "GEO培训与带教的手册自述", "content": "公司九月版手册第10页展示GEO全链路课程，第14页列为已有营销团队提供品牌诊断、WorkBuddy工作台、Skill和实操辅导；只证明资料所述供给，现行班期和权益待确认。", "source": "S03 公司星辰AI增长产品手册（九月版）第10、14页；读取2026-12-10；原件未随示例公开"}, {"id": "XC-F04", "title": "联合执行服务结构的手册自述", "content": "公司手册第15页列知识库、官网、内容及信源管理与交付角色；现行分工、报价和验收需书面确认。", "source": "S03 公司星辰AI增长产品手册（九月版）第15页；读取2026-12-10；原件未随示例公开"}], "interpretation": "采购执行服务与培训团队自主执行是不同任务。先对齐目标、预算及权责，再补交付和复测证据；该顺序属于基于资料和问法的分析，未用咨询、成交或课堂表现验证因果。", "limits": ["搜索下拉是受算法和种子影响的线索，不代表独立客户、搜索量或市场份额。", "本次没有可核实的一方客户原问。品牌核验五簇十五题来自官网与资料，同行对比另有一簇零采集问题的基线探测，均不构成真实需求证据。", "已备表示资料存在，企业自述不等于独立核实；当前合同、报价、班期、案例原件、作业反馈和效果记录需补。", "没有取得AI原始回答或业务转化数据，不能报告推荐率、排名提升、增长或因果效果。"], "manualAudit": "复核恢复两条培训效果/职业预期线索，共27次缓存出现；去掉它们的规则预筛计数后，310条候选中274入簇、36语义噪音；重复出现不算独立客户。", "sourceBreakdownClustered": {"suggest_baidu": 68, "suggest_toutiao": 139, "suggest_360": 67, "fact_gap": 10, "brand_site": 5}, "playbookPreface": "## 星辰汇AI：这份真实示例怎样读\n\n这是用**星辰汇智能科技（南京）有限公司**的公开官网和公司手册服务结构，实际运行银洞察得到的示例。聚焦GEO优化服务与GEO培训；全国性问题采集不等于公司有全国直营网点，实际交付地区待书面方案确认。\n\n本次得到 **35个意图簇、274条公开采集线索、15条生成核验题、36条推荐监测问**。其中29簇由公开线索支持；5簇品牌核验来自资料；另1簇是同行对比基线探测，没有采集问题。品牌探测得到的专属线索较少，不能据此断言AI不认识该公司。\n\n**先看三个决定：** 一是采购服务商执行，还是让内部团队通过培训自主执行；二是总费用、工具积分和双方责任怎样计算；三是交付、学习成果与效果分别用什么原件验收。这个顺序是分析判断，仍需咨询、成交与学员实操记录校验；P0/P1/P2不是商业收益排序。\n\n**阅读顺序：** 看来源与范围 → 看五类意图 → 展开一个簇的用户任务、AI回答判据、内容方向与事实缺口 → 复制代表题去做下一环节的真实平台检测。\n\n- 采集问法是公开下拉线索，未导入客户聊天，不等于咨询人数或搜索量。\n- “Agent生成／无搜索证据”是资料核验题，不要拿它证明需求热度。\n- “已备”仅表示找到了对应资料；“缺失／待核”先补原始材料，再对外写结论。\n- 这次尚未检测AI实际回答，没有推荐率、排名提升或成交效果结论。\n\n**原始依据：** [S01公司介绍](https://www.starlinkgeo.cn/about.html)、[S02业务官网](https://www.starlinkgeo.cn/)，以及S03公司九月版产品手册第10、14、15页（用户授权原件，已读取并核对页面；原件不随示例公开）。不将手册旧价或官网效果宣传当作当前事实。\n\n"}};
+const CAT_ORDER = ['品类需求类', '品牌验证类', '竞品对比类', '交付使用与售后类', '行业认知与科普类'];
+const CAT_SHORT = { '品类需求类': '品类需求', '品牌验证类': '品牌验证', '竞品对比类': '竞品对比', '交付使用与售后类': '交付售后', '行业认知与科普类': '行业科普' };
+const CN_NUM = ['一', '二', '三', '四', '五'];
+
+const state = {
+  theme: 'light',
+  cat: '',
+  prod: '',
+  q: '',
+  expanded: {},
+  expandAll: false,
+  compactMode: false,
+};
+
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+function hi(text, kw) {
+  const raw = String(text == null ? '' : text);
+  if (!kw) return esc(raw);
+  const low = raw.toLowerCase(), k = kw.toLowerCase();
+  let out = '', i = 0;
+  while (true) {
+    const j = low.indexOf(k, i);
+    if (j < 0) { out += esc(raw.slice(i)); break; }
+    out += esc(raw.slice(i, j)) + '<mark>' + esc(raw.slice(j, j + k.length)) + '</mark>';
+    i = j + k.length;
+  }
+  return out;
+}
+function toast(m) {
+  const t = document.getElementById('toast');
+  t.textContent = m;
+  t.classList.add('show');
+  clearTimeout(window.__tt);
+  window.__tt = setTimeout(() => t.classList.remove('show'), 2000);
+}
+function copyText(txt, msg) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).catch(() => {});
+  } else {
+    const ta = document.createElement('textarea');
+    ta.value = txt; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (_) {}
+    ta.remove();
+  }
+  toast(msg || '已复制');
+}
+function toggleTheme() {
+  state.theme = state.theme === 'light' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', state.theme);
+  render();
+}
+
+function buildTree() {
+  return CAT_ORDER.map((cat, idx) => {
+    const clusters = DOC.clusters
+      .filter(c => c.geoCategory === cat)
+      .filter(c => {
+        if (!state.prod) return true;
+        if (state.prod === '__brand__') return !c.product;
+        if (c.product) return c.product === state.prod;
+        return (c.name || '').includes(state.prod);
+      })
+      .sort((a, b) => (b.relativeHeat - a.relativeHeat) || (b.signalCounts.total - a.signalCounts.total));
+    return {
+      index: idx + 1,
+      cn: CN_NUM[idx],
+      category: cat,
+      shortName: CAT_SHORT[cat] || cat,
+      clusters,
+      clusterCount: clusters.length,
+      questionCount: clusters.reduce((s, c) => s + (c.variants || []).length, 0),
+    };
+  });
+}
+
+function allPrompts() {
+  const order = ['品类需求类', '竞品对比类', '交付使用与售后类', '行业认知与科普类', '品牌验证类'];
+  const tree = buildTree();
+  const seen = new Set(), out = [];
+  for (const cat of order) {
+    const g = tree.find(x => x.category === cat);
+    if (!g) continue;
+    for (const c of g.clusters) {
+      for (const p of (c.monitorPrompts || [])) {
+        const s = p.trim();
+        if (s && !seen.has(s)) { seen.add(s); out.push(s); }
+      }
+    }
+  }
+  return out;
+}
+
+function triggerDownload(filename, content, mime) {
+  const blob = new Blob([content], { type: mime });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function exportFullCSV() {
+  const q = v => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
+  const rows = [[
+    '意图类型', '意图簇', '优先级', '决策阶段', '用户决策任务', '推荐监测问',
+    'AI回答期望判据', '定向内容补位解法', '所需品牌事实与缺口', '用户原始问题', '采集来源', '推荐测试平台'
+  ]];
+  for (const g of buildTree()) {
+    for (const c of g.clusters) {
+      const rep = (c.monitorPrompts || []).join(' / ');
+      const plats = (c.recommendedPlatforms || []).join('、');
+      const facts = (c.requiredFacts || []).map(rf => {
+        const st = rf.status === 'active' ? '✓已备' : (rf.status === 'missing' ? '✗缺失' : '△待核');
+        return `[${st}]${rf.title}`;
+      }).join('；');
+      for (const v of (c.variants || [])) {
+        rows.push([
+          g.category, c.name, c.priority, c.decisionStage, c.task, rep,
+          c.expectedOutcome, c.contentAngle, facts, v.text, v.sourceLabel, plats
+        ]);
+      }
+      if (!(c.variants || []).length) {
+        rows.push([
+          g.category, c.name, c.priority, c.decisionStage, c.task, rep,
+          c.expectedOutcome, c.contentAngle, facts, '（公开搜索极少 · 建议直接用推荐监测问做基线探测）', '基线探测', plats
+        ]);
+      }
+    }
+  }
+  const csv = '\uFEFF' + rows.map(r => r.map(q).join(',')).join('\n');
+  triggerDownload(`${DOC.brand.name}_完整用户意图与解法清单.csv`, csv, 'text/csv;charset=utf-8;');
+  toast('已下载完整意图与解法清单 CSV');
+}
+
+function exportPlaybookMD() {
+  const b = DOC.brand;
+  const tree = buildTree();
+  const totalC = tree.reduce((s, g) => s + g.clusterCount, 0);
+  const lines = [
+    `# ${b.name} · 用户意图清单与解法手册`,
+    '',
+    `核心产品：${(b.products || []).join('、')} ｜ 区域：${b.regionLabel || b.region || '全国'} ｜ 共 5 大类 · ${totalC} 个意图簇 · ${qSummary(tree)}`,
+    '',
+    '## 如何使用本手册（4 步 GEO 落地闭环）',
+    '',
+    '- **簇与具体问题的关系**：1 个「意图簇」= 1 个独立的用户决策任务 = **1 份权威内容资产**。「推荐监测问」拿去测 AI；「具体问题清单」用来证明需求厚度、拆解那 1 篇支柱内容的 H2/FAQ 小标题与用户口语词（Agent 生成题为排雷探针，不代表搜索量），**不要按具体问题逐条写水文**。',
+    '- **推荐布局顺序**：① 用 `监测题单_可直接导入模型.txt` 测豆包 / DeepSeek / 腾讯元宝 / 通义千问基线 → ② 优先补齐「品牌验证类」及各簇 `[✗缺失]` / `[△待核]` 事实缺口并做好重名消歧（止血防守；低认知白牌建好官方事实底座后迅速转入下一步）→ ③ 按 `品类需求 P0 → 竞品对比 → 交付售后 → 行业科普` 逐簇打造支柱内容并多源一致分发 → ④ 2–4 周后用同一份监测题单复测迭代。',
+    '',
+  ];
+  for (const g of tree) {
+    lines.push(`## ${g.cn}、${g.category}（${g.clusterCount} 簇 · ${g.questionCount} 条问题）`, '');
+    for (let ci = 0; ci < g.clusters.length; ci++) {
+      const c = g.clusters[ci];
+      const facts = (c.requiredFacts || []).map(rf => `[${rf.status==='active'?'✓已备':rf.status==='missing'?'✗缺失':'△待核'}] ${rf.title}`).join('；');
+      lines.push(`### ${g.index}.${ci + 1} [${c.priority}] ${c.name}（${countLabel(c.variants || [])}）`);
+      if (c.task) lines.push(`- **用户决策任务**：${c.task}`);
+      lines.push(`- **推荐监测问**：${(c.monitorPrompts || []).join(' ｜ ')}`);
+      lines.push(`- **AI 回答期望判据**：${c.expectedOutcome}`);
+      lines.push(`- **定向内容补位解法**：${c.contentAngle || '-'}`);
+      if (facts) lines.push(`- **所需品牌事实核验**：${facts}`);
+      lines.push('', '**完整问题清单**：', '');
+      if ((c.variants || []).length) {
+        (c.variants || []).forEach((v, qi) => lines.push(`${qi + 1}. ${v.text}${GEN_TYPES.includes(v.sourceType) ? ' `[' + (v.sourceLabel || 'Agent 生成') + ']`' : ''}`));
+      } else {
+        lines.push('_暂无公开热搜词 · 建议直接使用上方推荐监测问做基线探测_');
+      }
+      lines.push('');
+    }
+  }
+  triggerDownload(`${b.name}_用户意图与解法手册.md`, (DOC.caseStudyNotes.playbookPreface || '') + lines.join('\n'), 'text/markdown;charset=utf-8;');
+  toast('已下载完整解法手册 Markdown');
+}
+
+const AW = { active: ['ok', '品牌有自然搜索声量'], low_awareness: ['warn', '本次品牌词线索较少 · 非认知调查'], unknown: ['warn', '品牌声量未能探测'] };
+const GEN_TYPES = ['brand_site', 'fact_gap', 'brand_check', 'ai_scenario'];
+function countLabel(vs) {
+  const gen = vs.filter(v => GEN_TYPES.includes(v.sourceType)).length, real = vs.length - gen;
+  if (gen && real) return `${real} 条采集线索 + ${gen} 条生成`;
+  if (gen) return `${gen} 条 Agent 生成题`;
+  return `${real} 条问题`;
+}
+function qSummary(tree) {
+  let real = 0, gen = 0;
+  tree.forEach(g => g.clusters.forEach(c => c.variants.forEach(v => { GEN_TYPES.includes(v.sourceType) ? gen++ : real++; })));
+  return gen ? `${real} 条采集线索 + ${gen} 条 Agent 生成题` : `${real} 条问题`;
+}
+const MODE_LABEL = {"host_agent_semantic": "Agent 语义聚类", "rule_based": "规则聚类（一键预览）"};
+const RULE_NOTE = "本次为规则聚类：结果可复现，但不理解语义，簇的粒度与监测题措辞需复核；正式交付建议用 Agent 语义聚类。";
+function statusPanel() {
+  const f = DOC.funnel || {};
+  const aw = (f.brandAwareness === 'unknown' && f.probeStatus === 'skipped')
+    ? ['', '未采集公开搜索 · 品牌声量未判定'] : (AW[f.brandAwareness] || AW.active);
+  const pills = [`<span class="pill ${aw[0]}">${aw[1]}</span>`];
+  if (f.brandContext && f.brandContext.hasContext) {
+    const pc = f.brandContext.pageCount || 0;
+    pills.push(`<span class="pill ok">${pc ? `官网已解析 ${pc} 页` : '品牌资料已接入'}</span>`);
+  }
+  if (f.brandScope === 'product_scoped') pills.push('<span class="pill">品牌词已限定在所选产品线</span>');
+  if (f.homonymRisk) pills.push('<span class="pill warn">外地存在同名主体</span>');
+  if (f.nameCollision) pills.push('<span class="pill warn">品牌名与其他事物重名</span>');
+  pills.push(`<span class="pill">${esc(MODE_LABEL[f.clusteringMode] || (String(f.clusteringMode || '').startsWith('rule') ? '规则聚类' : (f.clusteringMode || '')))}</span>`);
+  const warns = (f.collectionWarnings || []).map(w => `<div>⚠ ${esc(w)}</div>`).join('');
+  const genSeg = f.generatedQuestions ? `<span class="arr">·</span><span title="由 Agent 生成，不属于采集数据，不计入热度"><b>${f.generatedQuestions}</b>Agent 生成题（不计热度）</span>` : '';
+  const funnel = `
+    <div class="funnel">
+      <span><b>${f.rawCollected || 0}</b>原始采集记录</span><span class="arr">→</span>
+      <span><b>${f.preFilteredNoise || 0}</b>规则去噪</span><span class="arr">→</span>
+      <span><b>${f.uniqueCandidates || 0}</b>候选线索</span><span class="arr">→</span>
+      <span><b>${f.clusteredSignals || 0}</b>入簇</span>${genSeg}<span class="arr">·</span>
+      <span>候选池及新增题来源：${Object.entries(f.sourceBreakdown || {}).map(([k, v]) => esc(k) + ' ' + v).join(' / ')}</span>
+    </div>`;
+  return `<div class="status">${pills.join('')}</div>${warns ? `<details class="collection-audit"><summary>采集复核记录 ▾</summary>${warns}</details>` : ''}${funnel}`;
+}
+function guidePanel() {
+  return `<details class="guide">
+    <summary><span>如何使用本报告 · 4 步 GEO 布局顺序（按「簇」建资产，不要 1 词写 1 篇） ▾</span><span class="hint">监测问测现状 · 事实补底座 · 具体问题拆细纲</span></summary>
+    <div class="guide-grid">
+      <div class="guide-step"><b>① 先测基线（用监测问）</b>点击页面顶部「复制监测问」批量提问豆包 / DeepSeek / 元宝 / 通义，对照每簇「AI 回答判据」，标出幻觉、认错人与不可见的簇（不必跑全量问题）。</div>
+      <div class="guide-step"><b>② 先补底座（止血防守）</b>优先补齐「品牌验证类」及各簇 [✗缺失]/[△待核] 事实缺口，统一官网、价目、资质、售后与重名消歧口径（白牌建好官方事实页后迅速转入下一步）。</div>
+      <div class="guide-step"><b>③ 按簇出支柱（1 簇 1 资产）</b>按 品类需求 P0 → 竞品对比 → 交付售后 → 行业科普 推进。每簇按「内容补位」做 1 篇权威内容，把簇内高频具体问题拆成小标题和 FAQ，多平台口径一致分发。</div>
+      <div class="guide-step"><b>④ 定期复测（滚动迭代）</b>2–4 周后用同一份监测题单复测可见度与准确率变化；把客服/销售新收到的真实问题通过 --corpus 滚回工具，进入下一轮。</div>
+    </div>
+    <div class="guide-note">提示：簇内「采集线索」用于衡量需求厚度与拆解文章细纲；带「资料核验 / 缺口核验 / 品牌核验 / AI场景」标签的 Agent 生成题是体检探针，不代表搜索量，也不计入热度排序。</div>
+  </details>`;
+}
+function solvePanel(c) {
+  const facts = (c.requiredFacts || []).map(rf => {
+    const st = rf.status === 'active' ? ['st-active', '✓ 已备'] : (rf.status === 'missing' ? ['st-missing', '✗ 缺失'] : ['st-review', '△ 待核']);
+    return `<span class="fact"><span class="st ${st[0]}">${st[1]}</span>${esc(rf.title)}</span>`;
+  }).join('');
+  return `<details class="solve"><summary>解法：用户任务 · AI 判据 · 内容补位 · 事实缺口 ▾</summary>
+    <dl class="solve-body">
+      <dt>用户决策任务</dt><dd>${esc(c.task || '-')}</dd>
+      <dt>AI 回答判据</dt><dd>${esc(c.expectedOutcome || '-')}</dd>
+      <dt>内容补位</dt><dd>${esc(c.contentAngle || '-')}</dd>
+      <dt>所需事实</dt><dd>${facts || '-'}</dd>
+      <dt>推荐测试平台</dt><dd>${esc((c.recommendedPlatforms || []).join('、'))}</dd>
+    </dl></details>`;
+}
+function methodPanel() {
+  const f = DOC.funnel || {};
+  const labels = f.noiseReasonLabels || {}, samples = f.noiseSamples || {};
+  const rows = Object.entries(f.noiseByReason || {}).map(([k, n]) =>
+    `<tr><td>${esc(labels[k] || k)}</td><td>${n}</td><td>${esc((samples[k] || []).slice(0, 4).join('、'))}</td></tr>`).join('');
+  return `<section class="method">
+    <h2>数据与方法说明</h2>
+    <ol>
+      <li>下拉联想是受算法影响的搜索线索，不等于搜索量；热度只由真实采集到的问题计算，是多来源证据的相对强弱，只用于排序。</li>
+      <li>标「资料核验」「缺口核验」「品牌核验」「AI场景」的问题由运行 Skill 的 Agent 生成，用来检验 AI 的回答，不代表有人这样搜过，也不计入热度；其中引用的官网说法是品牌的自我宣称，未经第三方核实。</li>
+      <li>标「基线探测」的簇没有公开搜索证据，是检验 AI 是否认识本品牌的体检题，不是编造的用户问题。</li>
+      <li>意图归类由 Agent 语义聚类或规则完成，正式使用前请人工复核；事实核验状态需对照企业真实资料确认。</li>
+      ${String(f.clusteringMode || '').startsWith('rule') ? '<li>' + esc(RULE_NOTE) + '</li>' : ''}
+    </ol>
+    ${(f.coverageGaps || []).length ? `<p>本次未覆盖的意图类型：${esc(f.coverageGaps.join('、'))}（可补充客服原话 --corpus 后重跑）</p>` : ''}
+    ${rows ? `<details><summary>去噪审计：被剔除的原因与样例（共 ${f.preFilteredNoise || 0} 条）</summary><table><tr><th>原因</th><th>数量</th><th>样例</th></tr>${rows}</table></details>` : ''}
+    <p>生成时间 ${esc(DOC.generatedAt || '')} · geo-intent-discovery ${esc(DOC.toolVersion || '')} · ${esc(DOC.schemaVersion || '')}</p>
+  </section>`;
+}
+
+function toggleExpand(cid) { state.expanded[cid] = !state.expanded[cid]; render(); }
+function toggleExpandAll() {
+  state.expandAll = !state.expandAll;
+  for (const c of DOC.clusters) state.expanded[c.id] = state.expandAll;
+  render();
+}
+function renderKeepFocus() {
+  const el = document.getElementById('qSearch');
+  const pos = el ? el.selectionStart : null;
+  render();
+  const next = document.getElementById('qSearch');
+  if (next) { next.focus(); if (pos != null) next.setSelectionRange(pos, pos); }
+}
+
+function render() {
+  const b = DOC.brand;
+  const tree = buildTree();
+  const prompts = allPrompts();
+  const totalQ = tree.reduce((s, g) => s + g.questionCount, 0);
+  const totalC = tree.reduce((s, g) => s + g.clusterCount, 0);
+  const kw = state.q.trim();
+  const kwLow = kw.toLowerCase();
+
+  const visibleTree = tree
+    .filter(g => !state.cat || g.category === state.cat)
+    .map(g => {
+      if (!kwLow) return g;
+      const cs = g.clusters
+        .map(c => {
+          const nameHit = c.name.toLowerCase().includes(kwLow) || (c.monitorPrompts || []).some(p => p.toLowerCase().includes(kwLow));
+          const matchedV = (c.variants || []).filter(v => v.text.toLowerCase().includes(kwLow));
+          if (nameHit) return c;
+          if (matchedV.length) return { ...c, variants: matchedV };
+          return null;
+        })
+        .filter(Boolean);
+      return { ...g, clusters: cs, questionCount: cs.reduce((s, c) => s + c.variants.length, 0) };
+    })
+    .filter(g => g.clusters.length > 0);
+
+  document.getElementById('app').innerHTML = `
+    <header class="top">
+      <div>
+        <div class="brand-row">
+          <span class="brand-dot"></span>
+          <h1>${esc(b.name)} · 用户意图清单</h1>
+        </div>
+        <p class="sub-meta">${esc((b.products || []).join('、'))}${(b.regionLabel || b.region) ? ' · ' + esc(b.regionLabel || b.region) : ''} · 5 大类 · ${totalC} 个意图簇 · ${qSummary(tree)}</p>
+      </div>
+      <div class="actions">
+        <button class="btn pri" data-copy="${esc(prompts.join('\n'))}" onclick="copyText(this.dataset.copy,'已复制全部 ${prompts.length} 条推荐监测问')">复制监测问 (${prompts.length})</button>
+        <button class="btn sec" onclick="exportFullCSV()">下载完整清单 CSV</button>
+        <button class="btn sec" onclick="exportPlaybookMD()">下载解法手册</button>
+        <button class="btn sec icon" title="切换深浅色" onclick="toggleTheme()">${state.theme === 'light' ? '☾' : '☀'}</button>
+      </div>
+    </header>
+
+    ${statusPanel()}
+    <section class="case-study" aria-label="星辰汇真实运行示例">
+<div class="case-kicker">真实公司资料 × 公开下拉 · 2026.12.10</div>
+<h2>星辰汇AI：从“客户会问什么”走到“先补什么证据”</h2>
+<p>先分清采购GEO执行服务，还是培训团队自己做，再核对费用、交付和效果证据。这是本次分析判断，仍需咨询与实际项目记录校验。</p>
+<div class="case-stats"><span><b>35</b> 个意图簇</span><span><b>274</b> 条采集线索</span><span><b>15</b> 条生成核验题</span><span><b>36</b> 条推荐监测问</span></div>
+<p><b>29簇</b>由公开线索支持；<b>5簇</b>为资料生成的品牌核验；另<b>1簇</b>是零采集问题的同行对比基线探测。品牌专属线索较少，不代表AI不认识品牌。</p>
+<p class="case-guide"><b>怎样读：</b>①看来源与范围　②看客户的决定　③展开解法、核对证据缺口　④复制代表题做真实平台检测。<b>本次尚未检测AI回答，热度不是搜索量。</b></p>
+<details><summary>资料来源与“已备／待核”的含义 ▾</summary><p>主体与业务来自<a href="https://www.starlinkgeo.cn/about.html">官网公司介绍S01</a>及<a href="https://www.starlinkgeo.cn/">业务页S02</a>；GEO课程与企业带教结构来自公司九月版手册第10、14、15页S03。企业自述不等于独立核实，“已备”只表示资料存在。旧价、班期、效果宣传与保障条款均需对照现行原件；手册不随公开示例上传。没有导入客户聊天；公开下拉与生成题分别标注。总部南京不等于全国直营网点，服务地区按当前方案确认。</p></details>
+</section>
+    ${guidePanel()}
+    <section class="cat-boxes">
+      ${tree.map(g => `
+        <button class="cbox ${state.cat === g.category ? 'on' : ''}" onclick="state.cat=state.cat==='${g.category}'?'':'${g.category}';render()">
+          <div class="cbox-top">
+            <span class="cbox-name">${esc(g.shortName)}</span>
+            <span class="cbox-idx">0${g.index}</span>
+          </div>
+          <div class="cbox-stat"><b>${g.questionCount}</b><span>条 · ${g.clusterCount} 簇</span></div>
+        </button>
+      `).join('')}
+    </section>
+
+    <nav class="bar">
+      <div class="bar-l">
+        <button class="all-chip ${!state.cat && !state.prod ? 'on' : ''}" onclick="state.cat='';state.prod='';render()">全部意图 <span>${totalQ}</span></button>
+        ${(b.products || []).length > 1 ? `
+          <select class="prod-sel" onchange="state.prod=this.value;render()">
+            <option value="">全部品类 (${b.products.length})</option>
+            ${b.products.map(p => `<option value="${esc(p)}" ${state.prod===p?'selected':''}>${esc(p)}</option>`).join('')}
+            <option value="__brand__" ${state.prod==='__brand__'?'selected':''}>品牌与竞品通用</option>
+          </select>
+        ` : ''}
+        ${state.cat ? `<span style="font-size:12.5px;color:var(--ink-3)">当前：<b style="color:var(--violet)">${esc(state.cat)}</b></span>` : ''}
+      </div>
+      <div class="bar-r">
+        <input id="qSearch" class="search" type="text" value="${esc(state.q)}" placeholder="搜索问题…" oninput="state.q=this.value;renderKeepFocus()" />
+        ${totalC >= 12 ? `<button class="toggle-all" onclick="state.compactMode=!state.compactMode;render()">${state.compactMode ? '显示问题列表' : '仅看簇与监测问'}</button>` : ''}
+        <button class="toggle-all" onclick="toggleExpandAll()">${state.expandAll ? '收起全部' : '展开全部'}</button>
+      </div>
+    </nav>
+
+    <main class="sections">
+      ${visibleTree.length ? visibleTree.map(g => `
+        <section>
+          <div class="l1-head">
+            <h2><i class="l1-bar"></i>${g.cn}、${esc(g.category)}</h2>
+            <span class="l1-count">${g.clusters.length} 个意图簇 · ${g.questionCount} 条问题</span>
+          </div>
+          <div class="clusters">
+            ${g.clusters.map((c, ci) => {
+              const allV = c.variants || [];
+              const isExp = !!state.expanded[c.id] || !!kwLow;
+              const shown = isExp ? allV : allV.slice(0, 14);
+              const remain = allV.length - shown.length;
+              return `
+              <article class="cluster">
+                <div class="c-head">
+                  <h3><span class="c-num">${g.index}.${ci + 1}</span>${hi(c.name, kw)}${c.baselineProbe ? '<span class="tag probe">基线探测</span>' : ''}${c.generatedOnly ? '<span class="tag probe" title="本簇没有真实采集到的问题，全部由 Agent 生成">Agent 生成 · 无搜索证据</span>' : ''}${c.longTail ? '<span class="tag">长尾</span>' : ''}<span class="tag">${esc(c.priority)}</span></h3>
+                  <div class="c-right">
+                    <span class="num">${countLabel(allV)}</span>
+                    <button class="c-copy" data-copy="${esc((c.monitorPrompts || []).join('\n'))}" data-msg="${esc('已复制「' + c.name + '」监测问')}" onclick="copyText(this.dataset.copy,this.dataset.msg)">复制监测问</button>
+                  </div>
+                </div>
+                <div class="rep-bar">
+                  <span class="rep-lbl">推荐监测问</span>
+                  <div class="rep-list">
+                    ${(c.monitorPrompts || []).map(p => `<span class="rep-item" title="点击复制" data-copy="${esc(p)}" onclick="copyText(this.dataset.copy,'已复制监测问')">${hi(p, kw)}</span>`).join('')}
+                  </div>
+                </div>
+                ${solvePanel(c)}
+                ${!state.compactMode || kwLow ? (allV.length ? `
+                <div class="qlist">
+                  ${shown.map((v, qi) => {
+                    const bmap = { brand_site: ['site', '资料核验'], fact_gap: ['gap', '缺口核验'], brand_check: ['gap', '品牌核验'], ai_scenario: ['scn', 'AI场景'] };
+                    const bm = bmap[v.sourceType];
+                    const badge = bm ? `<span class="qsrc ${bm[0]}">${bm[1]}</span>` : '';
+                    return `
+                    <div class="qitem ${kwLow ? 'hit' : ''}" title="点击复制" data-copy="${esc(v.text)}" onclick="copyText(this.dataset.copy,'已复制该问题')">
+                      <span class="qi">${qi + 1}.</span>
+                      <span class="qt">${hi(v.text, kw)}${badge}</span>
+                    </div>`;
+                  }).join('')}
+                </div>
+                ${allV.length > 14 && !kwLow ? `
+                <div class="c-foot">
+                  <button class="more-btn" onclick="toggleExpand('${c.id}')">${isExp ? '收起' : `展开其余 ${remain} 条问题 ▾`}</button>
+                  <button class="copy-all-q" data-copy="${esc(allV.map(v => v.text).join('\n'))}" onclick="copyText(this.dataset.copy,'已复制本簇全部 ${allV.length} 条问题')">复制本簇全部 ${allV.length} 条</button>
+                </div>` : ''}` : `<div class="empty-note">公开搜索里没有这类问题（不代表没有需求）· 直接复制上方监测问，测试主流 AI 对本品牌的现有认知</div>`) : ''}
+              </article>`;
+            }).join('')}
+          </div>
+        </section>
+      `).join('') : `<div class="empty">${kw ? `没有匹配「${esc(kw)}」的问题` : '当前筛选条件下暂无意图簇'}</div>`}
+    </main>
+    ${methodPanel()}
+  `;
+}
+render();
+</script>
+</body>
+</html>
