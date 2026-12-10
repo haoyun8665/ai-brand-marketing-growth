@@ -1,4 +1,4 @@
-# AI营销深域评估专家
+# AI营销声誉评估专家
 
 **从 AI 的真实回答里，找出哪些内容被反复引用，哪些问题还缺证据。**
 
@@ -22,7 +22,7 @@ AI品牌营销增长系列第 **04** 个专家。面向企业负责人、品牌�
 在 WorkBuddy 中发送：
 
 ```text
-帮我安装「AI营销深域评估专家」。
+帮我安装「AI营销声誉评估专家」。
 https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-deep-evaluation-expert
 
 请阅读技能页说明，按当前 WorkBuddy 环境安装完整技能包并运行随包自检。若无法安装或检查，请说明具体原因。已有旧版阶段监测 Skill 时，先识别两个版本并保留备份，再按我指定的版本启用。
@@ -35,7 +35,7 @@ https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-mark
 准备品牌、阶段与截止日、原题清单、豆包原答和逐条引用、指定发布台账。若原题与回答已在同一个导出文件里，可直接提供原文件。已有同题前测或前期原答与引用明细时一并给出，便于续算。
 
 ```text
-使用 AI营销深域评估专家。
+使用 AI营销声誉评估专家。
 品牌：【品牌名称】
 阶段与截止日：【第二阶段，截至 YYYY-MM-DD】
 原题与监测导出：【文件或路径】
@@ -50,14 +50,14 @@ https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-mark
 
 ## Skill 示例
 
-[![AI营销深域评估专家整篇报告缩略图](https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/examples/deep-evaluation-example/full-report-thumbnail.png)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/deep-evaluation-example/index.html)
+[![AI营销声誉评估专家整篇报告缩略图](https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/examples/deep-evaluation-example/full-report-thumbnail.png)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/deep-evaluation-example/index.html)
 
 点击缩略图下载完整 HTML，或到 [示例目录](../../examples/deep-evaluation-example/) 下载带 CSV 的完整报告包。示例使用虚构品牌及合成记录，展示从两期原答、作品台账到累计报告的过程。
 
 <details>
 <summary>手动安装、升级与自检</summary>
 
-下载 [完整技能包 v1.0.0](../../dist/ai-marketing-deep-evaluation-expert-v1.0.0.zip)，将解压后的 `ai-marketing-deep-evaluation-expert` 完整目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。其他工具按当前环境安装并重新加载。运行脚本需要 Python 3.9+，原始 Excel 和其他导出由宿主读取。[SHA256SUMS](../../dist/SHA256SUMS) 可用于校验下载包。
+下载 [完整技能包 v1.0.1](../../dist/ai-marketing-deep-evaluation-expert-v1.0.1.zip)，将解压后的 `ai-marketing-deep-evaluation-expert` 完整目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`。其他工具按当前环境安装并重新加载。运行脚本需要 Python 3.9+，原始 Excel 和其他导出由宿主读取。[SHA256SUMS](../../dist/SHA256SUMS) 可用于校验下载包。
 
 在技能目录运行：
 

@@ -1,6 +1,6 @@
 # Skill 示例
 
-**AI营销深域评估专家 · 远汀协作阶段累计监测**
+**AI营销声誉评估专家 · 远汀协作阶段累计监测**
 
 [![整篇报告缩略图，三列从左至右连续阅读](full-report-thumbnail.png)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/deep-evaluation-example/index.html)
 
