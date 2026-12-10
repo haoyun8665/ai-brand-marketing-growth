@@ -14,6 +14,8 @@
 
 点击系列名称可查看对应 Skill、完整安装包和使用示例。使用本系列配置或安装包，技能列表以系列名称识别，每项保留中文用途说明。 [WorkBuddy 安装与升级](guides/workbuddy-installation.md)
 
+首次了解品牌在AI里的现状，用第04项；内容发布后，有指定台账和后续采样，再用第06项。第07项官网建设也可独立开展。
+
 ## 七个 Skill 怎么串起来
 
 **场景卡 → 监测题单 → AI 原答和引用 → 初监报告 → 官方内容 → 阶段复测 → 官网与结构化资料**
@@ -48,7 +50,7 @@
 
 ![AI营销声誉评估专家使用流程](skills/ai-marketing-reputation-evaluation-expert/assets/guide-workflow.png)
 
-从首次监测原题、原答与逐次引用出发，核对品牌自然可见度、前三推荐、点名背调和竞品信源，交付蓝色初监报告与六项后续工作。
+从首次监测原题、原答与逐次引用出发，核对品牌自然可见度、前三推荐、点名背调和竞品信源，交付蓝色初监报告与六项后续工作。[查看星辰汇真实初监与三张截图解读](examples/reputation-evaluation-example/)
 
 ### 05 · AI营销内容策划专家
 
@@ -74,9 +76,10 @@
 
 - [AI营销价值场景专家：查看整篇缩略图与完整报告](examples/skill-example/)
 - [AI营销意图洞察专家：星辰汇实际报告、截图与逐图解读](examples/starlink-intent-discovery/)
-- [AI营销声誉评估专家：查看蓝色初监报告缩略图和完整示例](examples/reputation-evaluation-example/)
+- [AI营销声誉评估专家：星辰汇真实初监、完整报告与三图解读](examples/reputation-evaluation-example/)
 - [AI营销内容策划专家：同题五种选型、整篇缩略图与 Markdown 稿件](examples/content-planning-example/)
-- [AI营销阶段监测专家：查看深蓝蓝紫动态科技风累计报告缩略图和完整示例](examples/stage-monitor-example/)
+- [AI营销阶段监测专家：动态科技风累计报告的合成教学示例](examples/stage-monitor-example/)
+- [AI营销官网架构专家：虚构品牌官网样站与结构化资料](examples/website-architecture-example/)
 
 ## 03 · AI营销平台监测专家
 

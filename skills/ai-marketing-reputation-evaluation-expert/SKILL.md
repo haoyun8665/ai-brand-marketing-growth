@@ -2,7 +2,7 @@
 name: ai-marketing-reputation-evaluation-expert
 description: AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。
 metadata:
-  version: "2.0.3"
+  version: "2.0.4"
   display-name: 04Brand Assessment
 ---
 
