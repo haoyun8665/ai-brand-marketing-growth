@@ -65,6 +65,10 @@
 
 ## Skill 示例
 
+[![阶段监测报告预览，展示累计成果和阶段趋势](../../examples/stage-monitor-example/report-preview-anonymized.png)](../../examples/stage-monitor-example/report-preview-anonymized.png)
+
+截图已遮挡品牌名称和标识，点击可查看大图。
+
 [下载完整 HTML](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/stage-monitor-example/index.html) · [下载 HTML 和 CSV 底稿](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/examples/stage-monitor-example/report-package.zip) · [查看示例数据及复现说明](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/stage-monitor-example)
 
 示例使用“星辰汇智能科技”的名称，问答、引用和数字均为合成记录，展示从两期原答和作品台账到累计报告的过程。
