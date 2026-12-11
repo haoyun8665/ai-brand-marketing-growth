@@ -1,0 +1,38 @@
+[
+  {
+    "file": "assets/hero-photo.jpg",
+    "source_page": "https://unsplash.com/photos/a-bouquet-of-flowers-on-a-white-background-pqV23kQAHbI",
+    "original_image_url": "https://images.unsplash.com/photo-1719477498569-2d6e69cad50b?auto=format&fit=crop&fm=jpg&q=85&w=1600",
+    "collected_on": "2026-12-11",
+    "author": "Natalie Kinnear",
+    "type": "licensed-photography",
+    "usage": "虚构花店的选花风格示意，非真实供货",
+    "license_url": "https://unsplash.com/license",
+    "width": 1600,
+    "height": 1067
+  },
+  {
+    "file": "assets/orange-photo.jpg",
+    "source_page": "https://unsplash.com/photos/a-vibrant-bouquet-of-assorted-colorful-flowers-vAu6rRynBDY",
+    "original_image_url": "https://images.unsplash.com/photo-1777626040849-48bb520e0106?auto=format&fit=crop&fm=jpg&q=85&w=1200",
+    "collected_on": "2026-12-11",
+    "author": "Evelien Van Den Brink",
+    "type": "licensed-photography",
+    "usage": "虚构花店的选花风格示意，非真实供货",
+    "license_url": "https://unsplash.com/license",
+    "width": 1200,
+    "height": 900
+  },
+  {
+    "file": "assets/pink-photo.jpg",
+    "source_page": "https://unsplash.com/photos/a-vibrant-bouquet-of-assorted-colorful-flowers-JM6xXCtSsSY",
+    "original_image_url": "https://images.unsplash.com/photo-1777693771468-a9cb3a862561?auto=format&fit=crop&fm=jpg&q=85&w=1200",
+    "collected_on": "2026-12-11",
+    "author": "Evelien Van Den Brink",
+    "type": "licensed-photography",
+    "usage": "虚构花店的选花风格示意，非真实供货",
+    "license_url": "https://unsplash.com/license",
+    "width": 1200,
+    "height": 1600
+  }
+]

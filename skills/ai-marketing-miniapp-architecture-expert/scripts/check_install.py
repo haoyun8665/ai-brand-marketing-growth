@@ -13,7 +13,7 @@ def main():
     assert re.search(r"^name: "+EXPECTED+r"\s*$",front[1],re.M), "Unexpected skill id"
     version=(ROOT/"VERSION").read_text().strip()
     assert 'version: "'+version+'"' in front[1], "Version mismatch"
-    required=["README.md","agents/openai.yaml","agents/workbuddy.json","references/visual-direction.md","references/interaction-content.md","references/delivery-wechat.md","assets/guide-workflow.png","scripts/build_offline.py","scripts/audit_demo.py","scripts/test_helpers.py"]
+    required=["README.md","agents/openai.yaml","agents/workbuddy.json","references/visual-direction.md","references/asset-sourcing.md","references/interaction-content.md","references/delivery-wechat.md","assets/guide-workflow.png","scripts/build_offline.py","scripts/audit_demo.py","scripts/test_helpers.py"]
     assert not [p for p in required if not (ROOT/p).is_file()], "Incomplete package"
     for p in ROOT.rglob("*.md"):
         for target in re.findall(r"\]\(([^)]+)\)",p.read_text()):
