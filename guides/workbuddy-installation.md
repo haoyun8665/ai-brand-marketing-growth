@@ -11,7 +11,7 @@
 | AI营销内容策划专家 | [05Brand Create](../skills/official-geo-article/) | 把一个客户问题写成供审核的官方号 GEO 稿件。 |
 | AI营销阶段监测专家 | [06Brand Tracker](../skills/ai-marketing-stage-monitor-expert/) | 将分期豆包原答和发布台账核对，定位被引用的作品。 |
 | AI营销官网架构专家 | [07Brand Website](../skills/ai-marketing-website-architecture-expert/) | 把品牌资料做成可预览、可部署的官网文件和 AI 可读资料。 |
-| AI营销小程序架构专讲 | [08Brand Miniapp](../skills/ai-marketing-miniapp-architecture-expert/) | 把品牌资料与视觉参考做成有辨识度、可点击的小程序 Demo；按需交付微信原生工程。 |
+| AI营销小程序架构专家 | [08Brand Miniapp](../skills/ai-marketing-miniapp-architecture-expert/) | 把品牌资料与视觉参考做成有辨识度、可点击的小程序 Demo；按需交付微信原生工程。 |
 
 ## 第一次安装
 

@@ -1,12 +1,12 @@
 ---
 name: ai-marketing-miniapp-architecture-expert
-description: AI营销小程序架构专讲：把品牌资料做成有辨识度、可交互的小程序 Demo，按需交付微信原生工程。
+description: AI营销小程序架构专家：把品牌资料做成有辨识度、可交互的小程序 Demo，按需交付微信原生工程。
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   display-name: 08Brand Miniapp
 ---
 
-# AI营销小程序架构专讲
+# AI营销小程序架构专家
 
 把品牌的气质、具体内容和用户要办的事，做成可体验的手机端产品。**审美是核心交付要求，素材和元素的选择、编排与交互同样属于设计。** 不把某一客户的配色、首页或四宫格沉淀成跨行业模板。
 

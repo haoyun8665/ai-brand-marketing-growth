@@ -1,27 +1,27 @@
-# AI营销小程序架构专讲
+# AI营销小程序架构专家
 
 **Skill · 08Brand Miniapp**
 
-AI营销小程序架构专讲：把品牌资料做成有辨识度、可交互的小程序 Demo，按需交付微信原生工程。
+AI营销小程序架构专家：把品牌资料做成有辨识度、可交互的小程序 Demo，按需交付微信原生工程。
 
 ## 安装到 WorkBuddy
 
-1. [下载 Skill ZIP · v1.0.0](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-miniapp-architecture-expert-v1.0.0.zip)
+1. [下载 Skill ZIP · v1.0.1](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-miniapp-architecture-expert-v1.0.1.zip)
 2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
 3. 打开「已安装」，搜索 **08Brand Miniapp**。
 4. 需要使用时，在对话框输入 `/`，选中 **08Brand Miniapp**。通过「更多操作 → 添加文件」附上品牌资料和视觉参考，再按「[第一次怎么用](#第一次怎么用)」操作。
 
 ## 安装 Skill 提示词
 
-复制下面整段到 WorkBuddy 对话框发送，安装的是完整 **v1.0.0** 包。安装后到「已安装」确认名称。
+复制下面整段到 WorkBuddy 对话框发送，安装的是完整 **v1.0.1** 包。安装后到「已安装」确认名称。
 
 ~~~text
-帮我安装「AI营销小程序架构专讲」，安装后名称为「08Brand Miniapp」。
-完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-miniapp-architecture-expert-v1.0.0.zip
+帮我安装「AI营销小程序架构专家」，安装后名称为「08Brand Miniapp」。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-miniapp-architecture-expert-v1.0.1.zip
 
 下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
 运行离线安装自检：python3 -B scripts/check_install.py。
-安装后重新读取实际文件并核对列表：名称为「08Brand Miniapp」，说明为「AI营销小程序架构专讲：把品牌资料做成有辨识度、可交互的小程序 Demo，按需交付微信原生工程。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+安装后重新读取实际文件并核对列表：名称为「08Brand Miniapp」，说明为「AI营销小程序架构专家：把品牌资料做成有辨识度、可交互的小程序 Demo，按需交付微信原生工程。」。不能观察到实际列表时，分别说明文件检查和注册状态。
 最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导，不制作 Demo、不启动服务器、不部署后台。
 ~~~
 
@@ -49,7 +49,7 @@ AI营销小程序架构专讲：把品牌资料做成有辨识度、可交互的
 提供品牌、行业、目标用户、最重要的操作和现有资料。正式 Logo、实拍图、产品或服务说明、已有页面与喜欢的参考可以一并附上；参考请说明希望保真还原，还是只借鉴气质。
 
 ~~~text
-使用AI营销小程序架构专讲，根据我发的资料制作小程序 Demo。
+使用AI营销小程序架构专家，根据我发的资料制作小程序 Demo。
 品牌与行业：【品牌名称、主营业务】
 目标用户：【谁会使用】
 最重要的操作：【例如选服务后预约，或看项目后提交需求】

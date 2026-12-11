@@ -19,7 +19,7 @@
 | AI营销内容策划专家 | [05Brand Create](skills/official-geo-article/) | 优先回答的客户问题和经核实的品牌证据 | 内容选型、官方号审阅稿、标题、信源和 FAQ |
 | AI营销阶段监测专家 | [06Brand Tracker](skills/ai-marketing-stage-monitor-expert/) | 分阶段的豆包原答、原题和实际发布台账 | 阶段监测报告、引用与作品 CSV、下一轮内容动作 |
 | AI营销官网架构专家 | [07Brand Website](skills/ai-marketing-website-architecture-expert/) | 经审核的品牌、服务、证据和联系资料 | 可预览、可部署的官网文件、`llms.txt`、`schema.jsonld` |
-| AI营销小程序架构专讲 | [08Brand Miniapp](skills/ai-marketing-miniapp-architecture-expert/) | 品牌与业务资料、视觉参考、关键操作和交付要求 | 可交互的小程序 Demo、源码与素材；按需交付微信原生工程 |
+| AI营销小程序架构专家 | [08Brand Miniapp](skills/ai-marketing-miniapp-architecture-expert/) | 品牌与业务资料、视觉参考、关键操作和交付要求 | 可交互的小程序 Demo、源码与素材；按需交付微信原生工程 |
 
 ## 八个 Skill 怎么串起来
 
@@ -105,7 +105,7 @@
 
 [安装与用法](skills/ai-marketing-website-architecture-expert/) · [查看虚构品牌官网样站和结构化资料](examples/website-architecture-example/)
 
-### 08 · AI营销小程序架构专讲
+### 08 · AI营销小程序架构专家
 
 需要把品牌展示接到具体操作时，从品牌资料、视觉参考和用户任务出发，设计有辨识度的小程序体验。审美、素材元素与关键交互共同验收，按需继续交付微信原生工程与真实后台代码。
 
