@@ -1,21 +1,28 @@
+[← 上一步：02 意图洞察](../geo-intent-discovery/) · [🏠 返回总览](../../README.md) · **当前：03 平台监测** · [下一步：04 声誉评估 →](../ai-marketing-reputation-evaluation-expert/)
+
 # AI营销平台监测专家
 
-**Skill · 03Brand Checker**
+**Skill · 03Brand Checker** ｜ 初始化免扣点 · 正式跨平台采集按积分结算
 
-AI营销平台监测专家：采集四个AI平台的回答与引用，正式检测按积分结算。
+> **一句话定位**：把客户的真实问题交给 **豆包、DeepSeek、腾讯元宝、通义千问** 四大平台实测，完整保存原始回答与逐次引用记录，供初监诊断与后续同题复测使用。
+> **运行准备**：需 Node.js 18+、Chrome 或 Edge 浏览器及星辰汇统一账号；正式开跑前透明展示预计积分消耗，确认后才执行。
 
-## 安装到 WorkBuddy
+![使用流程](assets/guide-workflow.png)
+
+## 安装到 WorkBuddy（两种方式任选其一）
+
+### 方式一：下载新版 ZIP 直接上传（推荐新手 · 30 秒搞定）
 
 1. [下载新版 Skill ZIP · v0.1.13-series.3](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/brandchecker-v0.1.13-series.3.zip)
 2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
 3. 打开「已安装」，搜索 **03Brand Checker**。
 4. 需要使用时，在对话框输入 `/`，选中 **03Brand Checker**。通过「更多操作 → 添加文件」附上任务资料，再按「[第一次怎么用](#第一次怎么用)」操作。
 
-首次使用还需配置星辰汇账号与采集浏览器。具体步骤见「第一次怎么用」。
+首次使用还需配置星辰汇账号与采集浏览器。具体步骤见下方「第一次怎么用」。
 
-## 安装 Skill 提示词
+### 方式二：复制提示词自动安装（免手动传包）
 
-复制下面整段到 WorkBuddy 对话框发送，安装的是原版 **v0.1.13-series.2**。安装后到「已安装」确认名称。页首的下载链接提供新版 ZIP，可按上面的步骤上传。
+复制下面整段到 WorkBuddy 对话框发送，将自动拉取已验证的原版稳定包（**v0.1.13-series.2**）并完成语法核对，安装后到「已安装」确认名称即可（与方式一二选一即可，无需重复安装）：
 
 ```text
 帮我安装「AI营销平台监测专家」，安装后名称为「03Brand Checker」。
@@ -26,10 +33,6 @@ AI营销平台监测专家：采集四个AI平台的回答与引用，正式检�
 安装后重新读取实际文件并核对列表：名称为「03Brand Checker」，说明为「AI营销平台监测专家：采集四个AI平台的回答与引用，正式检测按积分结算。」。不能观察到实际列表时，分别说明文件检查和注册状态。
 最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ```
-
-把客户的问题交给豆包、DeepSeek、腾讯元宝和通义千问，保存各平台的完整回答与引用。正式检测按积分规则结算。
-
-![使用流程](assets/guide-workflow.png)
 
 ## 第一次怎么用
 
@@ -56,3 +59,7 @@ AI营销平台监测专家：采集四个AI平台的回答与引用，正式检�
 </details>
 
 安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/workbuddy-installation.md)处理。
+
+---
+
+[← 上一步：02 意图洞察](../geo-intent-discovery/) · [🏠 返回八大专家总览](../../README.md) · [下一步：04 声誉评估 →](../ai-marketing-reputation-evaluation-expert/)

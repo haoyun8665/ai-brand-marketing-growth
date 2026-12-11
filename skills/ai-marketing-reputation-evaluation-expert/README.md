@@ -1,19 +1,26 @@
+[← 上一步：03 平台监测](../ai-marketing-platform-monitor-expert/) · [🏠 返回总览](../../README.md) · **当前：04 声誉评估** · [下一步：05 内容策划 →](../official-geo-article/) · [或并行：07 官网架构 →](../ai-marketing-website-architecture-expert/)
+
 # AI营销声誉评估专家
 
-**Skill · 04Brand Assessment**
+**Skill · 04Brand Assessment** ｜ 本地免费运行
 
-AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。
+> **一句话定位**：承接首轮监测原题、完整原答与逐次引用，看清客户第一次问 AI 时品牌能否进入候选、点名背调还缺哪些证据，交付可离线打开的 **蓝色光感 HTML 初监诊断报告** 与 **六项优先工作**。
+> **适合谁用**：企业负责人、品牌市场总监与 GEO 服务团队（适合在正式铺内容前完成第一次严谨摸底与竞品信源对标）。
 
-## 安装到 WorkBuddy
+![从首次采样原答到品牌声誉评估的流程](assets/guide-workflow.png)
+
+## 安装到 WorkBuddy（两种方式任选其一）
+
+### 方式一：下载新版 ZIP 直接上传（推荐新手 · 30 秒搞定）
 
 1. [下载新版 Skill ZIP · v2.0.5](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.0.5.zip)
 2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
 3. 打开「已安装」，搜索 **04Brand Assessment**。
 4. 需要使用时，在对话框输入 `/`，选中 **04Brand Assessment**。通过「更多操作 → 添加文件」附上任务资料，再按「[第一次怎么用](#第一次怎么用)」操作。
 
-## 安装 Skill 提示词
+### 方式二：复制提示词自动安装（免手动传包）
 
-复制下面整段到 WorkBuddy 对话框发送，安装的是原版 **v2.0.4**。安装后到「已安装」确认名称。页首的下载链接提供新版 ZIP，可按上面的步骤上传。
+复制下面整段到 WorkBuddy 对话框发送，将自动拉取已验证的原版稳定包（**v2.0.4**）并完成语法与文件核对，安装后到「已安装」确认名称即可直接使用（与方式一二选一即可，无需重复安装）：
 
 ```text
 帮我安装「AI营销声誉评估专家」，安装后名称为「04Brand Assessment」。
@@ -24,12 +31,6 @@ AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知�
 安装后重新读取实际文件并核对列表：名称为「04Brand Assessment」，说明为「AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。」。不能观察到实际列表时，分别说明文件检查和注册状态。
 最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ```
-
-**看清客户第一次问 AI 时，品牌能否进入候选，哪些说法还缺证据。**
-
-AI品牌营销增长系列第 **04** 个专家，基于「初监报告 Skill」。它承接第 03 个专家或其他采集工具的原始导出，适合开始 GEO 优化前摸底，也适合团队第一次梳理客户在 AI 搜索中看到的品牌、竞品和来源。
-
-![从首次采样原答到品牌声誉评估的流程](assets/guide-workflow.png)
 
 ## 你会得到什么
 
@@ -84,3 +85,7 @@ python3 scripts/verify_report_contract.py --html ./demo.html --config references
 </details>
 
 安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/workbuddy-installation.md)处理。
+
+---
+
+[← 上一步：03 平台监测](../ai-marketing-platform-monitor-expert/) · [🏠 返回八大专家总览](../../README.md) · [下一步：05 内容策划 →](../official-geo-article/) · [或并行：07 官网架构 →](../ai-marketing-website-architecture-expert/)

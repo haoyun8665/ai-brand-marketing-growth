@@ -1,3 +1,5 @@
+[← 返回八大专家总览](../../README.md) · [前往 06Brand Tracker 下载与用法 →](../../skills/ai-marketing-stage-monitor-expert/)
+
 # 星辰汇智能科技 · 阶段监测模拟示例
 
 **本例所有问答、引用、链接与数值均为合成数据，不代表星辰汇智能科技的真实监测或交付成果。**

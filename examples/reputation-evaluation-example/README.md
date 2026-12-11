@@ -1,3 +1,5 @@
+[← 返回八大专家总览](../../README.md) · [前往 04Brand Assessment 下载与用法 →](../../skills/ai-marketing-reputation-evaluation-expert/)
+
 # 星辰汇AI · 真实初监案例
 
 **AI营销声誉评估专家 · 第04项**

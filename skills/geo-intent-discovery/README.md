@@ -1,10 +1,19 @@
+[← 上一步：01 价值场景](../ai-marketing-value-scenario-expert/) · [🏠 返回总览](../../README.md) · **当前：02 意图洞察** · [下一步：03 平台监测 →](../ai-marketing-platform-monitor-expert/)
+
 # AI营销意图洞察专家
 
-**Skill · 02Brand Discover**
+**Skill · 02Brand Discover** ｜ 本地免费运行（无需额外配置外部模型 API Key）
 
-AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。
+> **一句话定位**：将公开搜索下拉线索、品牌资料与客户常见疑问整理为结构化的 **HTML 用户意图地图** 与 **可直接导入实测的 AI 监测题单**。
+> **适合谁用**：企业负责人、品牌增长运营与 GEO 服务团队（又称“银洞察”，内部标识 `geo-intent-discovery`；严格区分公开搜索线索与生成核验探针，不虚构搜索量）。
 
-## 安装到 WorkBuddy
+![AI营销意图洞察专家使用流程](assets/guide-workflow.png)
+
+图中四步说明：提供资料，采集并保留来源，按客户决定归类，交付意图地图与监测题单。
+
+## 安装到 WorkBuddy（两种方式任选其一）
+
+### 方式一：下载新版 ZIP 直接上传（推荐新手 · 30 秒搞定）
 
 1. [下载新版 Skill ZIP · v1.0.5](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/geo-intent-discovery-v1.0.5.zip)
 2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
@@ -13,9 +22,9 @@ AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI�
 
 许可涵盖自有品牌内部使用。第三方商业交付或收费集成须按版权方条款另取授权。 [查看 02 许可](LICENSE)
 
-## 安装 Skill 提示词
+### 方式二：复制提示词自动安装（免手动传包）
 
-复制下面整段到 WorkBuddy 对话框发送，安装的是原版 **v1.0.4**。安装后到「已安装」确认名称。页首的下载链接提供新版 ZIP，可按上面的步骤上传。
+复制下面整段到 WorkBuddy 对话框发送，将自动拉取已验证的原版稳定包（**v1.0.4**）并完成离线自检，安装后到「已安装」确认名称即可直接使用（与方式一二选一即可，无需重复安装）：
 
 ```text
 帮我安装「AI营销意图洞察专家」，安装后名称为「02Brand Discover」。
@@ -26,16 +35,6 @@ AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI�
 安装后重新读取实际文件并核对列表：名称为「02Brand Discover」，说明为「AI营销意图洞察专家：整理客户会怎么问，输出意图地图和AI监测题单。」。不能观察到实际列表时，分别说明文件检查和注册状态。
 最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ```
-
-**弄清客户怎样提问、正在做什么决定，以及品牌还需要补齐哪些证据。**
-
-面向企业负责人、品牌营销人员和GEO服务团队。将公开搜索下拉、官网与品牌资料、企业提供的客户问题整理为用户意图地图，为后续AI监测、事实补证与内容选题提供依据。
-
-又称“银洞察”，内部标识为 `geo-intent-discovery`。技能本身不需要另外配置模型API Key；采集和校验使用Python标准库，语义分析由运行它的AI助手完成。
-
-![AI营销意图洞察专家使用流程](assets/guide-workflow.png)
-
-图中四步说明：提供资料，采集并保留来源，按客户决定归类，交付意图地图与监测题单。
 
 ## 你会得到什么
 
@@ -129,3 +128,7 @@ python3 scripts/run_pipeline.py --check-env --check-network
 许可沿用 [LICENSE](LICENSE)：个人学习和企业对自有品牌的内部使用享有免费许可；第三方商业交付与转售须另行获得版权方授权。
 
 安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/workbuddy-installation.md)处理。
+
+---
+
+[← 上一步：01 价值场景](../ai-marketing-value-scenario-expert/) · [🏠 返回八大专家总览](../../README.md) · [下一步：03 平台监测 →](../ai-marketing-platform-monitor-expert/)

@@ -1,3 +1,5 @@
+[← 返回八大专家总览](../../README.md) · [前往 05Brand Create 下载与用法 →](../../skills/official-geo-article/)
+
 # Skill 示例 · AI营销内容策划专家
 
 **主题**　行政与 IT 在采购会议室预约屏时，怎么选独立排期或企业日历联动。

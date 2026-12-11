@@ -1,3 +1,5 @@
+[← 返回八大专家总览](../README.md) · [WorkBuddy 安装与升级](workbuddy-installation.md) · [前往 03Brand Checker 下载页](../skills/ai-marketing-platform-monitor-expert/)
+
 # AI营销平台监测专家
 
 **Skill · 03Brand Checker**

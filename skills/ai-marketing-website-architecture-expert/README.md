@@ -1,19 +1,26 @@
+[← 上一步：04 声誉评估](../ai-marketing-reputation-evaluation-expert/) · [🏠 返回总览](../../README.md) · **当前：07 官网架构** · [发布后追踪：06 阶段监测](../ai-marketing-stage-monitor-expert/) · [移动端交互：08 小程序架构 →](../ai-marketing-miniapp-architecture-expert/)
+
 # AI营销官网架构专家
 
-**Skill · 07Brand Website**
+**Skill · 07Brand Website** ｜ 本地免费运行
 
-AI营销官网架构专家：把品牌资料做成可预览、可部署的官网文件和 AI 可读资料。
+> **一句话定位**：把分散的品牌介绍、服务方案、案例资质与联系方式做成兼顾电脑/手机阅读的 **纯白商务风响应式官网 HTML**，并同步生成便于 AI 抓取理解的 **`llms.txt`** 与 **`schema.jsonld`** 结构化数据。
+> **适合谁用**：需要新建品牌官网、升级旧站信息结构，或把散落在 PPT 与价目表中的资料整理成长期官方信源的企业负责人、品牌团队和 GEO 服务团队。
 
-## 安装到 WorkBuddy
+![从品牌资料到官网的使用流程](assets/guide-workflow.png)
+
+## 安装到 WorkBuddy（两种方式任选其一）
+
+### 方式一：下载新版 ZIP 直接上传（推荐新手 · 30 秒搞定）
 
 1. [下载新版 Skill ZIP · v3.5.4](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-website-architecture-expert-v3.5.4.zip)
 2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
 3. 打开「已安装」，搜索 **07Brand Website**。
 4. 需要使用时，在对话框输入 `/`，选中 **07Brand Website**。通过「更多操作 → 添加文件」附上任务资料，再按「[第一次怎么用](#第一次怎么用)」操作。
 
-## 安装 Skill 提示词
+### 方式二：复制提示词自动安装（免手动传包）
 
-复制下面整段到 WorkBuddy 对话框发送，安装的是原版 **v3.5.3**。安装后到「已安装」确认名称。页首的下载链接提供新版 ZIP，可按上面的步骤上传。
+复制下面整段到 WorkBuddy 对话框发送，将自动拉取已验证的原版稳定包（**v3.5.3**）并完成离线自检，安装后到「已安装」确认名称即可直接使用（与方式一二选一即可，无需重复安装）：
 
 ~~~text
 帮我安装「AI营销官网架构专家」，安装后名称为「07Brand Website」。
@@ -24,14 +31,6 @@ AI营销官网架构专家：把品牌资料做成可预览、可部署的官网
 安装后重新读取实际文件并核对列表：名称为「07Brand Website」，说明为「AI营销官网架构专家：把品牌资料做成响应式官网，交付网页与AI可读资料。」。不能观察到实际列表时，分别说明文件检查和注册状态。
 最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ~~~
-
-**把品牌资料变成一套让客户看得懂、能比较、能联系的官网。**
-
-面向企业负责人、品牌营销人员和GEO服务团队。根据公司介绍、产品或服务资料、实拍图及联系方式，整理来访者需要回答的问题。让服务方式、适合人群、费用口径和可信证据在页面上各有位置。
-
-适合新建品牌官网、改版已有页面，或把分散在PPT和价目表里的内容做成可发给客户的服务展示页。默认采用纯白底、清爽商务风。
-
-![从品牌资料到官网的使用流程](assets/guide-workflow.png)
 
 ## 你会得到什么
 
@@ -88,3 +87,7 @@ python3 -B scripts/check_install.py
 </details>
 
 安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/workbuddy-installation.md)处理。
+
+---
+
+[← 上一步：04 声誉评估](../ai-marketing-reputation-evaluation-expert/) · [🏠 返回八大专家总览](../../README.md) · [发布后追踪：06 阶段监测](../ai-marketing-stage-monitor-expert/) · [移动端交互：08 小程序架构 →](../ai-marketing-miniapp-architecture-expert/)

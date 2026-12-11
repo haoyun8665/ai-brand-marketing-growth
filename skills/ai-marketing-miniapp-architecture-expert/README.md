@@ -1,19 +1,26 @@
+[← 上一步：07 官网架构](../ai-marketing-website-architecture-expert/) · [🏠 返回八大专家总览](../../README.md) · **当前：08 小程序架构**
+
 # AI营销小程序架构专家
 
-**Skill · 08Brand Miniapp**
+**Skill · 08Brand Miniapp** ｜ 本地免费运行
 
-AI营销小程序架构专家：把品牌资料做成有辨识度、可交互的小程序 Demo，按需交付微信原生工程。
+> **一句话定位**：把品牌资料、视觉参考与核心用户任务做成**有审美辨识度、可顺手点击交互的小程序 Demo**（含离线自包含 HTML 与源码素材），并支持按需继续交付微信原生 `WXML / WXSS / JS` 工程与真实后台代码。
+> **适合谁用**：需要将企业展示延伸到服务预约、选型试算、商品选购、项目咨询等手机端交互体验的企业负责人、品牌团队与服务团队。
 
-## 安装到 WorkBuddy
+![从品牌资料到小程序 Demo 的四步流程](assets/guide-workflow.png)
+
+## 安装到 WorkBuddy（两种方式任选其一）
+
+### 方式一：下载 ZIP 直接上传（推荐新手 · 30 秒搞定）
 
 1. [下载 Skill ZIP · v1.0.1](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-miniapp-architecture-expert-v1.0.1.zip)
 2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
 3. 打开「已安装」，搜索 **08Brand Miniapp**。
 4. 需要使用时，在对话框输入 `/`，选中 **08Brand Miniapp**。通过「更多操作 → 添加文件」附上品牌资料和视觉参考，再按「[第一次怎么用](#第一次怎么用)」操作。
 
-## 安装 Skill 提示词
+### 方式二：复制提示词自动安装（免手动传包）
 
-复制下面整段到 WorkBuddy 对话框发送，安装的是完整 **v1.0.1** 包。安装后到「已安装」确认名称。
+复制下面整段到 WorkBuddy 对话框发送，将自动拉取完整 **v1.0.1** 安装包并完成离线自检，安装后到「已安装」确认名称即可直接使用（与方式一二选一即可，无需重复安装）：
 
 ~~~text
 帮我安装「AI营销小程序架构专家」，安装后名称为「08Brand Miniapp」。
@@ -25,13 +32,7 @@ AI营销小程序架构专家：把品牌资料做成有辨识度、可交互的
 最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导，不制作 Demo、不启动服务器、不部署后台。
 ~~~
 
-**把品牌资料变成让客户愿意看、看得懂、能顺手操作的小程序体验。**
-
-面向企业负责人、品牌营销人员与服务团队。适合企业展示、服务预约、商品选择、顾问名片、项目咨询等业务；每次从品牌和用户要完成的事出发设计。
-
 审美是核心。图片、中文字体、色彩、图标、组件和动效需形成一致的语言，核对页与结果页也要保持品质。用户指定保真还原时按参考执行；只借鉴气质时再重新组织。不同品牌有各自的视觉方向，不预设所有行业都套同一种首页和配色。
-
-![从品牌资料到小程序 Demo 的四步流程](assets/guide-workflow.png)
 
 ## 你会得到什么
 
@@ -91,3 +92,7 @@ python3 -B scripts/check_install.py
 </details>
 
 显示异常或安装出现旧名时，参照[统一安装与旧版修复说明](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/workbuddy-installation.md)。
+
+---
+
+[← 上一步：07 官网架构](../ai-marketing-website-architecture-expert/) · [🏠 返回八大专家总览](../../README.md)

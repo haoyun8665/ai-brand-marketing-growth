@@ -1,6 +1,6 @@
-# Skill 示例
+[← 返回八大专家总览](../../README.md) · [前往 01Brand Value 下载与用法 →](../../skills/ai-marketing-value-scenario-expert/)
 
-**AI营销价值场景专家**
+# Skill 示例 · AI营销价值场景专家
 
 [![整篇报告缩略图](full-report-thumbnail.png)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/skill-example/index.html)
 

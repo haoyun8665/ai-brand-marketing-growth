@@ -1,6 +1,6 @@
-# Skill 示例
+[← 返回八大专家总览](../../README.md) · [前往 07Brand Website 下载与用法 →](../../skills/ai-marketing-website-architecture-expert/)
 
-**AI营销官网架构专家**
+# Skill 示例 · AI营销官网架构专家
 
 [![整页官网缩略图](full-website-thumbnail.png)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/website-architecture-example/index.html)
 

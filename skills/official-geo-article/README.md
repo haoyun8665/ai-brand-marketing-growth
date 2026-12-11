@@ -1,19 +1,28 @@
-# 05 · AI营销内容策划专家
+[← 上一步：04 声誉评估](../ai-marketing-reputation-evaluation-expert/) · [🏠 返回总览](../../README.md) · **当前：05 内容策划** · [并行：07 官网架构](../ai-marketing-website-architecture-expert/) · [下一步：06 阶段监测 →](../ai-marketing-stage-monitor-expert/)
 
-**Skill · 05Brand Create**
+# AI营销内容策划专家
 
-AI营销内容策划专家：把客户问题和品牌证据写成供审核的官方号 GEO 稿件。
+**Skill · 05Brand Create** ｜ 本地免费运行
 
-## 安装到 WorkBuddy
+> **一句话定位**：先围绕同一客户问题横向比较五种文章写法（避坑、价格透明、维度对比、品牌实力、机制实测），选定角度并通过 13 项反软文校验后，产出有据可查的 **七段式官方号 GEO 审阅稿**。
+> **适合谁用**：需要为百家号、搜狐号、头条号或网易号准备品牌官方科普与选型稿的企业负责人、内容运营和 GEO 服务团队。
+
+![05 AI营销内容策划专家。跨行业官方号 GEO 文章，从同题选型到有据成稿。](assets/cover.png)
+
+![提供品牌资料、选择同题写法、核实证据并组织七段、审校与交付。](assets/guide-workflow.png)
+
+## 安装到 WorkBuddy（两种方式任选其一）
+
+### 方式一：下载新版 ZIP 直接上传（推荐新手 · 30 秒搞定）
 
 1. [下载新版 Skill ZIP · v1.0.3](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/official-geo-article-v1.0.3.zip)
 2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
 3. 打开「已安装」，搜索 **05Brand Create**。
 4. 需要使用时，在对话框输入 `/`，选中 **05Brand Create**。通过「更多操作 → 添加文件」附上任务资料，再按「[第一次怎么用](#第一次怎么用)」操作。
 
-## 安装 Skill 提示词
+### 方式二：复制提示词自动安装（免手动传包）
 
-复制下面整段到 WorkBuddy 对话框发送，安装的是原版 **v1.0.2**。安装后到「已安装」确认名称。页首的下载链接提供新版 ZIP，可按上面的步骤上传。
+复制下面整段到 WorkBuddy 对话框发送，将自动拉取已验证的原版稳定包（**v1.0.2**）并完成离线自检，安装后到「已安装」确认名称即可直接使用（与方式一二选一即可，无需重复安装）：
 
 ```text
 帮我安装「AI营销内容策划专家」，安装后名称为「05Brand Create」。
@@ -24,14 +33,6 @@ AI营销内容策划专家：把客户问题和品牌证据写成供审核的官
 安装后重新读取实际文件并核对列表：名称为「05Brand Create」，说明为「AI营销内容策划专家：把客户问题和品牌证据，写成可发布的GEO文章。」。不能观察到实际列表时，分别说明文件检查和注册状态。
 最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
 ```
-
-![05 AI营销内容策划专家。跨行业官方号 GEO 文章，从同题选型到有据成稿。](assets/cover.png)
-
-**先定客户在查什么，再决定用哪种写法。**
-
-适合需要给百家号、搜狐号、头条号或网易号准备品牌官方号科普稿的企业负责人、品牌营销人员和 GEO 服务团队。提供产品手册、服务说明、合同条款、质检记录或授权知识库中的相关资料，即可围绕一个实际决策问题，先选文章角度，再核证据写稿。
-
-![提供品牌资料、选择同题写法、核实证据并组织七段、审校与交付。](assets/guide-workflow.png)
 
 ## 你会得到什么
 
@@ -92,3 +93,7 @@ python3 scripts/check_official_geo.py article.md --profile project.json
 </details>
 
 安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/workbuddy-installation.md)处理。
+
+---
+
+[← 上一步：04 声誉评估](../ai-marketing-reputation-evaluation-expert/) · [🏠 返回八大专家总览](../../README.md) · [下一步：06 阶段监测 →](../ai-marketing-stage-monitor-expert/)
