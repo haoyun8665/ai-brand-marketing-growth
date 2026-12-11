@@ -2,7 +2,7 @@
 name: ai-marketing-miniapp-architecture-expert
 description: AI营销小程序架构专家：优先真实品牌素材，制作白底鲜明、可交互的小程序 Demo，按需交付微信原生工程。
 metadata:
-  version: "2.1.0"
+  version: "2.1.1"
   display-name: 08Brand Miniapp
 ---
 

@@ -74,9 +74,9 @@
     "id": "ai-marketing-miniapp-architecture-expert",
     "title": "08Brand Miniapp",
     "description": "AI营销小程序架构专家：优先真实品牌素材，制作白底鲜明、可交互的小程序 Demo，按需交付微信原生工程。",
-    "version": "2.1.0",
-    "archive": "ai-marketing-miniapp-architecture-expert-v2.1.0.zip",
+    "version": "2.1.1",
+    "archive": "ai-marketing-miniapp-architecture-expert-v2.1.1.zip",
     "files": 14,
-    "sha256": "f2399568e510a4938776defa22dfdcb26ca2cb5b7927921c7d458f6f9f3dd6e0"
+    "sha256": "51253f130f48b402039021ccd7bca3e262d88df3b0ff7f2ba6abd76e38c48778"
   }
 ]

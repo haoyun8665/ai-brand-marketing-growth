@@ -131,7 +131,7 @@
 
 需要把品牌展示接到具体手机端操作时，先从品牌原件与官网选真图，再设计清爽白底、鲜明品牌色与写实的小程序体验。素材、中文排版和关键交互共同验收；按需可继续交付微信原生工程与真实后台代码。
 
-![理解品牌行业，选对真实视觉，设计可用交互，实际检查后交付](skills/ai-marketing-miniapp-architecture-expert/assets/guide-workflow.png)
+![理解品牌行业，选对真实视觉，设计可用交互，实际检查后交付](skills/ai-marketing-miniapp-architecture-expert/assets/guide-workflow-series.png)
 
 [安装与用法](skills/ai-marketing-miniapp-architecture-expert/) · [查看星辰AI科技公司小程序示例](examples/miniapp-architecture-example/)
 
