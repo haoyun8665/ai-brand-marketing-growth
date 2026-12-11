@@ -35,7 +35,7 @@
 | **AI营销内容策划专家** | [05Brand Create](skills/official-geo-article/) | 优先回答的客户问题和经核实的品牌证据 | 同题五种选型、七段式官方号审阅稿、信源与 FAQ | 本地免费 |
 | **AI营销阶段监测专家** | [06Brand Tracker](skills/ai-marketing-stage-monitor-expert/) | 分阶段的豆包原答、原题和实际发布台账 | 阶段累计监测报告（HTML）、引用与作品 CSV 底稿 | 本地免费 |
 | **AI营销官网架构专家** | [07Brand Website](skills/ai-marketing-website-architecture-expert/) | 经审核的品牌、服务、证据和联系资料 | 响应式官网 HTML、`llms.txt`、`schema.jsonld` | 本地免费 |
-| **AI营销小程序架构专家** | [08Brand Miniapp](skills/ai-marketing-miniapp-architecture-expert/) | 品牌与业务资料、视觉参考、关键操作和交付要求 | 白底鲜明、优先真图的小程序 Demo、源码与素材；按需交付微信原生工程 | 本地免费 |
+| **AI营销小程序架构专家** | [08Brand Miniapp](skills/ai-marketing-miniapp-architecture-expert/) | 品牌与业务资料、视觉参考、关键操作和交付要求 | 白底鲜明、基于真实品牌素材的小程序 Demo、源码与素材；按需交付微信原生工程 | 本地免费 |
 
 > **关于运行与采集的透明说明**：`01`、`02`、`04`、`05`、`06`、`07`、`08` 共 7 个 Skill 均在本地免费运行；`03Brand Checker` 连接豆包、DeepSeek、腾讯元宝、通义千问执行自动化实测采集（初始化免扣点，正式开跑前展示预计消耗并需你确认）。如果你手上已有整理好的 AI 回答记录，也可以跳过 `03` 直接免费用 `04` 和 `06` 生成诊断与复测报告。
 
@@ -131,9 +131,9 @@
 
 需要把品牌展示接到具体手机端操作时，先从品牌原件与官网选真图，再设计清爽白底、鲜明品牌色与写实的小程序体验。素材、中文排版和关键交互共同验收；按需可继续交付微信原生工程与真实后台代码。
 
-![先选品牌真图，设计白底与鲜明元素，跑通交互，实际检查后交付](skills/ai-marketing-miniapp-architecture-expert/assets/guide-workflow.png)
+![理解品牌行业，选对真实视觉，设计可用交互，实际检查后交付](skills/ai-marketing-miniapp-architecture-expert/assets/guide-workflow.png)
 
-[安装与用法](skills/ai-marketing-miniapp-architecture-expert/) · [查看 v2 白底写实摄影交互示例](examples/miniapp-architecture-example/)
+[安装与用法](skills/ai-marketing-miniapp-architecture-expert/) · [查看星辰AI科技公司小程序示例](examples/miniapp-architecture-example/)
 
 ---
 

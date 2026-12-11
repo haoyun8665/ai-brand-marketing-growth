@@ -4,7 +4,7 @@
 
 **Skill · 08Brand Miniapp** ｜ 本地免费运行
 
-> **一句话定位**：把品牌资料、视觉参考与核心用户任务做成**白底清爽、配色鲜明、以真实摄影为主的小程序 Demo**（含离线自包含 HTML 与源码素材），并支持按需继续交付微信原生 `WXML / WXSS / JS` 工程与真实后台代码。
+> **一句话定位**：把品牌资料、视觉参考与核心用户任务做成**白底清爽、配色鲜明、符合品牌业务的小程序 Demo**（含离线自包含 HTML 与源码素材），并支持按需继续交付微信原生 `WXML / WXSS / JS` 工程与真实后台代码。
 > **适合谁用**：需要将企业展示延伸到服务预约、选型试算、商品选购、项目咨询等手机端交互体验的企业负责人、品牌团队与服务团队。
 
 ![从品牌资料到小程序 Demo 的四步流程](assets/guide-workflow.png)
@@ -13,28 +13,30 @@
 
 ### 方式一：下载 ZIP 直接上传（推荐新手 · 30 秒搞定）
 
-1. [下载 Skill ZIP · v2.0.0](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-miniapp-architecture-expert-v2.0.0.zip)
+1. [下载 Skill ZIP · v2.1.0](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-miniapp-architecture-expert-v2.1.0.zip)
 2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
 3. 打开「已安装」，搜索 **08Brand Miniapp**。
 4. 需要使用时，在对话框输入 `/`，选中 **08Brand Miniapp**。通过「更多操作 → 添加文件」附上品牌资料和视觉参考，再按「[第一次怎么用](#第一次怎么用)」操作。
 
 ### 方式二：复制提示词自动安装（免手动传包）
 
-复制下面整段到 WorkBuddy 对话框发送，将自动拉取完整 **v2.0.0** 安装包并完成离线自检，安装后到「已安装」确认名称即可直接使用（与方式一二选一即可，无需重复安装）：
+复制下面整段到 WorkBuddy 对话框发送，将自动拉取完整 **v2.1.0** 安装包并完成离线自检，安装后到「已安装」确认名称即可直接使用（与方式一二选一即可，无需重复安装）：
 
 ~~~text
 帮我安装「AI营销小程序架构专家」，安装后名称为「08Brand Miniapp」。
-完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-miniapp-architecture-expert-v2.0.0.zip
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-miniapp-architecture-expert-v2.1.0.zip
 
 下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
 运行离线安装自检：python3 -B scripts/check_install.py。
-安装后重新读取实际文件并核对列表：名称为「08Brand Miniapp」，说明为「AI营销小程序架构专家：优先真图，制作白底鲜明、可交互的小程序 Demo，按需交付微信原生工程。」。不能观察到实际列表时，分别说明文件检查和注册状态。
+安装后重新读取实际文件并核对列表：名称为「08Brand Miniapp」，说明为「AI营销小程序架构专家：优先真实品牌素材，制作白底鲜明、可交互的小程序 Demo，按需交付微信原生工程。」。不能观察到实际列表时，分别说明文件检查和注册状态。
 最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导，不制作 Demo、不启动服务器、不部署后台。
 ~~~
 
-**v2 默认：纯白主背景、鲜明品牌色、写实摄影。** 先看用户提供的真图，缺图主动查本品牌官网并挑原图；仍不足时，再使用用途合适且来源明确的摄影或写实生成示意。不会因为缺图直接画一组卡通、SVG 插画或放渐变占位。
+**默认：纯白主背景、鲜明品牌色、真实品牌素材。** 先看用户提供的真图，缺图主动查本品牌官网并挑原图；仍不足时，再使用用途合适且来源明确的摄影或写实生成示意。不会因为缺图直接画一组卡通、SVG 插画或放渐变占位。
 
-照片、中文字体、色彩、图标、组件和动效需要一致，详情、核对与结果页保持同样品质。开写大段页面前先选图、看手机裁切，做出代表性首屏再展开。保真还原和用户明确指定的其他风格优先；不把每个行业都套成同一种电商首页。
+科技公司与软件优先使用真实产品界面、实机画面、正式产品图标与交付成果；实物品牌优先真实摄影。真实不等于所有行业都放一张照片。
+
+视觉素材、中文字体、色彩、图标、组件和动效需要一致，详情、核对与结果页保持同样品质。开写大段页面前先选图、看手机裁切，做出代表性首屏再展开。保真还原和用户明确指定的其他风格优先；不把每个行业都套成同一种电商首页。
 
 ## 你会得到什么
 
@@ -66,13 +68,15 @@
 
 缺失价格、资质、客户评价和真实图片不自行补造。演示预约、模拟订单与真实业务清楚区分，生成图片不能冒充已落地案例。
 
-## Skill 示例 · v2 写实摄影版
+## Skill 示例 · 星辰AI科技公司
 
-虚构品牌「枝间花房」用**真实花艺摄影、纯白界面和鲜明品牌色**演示选花、数量、留言、配送与核对。照片展示花艺风格，演示价格不代表真实供货。
+以真实科技品牌「星辰汇AI」制作“星辰AI · 品牌增长工作台”概念小程序。白底与蓝紫品牌色配合真实产品标识、平台图标和交付截图，包含探索、产品和需求三处可操作界面。
 
-[![v2 写实摄影版手机首屏](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/miniapp-architecture-example/photo-demo-home.jpg)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/miniapp-architecture-example/photo-demo.html)
+[![星辰AI科技公司小程序手机首屏](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/miniapp-architecture-example/starlink-tech-home.jpg)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/miniapp-architecture-example/starlink-tech-demo.html)
 
-点击截图下载自包含 HTML，用浏览器打开即可体验。[照片来源与实际检查范围](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/miniapp-architecture-example/)可一并查看。旧插画版留作历史文件，不再代表当前默认视觉。
+可体验产品详情、公开报告预览、选择需求、填写目标、返回修改与下载需求清单。没有实时 AI 检测、积分消耗或向企业发送信息。[完整示例与来源说明](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/miniapp-architecture-example/)
+
+示例展示科技公司的取材和交互方式，不把星辰AI的配色、产品或栏目固定成其他行业模板。
 
 <details>
 <summary>手动安装、升级与自检</summary>

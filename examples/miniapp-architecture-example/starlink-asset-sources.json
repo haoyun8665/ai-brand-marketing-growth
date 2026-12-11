@@ -1,0 +1,80 @@
+[
+  {
+    "file": "assets/brandchecker.png",
+    "source_page": "https://brandcheck.starlinkgeo.cn/site/index.html",
+    "original_image_url": "https://brandcheck.starlinkgeo.cn/site/assets/icon.png",
+    "type": "official-product-logo",
+    "width": 128,
+    "height": 128,
+    "collected_on": "2026-12-11",
+    "usage": "星辰AI科技公司交互示例；非实时数据",
+    "used_in_demo": true
+  },
+  {
+    "file": "assets/intent-report.png",
+    "source_page": "https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/starlink-intent-discovery",
+    "type": "published-deliverable-screenshot",
+    "title": "星辰汇AI意图洞察真实运行示例",
+    "width": 1280,
+    "height": 1100,
+    "collected_on": "2026-12-11",
+    "usage": "历史公开示例，非当前检测结果",
+    "used_in_demo": true
+  },
+  {
+    "file": "assets/reputation-report.png",
+    "source_page": "https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/reputation-evaluation-example",
+    "type": "published-deliverable-screenshot",
+    "title": "星辰汇AI公开初监报告示例",
+    "width": 1440,
+    "height": 1000,
+    "collected_on": "2026-12-11",
+    "usage": "历史公开示例，非当前检测结果",
+    "used_in_demo": true
+  },
+  {
+    "file": "assets/brand-mark.png",
+    "source_page": "https://www.starlinkgeo.cn/",
+    "original_image_url": "https://www.starlinkgeo.cn/images/logo-p.png",
+    "type": "official-logo",
+    "collected_on": "2026-12-11",
+    "usage": "仅作为本次品牌与平台识别，不表示合作背书",
+    "used_in_demo": true
+  },
+  {
+    "file": "assets/doubao.png",
+    "source_page": "https://brandcheck.starlinkgeo.cn/site/index.html",
+    "original_image_url": "https://brandcheck.starlinkgeo.cn/site/assets/platforms/doubao.png",
+    "type": "official-logo",
+    "collected_on": "2026-12-11",
+    "usage": "仅作为本次品牌与平台识别，不表示合作背书",
+    "used_in_demo": true
+  },
+  {
+    "file": "assets/deepseek.svg",
+    "source_page": "https://brandcheck.starlinkgeo.cn/site/index.html",
+    "original_image_url": "https://brandcheck.starlinkgeo.cn/site/assets/platforms/deepseek.svg",
+    "type": "official-logo",
+    "collected_on": "2026-12-11",
+    "usage": "仅作为本次品牌与平台识别，不表示合作背书",
+    "used_in_demo": true
+  },
+  {
+    "file": "assets/yuanbao.png",
+    "source_page": "https://brandcheck.starlinkgeo.cn/site/index.html",
+    "original_image_url": "https://brandcheck.starlinkgeo.cn/site/assets/platforms/yuanbao.png",
+    "type": "official-logo",
+    "collected_on": "2026-12-11",
+    "usage": "仅作为本次品牌与平台识别，不表示合作背书",
+    "used_in_demo": true
+  },
+  {
+    "file": "assets/qwen.svg",
+    "source_page": "https://brandcheck.starlinkgeo.cn/site/index.html",
+    "original_image_url": "https://brandcheck.starlinkgeo.cn/site/assets/platforms/qwen.svg",
+    "type": "official-logo",
+    "collected_on": "2026-12-11",
+    "usage": "仅作为本次品牌与平台识别，不表示合作背书",
+    "used_in_demo": true
+  }
+]

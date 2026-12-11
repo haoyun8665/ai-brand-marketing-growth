@@ -1,34 +1,31 @@
-[← 返回八大专家总览](../../README.md) · [前往 08Brand Miniapp 下载与用法 →](../../skills/ai-marketing-miniapp-architecture-expert/)
+[← 返回八大专家总览](../../README.md) · [08Brand Miniapp 安装与用法](../../skills/ai-marketing-miniapp-architecture-expert/)
 
-# 小程序架构示例 · v2 写实摄影版
+# 星辰AI · 科技公司小程序示例
 
-虚构品牌「枝间花房」用白底、鲜明品牌色与真实花艺摄影演示选花流程。照片展示花艺风格，价格为交互演示数字，不代表真实商品、库存、经营场所或供货。
+依据星辰汇AI官网、BrandChecker 官方产品页及本仓库已公开交付，制作“星辰AI · 品牌增长工作台”概念小程序。品牌主体按官网标注为星辰汇智能科技（南京）有限公司。本例不是已上线的官方小程序。
 
-[![白底写实摄影版手机首屏](photo-demo-home.jpg)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/miniapp-architecture-example/photo-demo.html)
+[![星辰AI科技公司小程序手机首屏](starlink-tech-home.jpg)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/miniapp-architecture-example/starlink-tech-demo.html)
 
-[下载完整交互 HTML](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/miniapp-architecture-example/photo-demo.html) · [查看摄影来源](photo-asset-sources.json) · [下载可维护源码](photo-demo-source.zip)
+[下载可交互 HTML](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/miniapp-architecture-example/starlink-tech-demo.html) · [下载源码](starlink-tech-source.zip) · [产品页](starlink-tech-products.jpg) · [需求核对页](starlink-tech-needs.jpg) · [素材来源](starlink-asset-sources.json)
 
-HTML 内嵌图片、样式和脚本，不依赖原来的临时服务器。流程为选花风格 → 数量 → 卡片留言 → 自提或配送 → 核对 → 模拟结果。没有付款、地址收集或向企业发送数据。
+HTML 自包含，可下载后用浏览器打开，不依赖临时 localhost 服务。
 
-## 素材怎么来
+## 可以怎么体验
 
-本品牌为虚构品牌，没有可核实的品牌官网；未编造一个官网或冒用真实花店商品。主图由 Natalie Kinnear 拍摄，花艺细节由 Evelien Van Den Brink 拍摄，均从原作品页查到并按 Unsplash 公开许可使用。原作品页、下载地址、作者、日期、尺寸与用途记录在来源 JSON。照片是实拍摄影，但只是风格展示，不能作为本品牌实物证明。
+- 探索：查看品牌、BrandChecker 产品工作流与真实交付报告预览。
+- 产品：了解 BrandChecker、AI品牌营销增长 Skill、企业智能体和 GEO 服务；选入需求。
+- 需求：填写品牌、关注方向、行业与补充想法；核对后下载 TXT 清单，返回仍保留选择和输入。
 
-- [主图原作品](https://unsplash.com/photos/a-bouquet-of-flowers-on-a-white-background-pqV23kQAHbI)
-- [明橙花艺原作品](https://unsplash.com/photos/a-vibrant-bouquet-of-assorted-colorful-flowers-vAu6rRynBDY)
-- [热粉花艺原作品](https://unsplash.com/photos/a-vibrant-bouquet-of-assorted-colorful-flowers-JM6xXCtSsSY)
-- [摄影许可](https://unsplash.com/license)
+没有登录、实时 AI 检测、积分扣费或真实提交，需求只在当前页面整理。报告截图来自公开历史示例，不表示正在发生的检测或效果承诺。界面中的产品工作流为本 Demo 重新组织的功能示意。
 
-## 实际验收
+## 素材与内容依据
 
-在 320、390 手机宽度和 1280 桌面宽度实际打开；三张摄影加载正常，主内容为纯白，检查了关键控件边界和横向溢出。发现窄屏首屏的小字与叶材重叠后，删去冗余小字并调整照片裁切、标题位置，定点复查。
+正式品牌标识来自[星辰汇AI官网](https://www.starlinkgeo.cn/)，产品图标与平台图标来自[BrandChecker 官方产品页](https://brandcheck.starlinkgeo.cn/site/index.html)。采集后实际查看，淘汰了不适合白底的白色字标及不适合作为软件界面的历史宣传图；没有编造公司标志。
 
-点击验证数量 0 被拦截，热粉两束配送合计 ¥476，返回后花束、数量、留言与配送保留；改自提后模拟结果为 ¥456。留言中的 HTML 字符按普通文字显示，核对和结果使用正确的同款照片。素材说明弹层可打开、关闭，运行控制台未见错误。
+[意图洞察报告](../starlink-intent-discovery/)和[品牌初监报告](../reputation-evaluation-example/)均为本仓库已公开内容。服务描述以官网与产品资料为依据，不加入未核实的客户数量、现行价格、排名或增长保证。素材原始地址、类型、日期和用途见来源 JSON。
 
-这些结果不代表所有行业已通过审美验收，尚未取得目标受众反馈；未测试微信原生完整编译、真机或真实云后台。
+## 实际检查
 
-<details><summary>历史试跑文件</summary>
+在320、390手机与1280桌面宽度渲染，主内容为纯白，实际图标与图片加载正常，无横向溢出。点击产品详情、加入需求、品牌空值、关注方向空值、核对、返回保留、报告弹层和关闭；实际下载 TXT 并核对内容，输入的 HTML 字符按普通文本显示，控制台未见错误。
 
-之前的 [民宿插画版](stay.html) 与 [花店插画版](flower.html) 仅留作历史记录，不再作为 v2 默认视觉示例。它们不能说明当前真实摄影与白底策略的产出质量。
-
-</details>
+已做的检查支持本例的素材与交互范围，不等于已通过真实受众审美评估、微信原生完整编译、真机或真实云后台验收。
