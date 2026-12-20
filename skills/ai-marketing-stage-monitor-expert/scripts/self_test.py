@@ -43,7 +43,18 @@ def main():
     q=deepcopy(d);q['questions'].append({'id':'q3','text':'本轮未采样原题'});assert analyze(q)['metrics']['coverage_pct']==round(200/3,6)
     copy=deepcopy(d);duplicate=deepcopy(copy['phases'][0]['answers'][0]);duplicate['locator']='different_export.xlsx#9';copy['phases'][0]['answers'].append(duplicate)
     assert analyze(copy)['metrics']['team_r']==4 and analyze(copy)['excluded']['duplicate_export_answers']==1
-    q=deepcopy(d);q['phases'][1]['answers'].append(deepcopy(q['phases'][0]['answers'][0]));must_fail(q)
+    q=deepcopy(d)
+    q['phases'][1]['answers'].append(dict(deepcopy(q['phases'][0]['answers'][0]),platform='豆包',locator='later.xlsx#A3'))
+    overlap=analyze(q)
+    assert overlap['metrics']==m and overlap['excluded']['overlapping_snapshot_answers']==1
+    assert overlap['excluded_records'][-1]['kept_locator'].endswith('/phases/0/answers/0')
+    q['phases'][1]['answers'][-1]['body']='不同正文'
+    must_fail(q)
+    q=deepcopy(d);q.pop('ledger');must_fail(q)
+    q=deepcopy(d);q['phases'][0]['answers'][0]['citations'].append({'url':'待核地址','title':'原始缺地址条目'})
+    invalid=analyze(q)
+    assert invalid['metrics']==m and invalid['excluded']['invalid_citation_rows']==1
+    assert '原始缺地址条目' in render(invalid,editorial(q),'stage')[0]
     q=deepcopy(d);z=deepcopy(q['phases'][0]['answers'][0]);z['body']='changed';q['phases'][0]['answers'].append(z);must_fail(q)
     q=deepcopy(d);q['phases'][0]['answers'][0]['platform']='';must_fail(q)
     q=deepcopy(d);q['ledger'][0]['publisher_role']='third_party_mentions';must_fail(q)
@@ -51,10 +62,19 @@ def main():
     assert canonical_url('https://notdouyin.com/video/1234567890123456789')!='dy:1234567890123456789'
     assert canonical_url('https://example.org/item?id=1')!=canonical_url('https://example.org/item?id=2')
     assert canonical_url('https://v.douyin.com/short/')!='dy:1234567890123456789'
+    assert canonical_url('https://www.iesdouyin.com/share/video/1234567890123456789/')=='dy:1234567890123456789'
     assert canonical_url('https://c.m.163.com/news/a/L94P1E0B05529X6T.html')==canonical_url('https://www.163.com/dy/article/L94P1E0B05529X6T.html')
     q=deepcopy(d);q['phases'][1]['answers'][0].pop('body');assert analyze(q)['metrics']['mentioned_answers']is None
     q=deepcopy(d);z=deepcopy(q['phases'][0]['answers'][0]);z['sample_id']='a3';q['phases'][0]['answers'].append(z);assert analyze(q)['metrics']['team_r']==6
     ed=editorial(d);profile=json.loads((ROOT/'assets/profile.json').read_text());mode=profile['mode']
+    broken=deepcopy(ed)
+    broken['team_insights'][0]['evidence']={'source_locators':['missing.xlsx#A1']}
+    try:
+        render(a,broken,mode)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError('Unchecked source reference was accepted')
     with tempfile.TemporaryDirectory(prefix='geo-skill-selftest-')as temp:
         out=Path(temp);exports(a,out);result,sections=render(a,ed,mode);(out/'report.html').write_text(result)
         manifest={'mode':mode,'sections':sections,'hero_metrics':{k:m[k]for k,_,_ in LABELS},'css_sha256':hashlib.sha256((ROOT/'assets/report.css').read_bytes()).hexdigest(),'report_sha256':hashlib.sha256(result.encode()).hexdigest()}
@@ -64,5 +84,5 @@ def main():
             try:render(a,ed,mode)
             except ValueError:pass
             else:raise AssertionError('Fabricated quotation accepted')
-    print(json.dumps({'passed':True,'mode':mode,'hand_counted_fixture':expected,'checks':['豆包筛选','按引用次数累计','同回答重复引用','作品跨阶段不去重','累计快照重叠拒绝','重复导出识别','ID冲突拒绝','台账范围确认','URL身份边界','未采样题保留分母','缺正文不算提及率','渲染与勾稽','无关网页不发布']},ensure_ascii=False))
+    print(json.dumps({'passed':True,'mode':mode,'hand_counted_fixture':expected,'checks':['豆包筛选','按引用次数累计','同回答重复引用','作品跨阶段不去重','累计快照精确去重与保留原行','引用坏地址留档','洞察源记录有效','重复导出识别','ID冲突拒绝','台账范围确认','URL身份边界','未采样题保留分母','缺正文不算提及率','渲染与勾稽','无关网页不发布']},ensure_ascii=False))
 if __name__=='__main__':main()
