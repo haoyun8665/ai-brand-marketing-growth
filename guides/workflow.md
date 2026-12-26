@@ -38,10 +38,10 @@
 
 ## 04 · Brand Assessment
 
-- **客户得到** 一份有原答依据的初监报告，说明在哪些需求里被看见、哪些题没有进入候选、点名背调缺哪些事实，以及优先做的六项工作。
+- **客户得到** 一份离线 HTML 初监报告，说明哪些需求下品牌能被看见、什么影响了推荐、哪些事实有待核对，以及优先做的六项工作。有直接相关的负面舆情时，按主题汇总原题、原答和引用标题中的语义片段，并提供原文定位。
 - **输入与处理** 使用原题、完整原答与逐次引用。有台账时可核算内容引用率，即命中台账的有效回答份数除以本次有效回答总数。宿主按平台、入口、题号、回答身份归组并保留源文件定位，核对品牌身份和前三推荐，再编成 `report.json` 供渲染与验证。品牌自然可见度以原题未点名品牌或已确认别名的样本核算。跨平台展示时按实际样本范围说明口径。
 - **交给 05 / 07 / 06** 每个改进动作至少附原题、原答定位、缺少的事实或资料、优先级。05 用于选题，07 用于安排官网栏目与证据。为 06 保留首轮同题豆包原件和抽样范围作为可选前测。
-- **验收** `verify_fixed_metrics.py` 和 `verify_report_contract.py` 均通过，再按原件抽核关键业务结论。缺台账时支持报告未知。渲染使用 Python，验收环境需 `lxml`。[入口与样例命令](../skills/ai-marketing-reputation-evaluation-expert/) · [数据契约](../skills/ai-marketing-reputation-evaluation-expert/references/data-contract.md) · [报告配置](../skills/ai-marketing-reputation-evaluation-expert/references/render-config.md)
+- **验收** 在技能目录用 `python3 -B scripts/deliver.py --self-test` 自检。正式报告使用同一入口生成并用 `--check` 复验。Python 3.9 以上版本支持标准库模式，已有 `lxml` 时追加两项结构检查。回到原件抽核推荐判位、台账归属与舆情片段，实测电脑和手机排版。[入口与样例命令](../skills/ai-marketing-reputation-evaluation-expert/) · [数据契约](../skills/ai-marketing-reputation-evaluation-expert/references/data-contract.md) · [报告配置](../skills/ai-marketing-reputation-evaluation-expert/references/render-config.md)
 
 ## 05 · Brand Create
 

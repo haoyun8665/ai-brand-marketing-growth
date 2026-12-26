@@ -4,8 +4,32 @@ from lxml import html
 import argparse,json
 from render_report import web_url,ORDER
 from verify_fixed_metrics import verify
+from reputation import summarize
 
 ROOT=Path(__file__).resolve().parents[1]
+
+
+def check_reputation(doc,config):
+    reviews=summarize(config)
+    panels=doc.xpath('//*[@data-review-status]')
+    assert [panel.get('id') for panel in panels]==['reputation-'+review['id'] for review in reviews]
+    for panel,review in zip(panels,reviews):
+        assert panel.get('data-review-status')==review['status']
+        assert panel.getparent().get('id')=='overall-review','舆情维度离开了初监整体洞察'
+        theme_rows=panel.xpath('.//table[@data-risk-table]/tbody/tr')
+        actual=[[cell.text_content() for cell in row.xpath('./td')] for row in theme_rows]
+        expected=[[str(v) for v in (pos,theme['title'],theme['total'],*theme['counts'])]
+                  for pos,theme in enumerate(review['themes'],1)]
+        assert actual==expected,'舆情表分项与原始片段不一致'
+        bars=panel.xpath('.//ul[@data-risk-chart]/li')
+        assert [(bar.xpath('./span[1]')[0].text_content(),bar.get('data-risk-count'),bar.xpath('./strong')[0].text_content())
+                for bar in bars]==[(theme['title'],str(theme['total']),str(theme['total'])) for theme in review['themes']]
+        refs=panel.xpath('.//ul[@data-risk-evidence]/li')
+        expected_refs=[('#'+e['target'],e['excerpt']) for theme in review['themes'] for e in theme['evidence']]
+        assert len(refs)==len(expected_refs)
+        for node,(target,excerpt) in zip(refs,expected_refs):
+            assert node.xpath('./a/@href')==[target] and node.text_content().endswith(excerpt)
+    return len(reviews)
 
 def check(path,config):
     doc=html.fromstring(Path(path).read_text(encoding='utf-8'));verify(path)
@@ -13,7 +37,7 @@ def check(path,config):
     assert all(h[1:] in ids for h in doc.xpath('//a/@href') if h.startswith('#') and h!='#'),'内部锚点缺失'
     assert not doc.xpath('//script[@src]|//link[@rel="stylesheet"]|//iframe'),'外部运行依赖'
     assert not any(s.startswith(('http://','https://')) for s in doc.xpath('//img/@src|//video/@src|//audio/@src')),'媒体未内嵌'
-    template=html.fromstring((ROOT/'assets/report-template.html').read_text())
+    template=html.fromstring((ROOT/'assets/report-template.html').read_text(encoding='utf-8'))
     assert doc.xpath('//style')[0].text==template.xpath('//style')[0].text,'锁定CSS发生漂移'
     assert doc.xpath('//script')[0].text==template.xpath('//script')[0].text,'锁定交互发生漂移'
     sig=doc.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," creator-name ")]')[0]
@@ -60,8 +84,9 @@ def check(path,config):
             for record in records:
                 assert record['question']==byq[byid[record['sample_id']]['qid']]['text'],'可见度底稿改写了原题'
     audits=verify(path,config) if config.get('metric_audits') else None
-    return {'questions':len(qids),'raw_answers':len(cards),'citation_occurrences':valid_count,'style_locked':True,'raw_text_preserved':True,'multi_brand_audit':audits}
+    review_count=check_reputation(doc,config)
+    return {'questions':len(qids),'raw_answers':len(cards),'citation_occurrences':valid_count,'style_locked':True,'raw_text_preserved':True,'multi_brand_audit':audits,'reputation_reviews':review_count}
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--html',required=True,type=Path);p.add_argument('--config',required=True,type=Path)
-    a=p.parse_args();print(json.dumps(check(a.html,json.loads(a.config.read_text())),ensure_ascii=False))
+    a=p.parse_args();print(json.dumps(check(a.html,json.loads(a.config.read_text(encoding='utf-8'))),ensure_ascii=False))

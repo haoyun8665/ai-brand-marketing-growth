@@ -1,6 +1,6 @@
 # 锁定母版与生成接口
 
-默认调用`scripts/render_report.py`；完整输入见[生成配置](render-config.md)。母版从用户批准版提取完整首屏、CSS、动态光环、署名与交互，已清除客户数据。不要把旧报告全文当模板替换品牌后交付。
+默认由 `scripts/deliver.py` 校验输入、调用 `scripts/render_report.py` 并应用自适应换行。调用方式见[运行与验收](run.md)。完整输入见[生成配置](render-config.md)。母版从用户批准版提取完整首屏、CSS、动态光环、署名与交互，已清除客户数据。不要把旧报告全文当模板替换品牌后交付。
 
 ## 固定结构
 
@@ -16,7 +16,7 @@
 - questions章节采用stage-readout；每个决策任务先呈现大字结论、正反判断和依据，再放默认关闭的stage-question-fold。每题question-gap默认关闭，用gap-原题ID定位，一题恰好一处。
 - competitors章节由结构化rows生成，按可见度降序、并列稳定；自有品牌根据products.id高亮。禁止用last-child假定本品牌永远在最后。正文推荐理由、内容条数、引用与重复同表。
 - next采用三组strategy-phase、六项strategy-action；action-value表达希望改变什么，action-body接问题与做法，action-outcome说明可交付结果。
-- overall-review用少数客户价值洞察。可参考client-insights片段，但主题与行数按原件决定。
+- overall-review用少数客户价值洞察。可参考client-insights片段，但主题与行数按原件决定。舆情复核配置存在时，本节自动渲染负面主题排行和原文定位。
 
 原题索引、原答与引用由questions/answers自动生成，不能手工复制旧表。原始正文用pre.body-text转义内嵌；引用URL保留原值和逐次出现，非法或待核链接只作文本保留，不生成不安全锚点。各回答的来源表不随主文分类删掉。
 

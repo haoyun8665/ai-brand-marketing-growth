@@ -51,9 +51,9 @@ def verify(path,data=None,selected_brand=None):
     assert not doc.xpath('//a[@download]'),'默认单HTML不能依赖附件'
     assert not doc.xpath('//script[@src]|//link[@rel="stylesheet"]'),'不能依赖外部运行库或样式'
     assert all(h.startswith(('#','http://','https://')) for h in doc.xpath('//a/@href')),'存在本地文件依赖或不安全链接'
-    assert not re.search(r'@@[A-Z_]+@@',Path(path).read_text()),'存在未填插槽'
+    assert not re.search(r'@@[A-Z_]+@@',Path(path).read_text(encoding='utf-8')),'存在未填插槽'
     return {'dimensions':3,'values':len(cells),'audited_visibility_brands':list(audits)}
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--html',required=True,type=Path);p.add_argument('--analysis',type=Path);p.add_argument('--brand')
-    a=p.parse_args();print(json.dumps(verify(a.html,json.loads(a.analysis.read_text()) if a.analysis else None,a.brand),ensure_ascii=False))
+    a=p.parse_args();print(json.dumps(verify(a.html,json.loads(a.analysis.read_text(encoding='utf-8')) if a.analysis else None,a.brand),ensure_ascii=False))

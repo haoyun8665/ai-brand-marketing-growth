@@ -33,11 +33,11 @@
     "step": "04",
     "id": "ai-marketing-reputation-evaluation-expert",
     "title": "04Brand Assessment",
-    "description": "AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。",
-    "version": "2.0.5",
-    "archive": "ai-marketing-reputation-evaluation-expert-v2.0.5.zip",
-    "files": 28,
-    "sha256": "23fe4db20e20373b277237bd2a84e2373d13d20e2367c443550f5a0685244e6a"
+    "description": "AI营销声誉评估专家，核对品牌可见度、前三推荐和负面舆情，生成可回查原文的初监报告。",
+    "version": "2.1.0",
+    "archive": "ai-marketing-reputation-evaluation-expert-v2.1.0.zip",
+    "files": 47,
+    "sha256": "4138093382b1cfc1faeb54d9012db54378a7f04bebdea51aa237eefe08bdd656"
   },
   {
     "step": "05",

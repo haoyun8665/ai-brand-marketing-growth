@@ -1,93 +1,101 @@
-[← 上一步：03 平台监测](../ai-marketing-platform-monitor-expert/) · [🏠 返回总览](../../README.md) · **当前：04 声誉评估** · [下一步：05 内容策划 →](../official-geo-article/) · [或并行：07 官网架构 →](../ai-marketing-website-architecture-expert/)
+[← 上一步：03 平台监测](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-platform-monitor-expert/) · [🏠 返回总览](https://github.com/haoyun8665/ai-brand-marketing-growth) · **当前：04 声誉评估** · [下一步：05 内容策划 →](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/official-geo-article/) · [或并行：07 官网架构 →](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-website-architecture-expert/)
 
 # AI营销声誉评估专家
 
-**Skill · 04Brand Assessment** ｜ 本地免费运行
+**04Brand Assessment · v2.1.0 · 本地免费运行**
 
-> **一句话定位**：承接首轮监测原题、完整原答与逐次引用，看清客户第一次问 AI 时品牌能否进入候选、点名背调还缺哪些证据，交付可离线打开的 **蓝色光感 HTML 初监诊断报告** 与 **六项优先工作**。
-> **适合谁用**：企业负责人、品牌市场总监与 GEO 服务团队（适合在正式铺内容前完成第一次严谨摸底与竞品信源对标）。
+[**下载新版 Skill ZIP · v2.1.0**](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.1.0.zip)　｜　[复制安装或升级提示词](#安装提示词)　｜　[复制出报告提示词](#使用提示词)　｜　[查看新版截图](#新版示例)
 
-![04 AI营销声誉评估专家头图，展示品牌声誉初监](../../assets/skill-covers/04-brand-assessment.png)
+客户没有点名时，AI 会把你的品牌列入候选吗？客户点名追问费用、交付或售后时，哪些回答会影响选择？用首轮监测资料生成一份**可离线阅读的蓝色光感 HTML 初监报告**，从每条关键判断回查原答，确定接下来优先做的六件事。
 
-![从首次采样原答到品牌声誉评估的流程](assets/guide-workflow.png)
+![04 AI营销声誉评估专家](https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/assets/skill-covers/04-brand-assessment.png)
 
 ## 安装到 WorkBuddy（两种方式任选其一）
 
-### 方式一：下载新版 ZIP 直接上传（推荐新手 · 30 秒搞定）
+**手动上传**　[下载完整 ZIP](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.1.0.zip)，在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择原 ZIP。升级前先将同一技能的旧版本备份到扫描目录之外。到「已安装」搜索 **04Brand Assessment**，确认后直接跳到[第一次怎么用](#第一次怎么用)。
 
-1. [下载新版 Skill ZIP · v2.0.5](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.0.5.zip)
-2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择刚下载的 ZIP。
-3. 打开「已安装」，搜索 **04Brand Assessment**。
-4. 需要使用时，在对话框输入 `/`，选中 **04Brand Assessment**。通过「更多操作 → 添加文件」附上任务资料，再按「[第一次怎么用](#第一次怎么用)」操作。
+**对话安装**　复制下一段给 WorkBuddy。需要能下载 GitHub 文件并在本机运行 Python 3.9 或以上版本。若当前环境无法导入，可按上方步骤手动上传。
 
-### 方式二：复制提示词自动安装（免手动传包）
-
-复制下面整段到 WorkBuddy 对话框发送，将自动拉取已验证的原版稳定包（**v2.0.4**）并完成语法与文件核对，安装后到「已安装」确认名称即可直接使用（与方式一二选一即可，无需重复安装）：
+## 安装提示词
 
 ```text
-帮我安装「AI营销声誉评估专家」，安装后名称为「04Brand Assessment」。
-完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.0.4.zip
+请为 WorkBuddy 安装或升级「AI营销声誉评估专家」v2.1.0，显示名为「04Brand Assessment」，技能 ID 为 ai-marketing-reputation-evaluation-expert。本次只安装和自检，不读取客户资料，不生成客户报告。
 
-下载并解压完整包，保留 SKILL.md 的 UTF-8 无 BOM 格式和包内展示字段，不要照网页重写。已有旧版时，先备份到 skills 扫描目录之外，再完整替换同一技能，避免重复启用。
-只做文件、元数据与 Python 语法检查，不生成报告。
-安装后重新读取实际文件并核对列表：名称为「04Brand Assessment」，说明为「AI营销声誉评估专家：分析品牌在AI里的可见度、推荐与认知缺口，输出初监报告。」。不能观察到实际列表时，分别说明文件检查和注册状态。
-最后用大白话说明要提供什么、能拿到什么，并给一条可复制的使用示例。本次只安装与引导。
+完整安装包
+https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.1.0.zip
+SHA256 清单
+https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/dist/SHA256SUMS
+
+1. 按完整文件名核对 ZIP 的 SHA256。先在临时目录解压，核对 SKILL.md、VERSION、agents、scripts、references 和 assets。校验失败或无法下载时停止，保留现有版本并告诉我如何手动导入。不要按网页重写技能。
+2. 确认 ID 和版本一致，先在解压后的技能根目录运行 python3 -B scripts/deliver.py --self-test。预期 4 题、4 答、8 次有效引用，舆情主题计数为 3 和 2。未通过就不要替换旧版。
+3. 使用 WorkBuddy 支持的方式导入完整目录，保留包内展示字段和资源。同 ID 已安装时先备份到技能扫描目录之外再升级。同版完整则直接复验，遇到更高版本不要降级。不重复安装，不改动其他技能和旧报告。
+4. 从实际安装位置重读版本并重新自检。分别告诉我安装位置、版本、自检结果和「已安装」中的显示名。看不到列表时说明注册状态待确认，告诉我到哪里查。
 ```
-
-## 你会得到什么
-
-一份可离线打开的 **蓝色光感 HTML 初监报告**。报告保留本轮原题、原答和逐次引用，回答四个问题：
-
-- 客户没有点名时，AI 会不会提到品牌，品牌进入前三的情况怎样。
-- 客户主动问品牌时，回答说清了什么，有哪些偏差或缺少原始材料支撑的地方。
-- 同一题组里，竞品为什么容易进入比较，AI 给了什么理由、引用了哪些信源。
-- 下一轮优先补哪些选择理由、案例或说明，怎样用原题检验。
-
-三项基线依次为内容引用率、品牌可见度、品牌前三推荐率。内容引用率表示有效回答中有多少份引用了指定台账内的作品。分子是命中台账的回答份数，分母是本次有效回答总数。有指定台账才核算。品牌可见度使用未点名的原题，推荐率按能核对候选位置的回答计算。点名题保留在品牌核验中。
 
 ## 第一次怎么用
 
-准备品牌和业务范围、本轮原题、完整 AI 回答和逐次引用。若有指定发布台账、已有竞品名单或可核对的企业材料，可一并提供。监测原表已包含的问题、入口和采样日期可直接复用。
+在 WorkBuddy 对话框输入 `/`，选择 **04Brand Assessment**。通过「更多操作 → 添加文件」附上监测原件，再发送下方提示词。品牌、范围和平台在原表里写清楚了就可以直接使用。
+
+| 准备什么 | 具体材料 |
+| --- | --- |
+| 首轮监测原件 | 03 的完整回答与任务记录，或已有的 Excel 原表。保留原题、完整原答、逐次引用、平台、入口、采样时间和回答标识。确认无引用的原答也保留。 |
+| 按需补充 | 同名品牌的主体范围、产品别名、竞品、可核实的企业材料。舆情导出可辅助定位，只有汇总表时无法回查原文。 |
+| 计算内容引用率时补充 | 指定发布台账，包含可核对的作品标题、发布主体和原始链接。未提供也能做其余初监分析。 |
+
+## 使用提示词
 
 ```text
-使用 AI营销声誉评估专家。
-品牌和业务范围：【品牌、产品、市场】
-首次监测原表：【文件或路径】
-指定发布台账：【有就附上】
-本轮最关心的选择问题：【例如品牌自然出现、费用背调】
+请用「04Brand Assessment」处理我附上的首次监测资料，生成一份给品牌负责人的 AI 营销声誉初监报告。仅分析本批资料，不重新采集或上传数据。
 
-请核对原题、原答与逐次引用，区分自然可见和点名核验，给出三项基线、同题组竞品对照、信源分析和六项优先工作。交付一个可离线打开的初监 HTML。
+先从原表确认品牌、业务范围、平台、采样期和别名。按回答身份关联原题、完整回答和逐次引用。缺少必要信息时一次列清，原表已有的信息直接使用。
+
+按内容引用率、品牌可见度、品牌前三推荐率的顺序列出基线，注明各自分子和分母。没有指定发布台账时，内容引用率标为暂不可核算。点名题用于背调，排除在自然可见度之外。只对可核实的候选清单判位。
+
+逐题讲清客户想判断什么、AI 提供了哪些有利信息、缺口在哪里、可能影响哪一步选择。同题比较竞品和信源，区分原答说法与已核实事实。
+
+在整体洞察中复核负面舆情。只统计直接指向本品牌的独立语义片段，合并同一来源中同主题的重叠摘录。有命中时按次数展示「负面舆情主题提及排行」，分列原题、原答、引用标题，能点回原文。平台词事件、主题提及和已证实投诉分开处理。资料缺失与已审阅无命中分别说明。
+
+最后按「看清缺口、形成选择理由、部署与验证」各给两项优先工作，逐项对应前文证据。使用包内蓝色光感母版和生成脚本，保留「@星辰AI营销院」和「星辰AI营销专家团 出品」。核对数据、原文跳转、电脑和手机排版。只交付一个可离线打开的 HTML，说明保存位置和未能完成的检查。
 ```
 
-把需要优先回答的原题、原答位置和证据缺口发给 05 或 07。05 可以据此定文章主题，07 可以据此安排官网栏目。请一并提供核实过的品牌证据。 [跟做三题示例](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/first-project)
+## 新版示例
 
-## Skill 示例
+下图使用包内虚构品牌「远汀协作」的合成样例。两个主题分别有 **3 次、2 次提及**。展开证据即可定位原文，次数反映的是本批资料中直接相关的片段数量，不能据此认定投诉件数。
 
-[![AI营销声誉评估专家整篇报告缩略图](https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/examples/reputation-evaluation-example/full-report-thumbnail.png)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/reputation-evaluation-example/index.html)
+[![新版负面舆情主题提及排行和原文回查](assets/proof/risk-1440.jpg)](assets/proof/risk-1440.jpg)
 
-点击缩略图下载星辰汇AI的真实初监 HTML：10道同题、豆包与DeepSeek共20份原答、255条关联参考资料。[查看完整案例与三张截图解读](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/reputation-evaluation-example)。
-
-本批9道题已点名品牌，唯一未点名周期题的1/1不能外推为服务商选择的自然发现率。无指定发布台账，内容引用率暂不可核算；无可核实序位的推荐名单，前三推荐率暂不可核算。报告明确区分豆包主基线与DeepSeek同题对照。
+[查看手机排版](assets/proof/risk-390.jpg) · [首屏](assets/proof/cover-1440.jpg) · [三项基线](assets/proof/baseline-1440.jpg) · [逐题判断](assets/proof/task-1440.jpg) · [竞品对比](assets/proof/compare-1440.jpg) · [六项优先工作](assets/proof/strategy-1440.jpg)
 
 <details>
-<summary>手动安装、升级与自检</summary>
+<summary>初监工作流程与既有实测案例</summary>
 
-本页 ZIP 为 WorkBuddy 完整安装包。Codex 用户可使用仓库源码完整目录，展示字段由 `agents/openai.yaml` 提供。
+![从首次采样原答到品牌声誉评估的流程](assets/guide-workflow.png)
 
-可用 [SHA256SUMS](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/dist/SHA256SUMS) 核对安装包。将解压后的完整技能目录放进宿主识别的 skills 目录。Codex 用户级目录通常为 `~/.codex/skills/`；WorkBuddy 按自身环境安装并重新加载。升级时先备份旧版。
+[![星辰汇AI既有初监报告缩略图](https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/examples/reputation-evaluation-example/full-report-thumbnail.png)](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/examples/reputation-evaluation-example/index.html)
 
-在技能目录运行以下命令。生成器使用 Python 3，验证器需要当前环境提供 `lxml`。示例配置在技能包内，输出为教学用 HTML。
+[星辰汇AI实测案例与截图解读](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/reputation-evaluation-example)保留原采样时的版本。10 道题、豆包与 DeepSeek 共 20 份原答、255 条关联参考资料。9 道题已点名，剩下 1 道周期题的结果不能外推到服务商选择。缺少指定台账和有序候选清单，内容引用率与前三推荐率均暂不可核算。
 
-```bash
-python3 scripts/render_report.py --input references/demo-report.json --output ./demo.html
-python3 scripts/verify_fixed_metrics.py --html ./demo.html --analysis references/demo-report.json
-python3 scripts/verify_report_contract.py --html ./demo.html --config references/demo-report.json
-```
+把优先问题、原答位置和待核实事实交给 05 策划内容，或交给 07 安排官网栏目。需要复测时保留首轮原件供 06 使用。[跟做三题示例](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/examples/first-project)
 
 </details>
 
-安装显示异常或出现旧拼音名称时，按[统一安装与旧版修复说明](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/workbuddy-installation.md)处理。
+<details>
+<summary>下载校验与本地自检</summary>
+
+[安装包清单](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/dist/workbuddy-packages.json) · [SHA256 校验清单](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/dist/SHA256SUMS) · [安装与旧版修复指南](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/workbuddy-installation.md)
+
+在解压后包含 `SKILL.md` 的目录运行。自检使用合成资料，不访问客户文件。Python 标准库即可完成，已有 lxml 时自动追加结构检查。
+
+```bash
+python3 -B scripts/deliver.py --self-test
+```
+
+[运行与验收](references/run.md) · [原件与指标口径](references/data-contract.md) · [字样与排版](references/proof.md) · [报告底稿配置](references/render-config.md)
+
+Codex 用户可使用本仓库中该专家的完整源码目录。WorkBuddy 请选择页首 ZIP，包内已补齐客户端展示字段。
+
+</details>
 
 ---
 
-[← 上一步：03 平台监测](../ai-marketing-platform-monitor-expert/) · [🏠 返回八大专家总览](../../README.md) · [下一步：05 内容策划 →](../official-geo-article/) · [或并行：07 官网架构 →](../ai-marketing-website-architecture-expert/)
+[← 上一步：03 平台监测](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-platform-monitor-expert/) · [🏠 返回八大专家总览](https://github.com/haoyun8665/ai-brand-marketing-growth) · [下一步：05 内容策划 →](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/official-geo-article/) · [或并行：07 官网架构 →](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-website-architecture-expert/)

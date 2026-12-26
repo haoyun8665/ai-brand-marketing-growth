@@ -31,7 +31,7 @@
 | **AI营销价值场景专家** | [01Brand Value](skills/ai-marketing-value-scenario-expert/) | 品牌、业务和服务资料 | 可离线阅读的品牌价值场景卡（HTML） | 本地免费 |
 | **AI营销意图洞察专家** | [02Brand Discover](skills/geo-intent-discovery/) | 购买场景、业务范围和已有客户问法 | 意图地图报告（HTML）、AI 监测题单（TXT） | 本地免费 |
 | **AI营销平台监测专家** | [03Brand Checker](skills/ai-marketing-platform-monitor-expert/) | 品牌、监测题单和目标平台 | 四平台完整原答、逐次引用、任务与结算回执 | 初始化免费 · 实采按积分 |
-| **AI营销声誉评估专家** | [04Brand Assessment](skills/ai-marketing-reputation-evaluation-expert/) | 首次监测的原题、完整回答和逐次引用 | 蓝光版品牌声誉初监报告（HTML）、六项优先工作 | 本地免费 |
+| **AI营销声誉评估专家** | [04Brand Assessment](skills/ai-marketing-reputation-evaluation-expert/) | 首次监测的原题、完整回答和逐次引用 | 蓝光版品牌声誉初监报告（HTML）、负面舆情主题排行、六项优先工作 | 本地免费 |
 | **AI营销内容策划专家** | [05Brand Create](skills/official-geo-article/) | 优先回答的客户问题和经核实的品牌证据 | 同题五种选型、七段式官方号审阅稿、信源与 FAQ | 本地免费 |
 | **AI营销阶段监测专家** | [06Brand Tracker](skills/ai-marketing-stage-monitor-expert/) | 分阶段的豆包原答、原题和实际发布台账 | 阶段累计监测报告（HTML）、引用与作品 CSV 底稿 | 本地免费 |
 | **AI营销官网架构专家** | [07Brand Website](skills/ai-marketing-website-architecture-expert/) | 经审核的品牌、服务、证据和联系资料 | 响应式官网 HTML、`llms.txt`、`schema.jsonld` | 本地免费 |
@@ -97,11 +97,13 @@
 
 ### 04 · AI营销声誉评估专家
 
-第一次采集完成后，用初监报告看清品牌在未点名需求里有没有被看见、有没有进前三推荐，以及客户点名背调品牌时哪些说法还缺证据。附发布台账后，内容引用率按命中自家内容的回答份数除以有效回答总数计算。
+[**下载 WorkBuddy 安装包 · v2.1.0**](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.1.0.zip) · [安装或升级提示词](skills/ai-marketing-reputation-evaluation-expert/README.md#安装提示词) · [出报告提示词](skills/ai-marketing-reputation-evaluation-expert/README.md#使用提示词)
+
+用首轮原答看清客户未点名时品牌能否进入候选、哪些回答推荐了竞品、点名背调时哪些说法还缺证据。新版将负面舆情按主题排行，分别列出原题、原答和引用标题中的提及，支持回查原文。附指定发布台账后还能计算内容引用率。
 
 ![读取首次原答，复算可见度、前三与引用，判断认知缺口，交付初监报告](skills/ai-marketing-reputation-evaluation-expert/assets/guide-workflow.png)
 
-[安装与用法](skills/ai-marketing-reputation-evaluation-expert/) · [查看星辰汇真实初监报告和截图解读](examples/reputation-evaluation-example/)
+[安装与用法](skills/ai-marketing-reputation-evaluation-expert/) · [新版电脑与手机截图](skills/ai-marketing-reputation-evaluation-expert/README.md#新版示例) · [查看星辰汇真实初监报告和截图解读](examples/reputation-evaluation-example/)
 
 ### 05 · AI营销内容策划专家
 

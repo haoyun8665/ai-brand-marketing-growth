@@ -10,6 +10,8 @@ import json
 import re
 from urllib.parse import urlsplit
 
+from reputation import render_reviews, summarize
+
 ROOT = Path(__file__).resolve().parents[1]
 LABELS = {'citation': '内容引用率', 'visibility': '品牌可见度', 'top3': '品牌前三推荐率'}
 ORDER = ['ai-shift', 'question-purpose', 'priority-findings', 'why-platform',
@@ -285,6 +287,7 @@ def render(config):
     citation_values=config['metrics']['citation']['values']
     if len(products)>1 and not (len(citation_values)==1 and citation_values[0]['status']=='unavailable'):
         assert {v.get('brand_id') for v in citation_values}==product_ids, '多产品已知引用率须分别统计'
+    reputation = summarize(config)
     main = ''
     for section in sections:
         kind = section.get('kind', 'standard')
@@ -296,7 +299,10 @@ def render(config):
             main += strategy_section(section)
         else:
             assert kind == 'standard'
-            main += panel(section, authored(section.get('body_html')))
+            body = authored(section.get('body_html'))
+            if section['id'] == 'overall-review':
+                body += render_reviews(reputation)
+            main += panel(section, body)
     main += register_section(questions, answers) + evidence_section(config)
     hero = config['hero']
     objectives = hero['objectives']
