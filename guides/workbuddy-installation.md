@@ -9,9 +9,9 @@
 | AI营销价值场景专家 | [01Brand Value](../skills/ai-marketing-value-scenario-expert/) | 梳理客户的购买场景，拿到品牌价值场景卡。 | 本地免费 |
 | AI营销意图洞察专家 | [02Brand Discover](../skills/geo-intent-discovery/) | 整理客户怎么问，拿到意图地图和监测题单。 | 本地免费 |
 | AI营销平台监测专家 | [03Brand Checker](../skills/ai-marketing-platform-monitor-expert/) | 实测选定平台的回答和引用。首次使用先做免扣点初始化。 | 初始化免费 · 实采按积分 |
-| AI营销声誉评估专家 | [04Brand Assessment](../skills/ai-marketing-reputation-evaluation-expert/) | [下载 v2.1.0](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.1.0.zip) · [安装或升级提示词](../skills/ai-marketing-reputation-evaluation-expert/README.md#安装提示词) · [初监报告提示词](../skills/ai-marketing-reputation-evaluation-expert/README.md#使用提示词) | 本地免费 |
+| AI营销声誉评估专家 | [04Brand Assessment](../skills/ai-marketing-reputation-evaluation-expert/) | 用首次监测原答生成品牌声誉初监报告。 | 本地免费 |
 | AI营销内容策划专家 | [05Brand Create](../skills/official-geo-article/) | 把一个客户问题写成供审核的官方号 GEO 稿件。 | 本地免费 |
-| AI营销阶段监测专家 | [06Brand Tracker](../skills/ai-marketing-stage-monitor-expert/) | [下载 v1.2.1](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.2.1.zip) · [安装或升级提示词](../skills/ai-marketing-stage-monitor-expert/README.md#workbuddy-install) · [本期周报提示词](../skills/ai-marketing-stage-monitor-expert/README.md#workbuddy-weekly) | 本地免费 |
+| AI营销阶段监测专家 | [06Brand Tracker](../skills/ai-marketing-stage-monitor-expert/) | 用本期采集表、固定题库和发布台账生成周报。 | 本地免费 |
 | AI营销官网架构专家 | [07Brand Website](../skills/ai-marketing-website-architecture-expert/) | 把品牌资料做成可预览、可部署的官网文件和 AI 可读资料。 | 本地免费 |
 | AI营销小程序架构专家 | [08Brand Miniapp](../skills/ai-marketing-miniapp-architecture-expert/) | 优先品牌真图与官网素材，制作白底鲜明、可点击的小程序 Demo；按需交付微信原生工程。 | 本地免费 |
 
@@ -19,14 +19,14 @@
 
 ### 方式一：下载 ZIP 直接上传（最稳妥 · 推荐新手）
 
-1. 点击上表对应的 **Skill**，在详情页顶部点击「下载新版 Skill ZIP」（或「下载 Skill ZIP」）。
+1. 点击上表对应的 **Skill**，在详情页的首次安装区下载 ZIP。
 2. 在 WorkBuddy 客户端依次打开「**专家·技能·连接器 → 技能 → 添加技能 → 上传技能**」，选择刚下载的 ZIP。
 3. 打开「**已安装**」，搜索上表对应的 Skill 名称（如 `01Brand Value`）确认启用。
-4. 进入对话框输入 `/`，选中该 Skill；通过「更多操作 → 添加文件」附上品牌资料，复制详情页的「第一次怎么用」提示词发送即可。
+4. 进入对话框输入 `/`，选中该 Skill；通过「更多操作 → 添加文件」附上所需资料，用自己的话说明任务。需要参考时，展开详情页「安装后怎么用」里的示例。
 
 ### 方式二：复制提示词自动安装（免手动上传）
 
-打开对应的 Skill 详情页，复制「安装 Skill 提示词」整段发到 WorkBuddy 对话框即可。提示词会自动拉取页面锁定的已验证安装包并跑完离线自检；安装后同样在「已安装」中确认名称即可使用（两种方式任选一种，无需重复操作）。
+打开对应的 Skill 详情页，把「首次安装提示词」整段发到 WorkBuddy 对话框。按该 Skill 的说明完成安装和检查后，到「已安装」确认名称。如果对话无法下载或导入，就按方式一手动上传 ZIP。
 
 想试完整流程，可以用同一份三题题单从首轮诊断练到复测。 [跟做三题示例](../examples/first-project/) · [WorkBuddy 技能导入说明](https://cloud.tencent.com/document/product/1831/134432)
 

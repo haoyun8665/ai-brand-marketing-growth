@@ -24,9 +24,9 @@
 
 ## 八个 Skill 一览
 
-**3 步拿走即用**：点下表对应的 **Skill** 链接 → 在详情页顶部**直接下载新版 ZIP** 导入 WorkBuddy（或复制页内已测好的「安装 Skill 提示词」）→ 到 WorkBuddy「已安装」确认名称后，在对话框输入 `/` 即可选用。
+**首次使用** · 点下表的 **Skill** 进入详情页，复制「**首次安装提示词**」到 WorkBuddy，或手动上传 ZIP，两种方式任选一种。在「已安装」中确认后，到对话框输入 `/` 选中该 Skill，附上资料并说明你要做什么。
 
-| 角色 | Skill（点击进入下载与提示词） | 要准备什么 | 会交付什么 | 运行与费用 |
+| 角色 | Skill（点击进入安装页） | 要准备什么 | 会交付什么 | 运行与费用 |
 | --- | --- | --- | --- | --- |
 | **AI营销价值场景专家** | [01Brand Value](skills/ai-marketing-value-scenario-expert/) | 品牌、业务和服务资料 | 可离线阅读的品牌价值场景卡（HTML） | 本地免费 |
 | **AI营销意图洞察专家** | [02Brand Discover](skills/geo-intent-discovery/) | 购买场景、业务范围和已有客户问法 | 意图地图报告（HTML）、AI 监测题单（TXT） | 本地免费 |
@@ -54,7 +54,7 @@
 
 ## 专家使用流程
 
-每张图概览一项 Skill 从输入到交付的四步。点击图下链接即可进入对应专家的安装包、可复制提示词与成品示例。
+每张图概览一项 Skill 从输入到交付的四步。点击图下链接即可进入对应专家的首次安装入口与成品示例。
 
 ### 01 · AI营销价值场景专家
 
@@ -97,7 +97,7 @@
 
 ### 04 · AI营销声誉评估专家
 
-[**下载 WorkBuddy 安装包 · v2.1.0**](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.1.0.zip) · [安装或升级提示词](skills/ai-marketing-reputation-evaluation-expert/README.md#安装提示词) · [出报告提示词](skills/ai-marketing-reputation-evaluation-expert/README.md#使用提示词)
+[**下载 WorkBuddy 安装包 · v2.1.0**](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.1.0.zip) · [首次安装提示词](skills/ai-marketing-reputation-evaluation-expert/README.md#首次安装提示词)
 
 用首轮原答看清客户未点名时品牌能否进入候选、哪些回答推荐了竞品、点名背调时哪些说法还缺证据。新版将负面舆情按主题排行，分别列出原题、原答和引用标题中的提及，支持回查原文。附指定发布台账后还能计算内容引用率。
 
@@ -119,7 +119,7 @@
 
 ![准备豆包原答与发布台账，逐次匹配引用，查看阶段表现，交付阶段报告与 CSV](skills/ai-marketing-stage-monitor-expert/assets/guide-workflow.png)
 
-[下载 WorkBuddy v1.2.1](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.2.1.zip) · [安装或升级提示词](skills/ai-marketing-stage-monitor-expert/README.md#workbuddy-install) · [生成周报提示词](skills/ai-marketing-stage-monitor-expert/README.md#workbuddy-weekly) · [查看两期累计示例（合成数据）](examples/stage-monitor-example/)
+[下载 WorkBuddy v1.2.1](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.2.1.zip) · [首次安装提示词](skills/ai-marketing-stage-monitor-expert/README.md#首次安装提示词) · [查看两期累计示例（合成数据）](examples/stage-monitor-example/)
 
 ### 07 · AI营销官网架构专家
 

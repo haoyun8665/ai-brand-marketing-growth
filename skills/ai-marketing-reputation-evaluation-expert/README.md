@@ -4,19 +4,23 @@
 
 **04Brand Assessment · v2.1.0 · 本地免费运行**
 
-[**下载新版 Skill ZIP · v2.1.0**](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.1.0.zip)　｜　[复制安装或升级提示词](#安装提示词)　｜　[复制出报告提示词](#使用提示词)　｜　[查看新版截图](#新版示例)
+[**下载新版 Skill ZIP · v2.1.0**](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.1.0.zip)　｜　[首次安装提示词](#首次安装提示词)　｜　[查看新版截图](#新版示例)
 
 客户没有点名时，AI 会把你的品牌列入候选吗？客户点名追问费用、交付或售后时，哪些回答会影响选择？用首轮监测资料生成一份**可离线阅读的蓝色光感 HTML 初监报告**，从每条关键判断回查原答，确定接下来优先做的六件事。
 
 ![04 AI营销声誉评估专家](https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/assets/skill-covers/04-brand-assessment.png)
 
-## 安装到 WorkBuddy（两种方式任选其一）
+## 首次安装到 WorkBuddy
 
-**手动上传**　[下载完整 ZIP](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.1.0.zip)，在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择原 ZIP。升级前先将同一技能的旧版本备份到扫描目录之外。到「已安装」搜索 **04Brand Assessment**，确认后直接跳到[第一次怎么用](#第一次怎么用)。
+对话安装与手动上传 ZIP 任选一种。
+
+**手动上传**　[下载完整 ZIP](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.1.0.zip)，在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择原 ZIP。升级前先将同一技能的旧版本备份到扫描目录之外。到「已安装」搜索 **04Brand Assessment**，确认后直接跳到[安装后怎么用](#安装后怎么用)。
 
 **对话安装**　复制下一段给 WorkBuddy。需要能下载 GitHub 文件并在本机运行 Python 3.9 或以上版本。若当前环境无法导入，可按上方步骤手动上传。
 
-## 安装提示词
+<a name="安装提示词"></a>
+
+### 首次安装提示词
 
 ```text
 请为 WorkBuddy 安装或升级「AI营销声誉评估专家」v2.1.0，显示名为「04Brand Assessment」，技能 ID 为 ai-marketing-reputation-evaluation-expert。本次只安装和自检，不读取客户资料，不生成客户报告。
@@ -32,9 +36,11 @@ https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/dist
 4. 从实际安装位置重读版本并重新自检。分别告诉我安装位置、版本、自检结果和「已安装」中的显示名。看不到列表时说明注册状态待确认，告诉我到哪里查。
 ```
 
-## 第一次怎么用
+<a name="第一次怎么用"></a>
 
-在 WorkBuddy 对话框输入 `/`，选择 **04Brand Assessment**。通过「更多操作 → 添加文件」附上监测原件，再发送下方提示词。品牌、范围和平台在原表里写清楚了就可以直接使用。
+## 安装后怎么用
+
+在 WorkBuddy 对话框输入 `/`，选择 **04Brand Assessment**。通过「更多操作 → 添加文件」附上监测原件，然后在同一个对话说明要生成初监报告。品牌、范围和平台在原表里写清楚了就可以直接使用。
 
 | 准备什么 | 具体材料 |
 | --- | --- |
@@ -42,7 +48,10 @@ https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/dist
 | 按需补充 | 同名品牌的主体范围、产品别名、竞品、可核实的企业材料。舆情导出可辅助定位，只有汇总表时无法回查原文。 |
 | 计算内容引用率时补充 | 指定发布台账，包含可核对的作品标题、发布主体和原始链接。未提供也能做其余初监分析。 |
 
-## 使用提示词
+<a name="使用提示词"></a>
+
+<details>
+<summary>查看任务示例 · 生成声誉初监报告</summary>
 
 ```text
 请用「04Brand Assessment」处理我附上的首次监测资料，生成一份给品牌负责人的 AI 营销声誉初监报告。仅分析本批资料，不重新采集或上传数据。
@@ -57,6 +66,8 @@ https://raw.githubusercontent.com/haoyun8665/ai-brand-marketing-growth/main/dist
 
 最后按「看清缺口、形成选择理由、部署与验证」各给两项优先工作，逐项对应前文证据。使用包内蓝色光感母版和生成脚本，保留「@星辰AI营销院」和「星辰AI营销专家团 出品」。核对数据、原文跳转、电脑和手机排版。只交付一个可离线打开的 HTML，说明保存位置和未能完成的检查。
 ```
+
+</details>
 
 ## 新版示例
 

@@ -4,17 +4,21 @@
 
 **06Brand Tracker · v1.2.1 · 本地免费**
 
-给出固定题库、当期豆包采集表和最新发布台账，即可生成一份绿金 AI 营销周报。品牌团队可以看到本期发布了多少内容、哪些作品被反复引用、哪些问题已把品牌排进前三，还能点开对应原答和来源。最终交付 HTML、核对 CSV 和报告 ZIP。
+[下载 WorkBuddy 完整安装包 v1.2.1](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.2.1.zip) · [首次安装提示词](#首次安装提示词)
 
-[下载 WorkBuddy 完整安装包 v1.2.1](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.2.1.zip) · [复制安装或升级提示词](#workbuddy-install) · [复制生成周报提示词](#workbuddy-weekly)
+给出固定题库、当期豆包采集表和最新发布台账，即可生成一份绿金 AI 营销周报。品牌团队可以看到本期发布了多少内容、哪些作品被反复引用、哪些问题已把品牌排进前三，还能点开对应原答和来源。最终交付 HTML、核对 CSV 和报告 ZIP。
 
 ![06 AI营销阶段监测专家](../../assets/skill-covers/06-brand-tracker.png)
 
 <a id="workbuddy-install"></a>
 
-## 在 WorkBuddy 安装或升级
+## 首次安装到 WorkBuddy
 
-可直接下载上面的 ZIP，在 WorkBuddy 的「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」导入。也可把下面一段复制到 WorkBuddy。
+对话安装与手动上传 ZIP 任选一种。手动安装时，下载上方的 ZIP，在 WorkBuddy 的「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」导入。
+
+### 首次安装提示词
+
+首次安装时，把下面一段复制到 WorkBuddy 对话框发送。
 
 ```text
 请从这个 GitHub 地址下载并安装或升级「AI营销阶段监测专家」v1.2.1：
@@ -27,9 +31,12 @@ https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist
 
 <a id="workbuddy-weekly"></a>
 
-## 在 WorkBuddy 生成本期周报
+## 安装后怎么用
 
 在对话框输入 `/` 选择 **06Brand Tracker**，附上本次文件。若采集表已含完整原题，可以直接指明用哪组原题。
+
+<details>
+<summary>查看任务示例 · 生成本期周报</summary>
 
 ```text
 请使用 06Brand Tracker 为【品牌名称】生成截至【监测日期】的本期 AI 营销周报。使用我附上的豆包采集原表、固定题库和最新发布台账，按绿金周报模板交付。
@@ -40,6 +47,8 @@ https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist
 
 交付可离线打开的 HTML、核对 CSV 和报告 ZIP，最后检查中文标题、原答跳转和下载文件。本次统计只用指定批次。
 ```
+
+</details>
 
 若仅替换台账，可直接说「沿用上次的采集原表、题库和排名复核，按这份新台账重算引用并更新发布明细」。需要跨期累计时，明确指定各期原件和截止日。
 
