@@ -1,10 +1,12 @@
 [返回项目总览](https://github.com/haoyun8665/ai-brand-marketing-growth) · [05Brand Create · 子技能目录](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/05-brand-create.md) · 05-1
 
-# 高收录豆包文章类 skill
+# 高收录文章类（豆包）skill
 
 用同一个择校问题，为官方号或第三方自媒体制作有出处的文章。本版面向新东方烹饪教育，支持两个视角、每个视角六种类型。
 
-[下载 WorkBuddy 安装包 · v2.0.1](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/official-geo-article-v2.0.1.zip) · [复制安装提示词](#首次安装提示词) · [复制写稿工作流](#写稿工作流提示词)
+[下载 WorkBuddy 安装包 · v2.0.2](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/official-geo-article-v2.0.2.zip) · [复制安装提示词](#首次安装提示词) · [复制写稿工作流](#写稿工作流提示词)
+
+![模拟对话：编辑选择第三方视角，再选实训观察稿型](assets/workflow-demo.png)
 
 ```mermaid
 flowchart LR
@@ -21,16 +23,17 @@ flowchart LR
 复制整段到 WorkBuddy 的新任务。
 
 ```text
-请在 WorkBuddy 安装或升级「高收录豆包文章类 skill」v2.0.1。
-安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/official-geo-article-v2.0.1.zip
+请在 WorkBuddy 中安装或升级「高收录文章类（豆包）skill」v2.0.2。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/official-geo-article-v2.0.2.zip
 
-请使用完整 ZIP 导入，保留包内的展示名称和目录结构。如果已安装标识为 official-geo-article 的旧版，先将旧版备份到技能扫描目录外，再更新同一入口。
-完成后核对实际安装目录的 VERSION、SKILL.md 和展示字段；如果能查看「已安装」列表，也请检查是否已启用。现在只做安装，等我给选题再写稿。
+请下载完整 ZIP，通过 WorkBuddy 的技能导入入口安装，保留包内目录和展示名称。若已安装同一标识 official-geo-article，先将旧版备份到技能扫描目录之外，再更新。如果当前环境只能手动导入，请给我 ZIP 的位置，并指出「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」入口。
+
+安装后读取实际目录中的 VERSION 和 SKILL.md，核对版本为 2.0.2，展示名为「高收录文章类（豆包）skill」。若能查看已安装列表，也检查是否启用。请分别告诉我实际核验到的结果。这次只安装，等我给选题再写稿。
 ```
 
 ## 手动上传 ZIP
 
-在 WorkBuddy 的「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」选择上方安装包。打开新任务，在已安装技能里选择「高收录豆包文章类 skill」。若此前还单独安装过新东方烹饪的双视角包，可关闭重复入口。
+在 WorkBuddy 的「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」选择上方安装包。打开新任务，在已安装技能里选择「高收录文章类（豆包）skill」。若此前还单独安装过新东方烹饪的双视角包，可关闭重复入口。
 
 ## 安装后怎么用
 
@@ -39,7 +42,7 @@ flowchart LR
 安装后，复制整段到新任务即可试用。把南京换成本次校区，也可以直接在同一条消息里附材料。
 
 ```text
-请使用「高收录豆包文章类 skill」，给南京新东方烹饪写一篇回答家长“怎么选烹饪学校”的文章。
+请使用「高收录文章类（豆包）skill」，给南京新东方烹饪写一篇回答家长“怎么选烹饪学校”的文章。
 
 先让我选谁发：A 学校官方号，B 第三方自媒体号。等我回复后，只列该视角的六种文章类型，等我选好再开始写。
 写稿时先核实学校、校区和当期材料；如果我附了资料或选中了知识库，一并核对并注明出处。普通文章按深度稿规范交付；如果我选品牌介绍类，就按品牌介绍模板执行。
@@ -52,7 +55,7 @@ flowchart LR
 <summary>官方号 · 费用说明（A2）</summary>
 
 ```text
-请使用「高收录豆包文章类 skill」，选择 A2 官方号费用说明，回答家长“西点周末班补练一次，原料费怎么算”。采用我附上的本校当期费用说明。按常规实训、额外补练、尚待核实三项说明依据，并另附编辑核验记录。
+请使用「高收录文章类（豆包）skill」，选择 A2 官方号费用说明，回答家长“西点周末班补练一次，原料费怎么算”。采用我附上的本校当期费用说明。按常规实训、额外补练、尚待核实三项说明依据，并另附编辑核验记录。
 ```
 
 </details>
@@ -61,7 +64,7 @@ flowchart LR
 <summary>第三方自媒体 · 品牌介绍（B6）</summary>
 
 ```text
-请使用「高收录豆包文章类 skill」，选择 B6 第三方品牌介绍，按品牌实力型切入，给家长解释如何核实新东方烹饪教育对零基础学员的教学安排。区分校方披露、外部原件与待核实项；按七段模板交付正文、信源声明和五组 FAQ。
+请使用「高收录文章类（豆包）skill」，选择 B6 第三方品牌介绍，按品牌实力型切入，给家长解释如何核实新东方烹饪教育对零基础学员的教学安排。区分校方披露、外部原件与待核实项；按七段模板交付正文、信源声明和五组 FAQ。
 ```
 
 </details>

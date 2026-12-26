@@ -1,4 +1,4 @@
 interface:
-  display_name: "高收录豆包文章类 skill"
+  display_name: "高收录文章类（豆包）skill"
   short_description: "围绕豆包用户关注的择校问题，先选官方号或自媒体号，再从六种文章类型中选稿。当前内容适配新东方烹饪教育。"
-  default_prompt: "使用「高收录豆包文章类 skill」给南京新东方烹饪写一篇择校文章。先让我选谁发，再选文章类型。"
+  default_prompt: "使用「高收录文章类（豆包）skill」给南京新东方烹饪写一篇择校文章。先让我选谁发，再选文章类型。"

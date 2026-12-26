@@ -42,12 +42,12 @@
   {
     "step": "05",
     "id": "official-geo-article",
-    "title": "高收录豆包文章类 skill",
+    "title": "高收录文章类（豆包）skill",
     "description": "围绕豆包用户关注的择校问题，先选官方号或自媒体号，再从六种文章类型中选稿。当前内容适配新东方烹饪教育。",
-    "version": "2.0.1",
-    "archive": "official-geo-article-v2.0.1.zip",
-    "files": 20,
-    "sha256": "2747308e8ba960ebf6fb365a5d62ea7609c9af69fbaf42251237d744cf322bcb"
+    "version": "2.0.2",
+    "archive": "official-geo-article-v2.0.2.zip",
+    "files": 21,
+    "sha256": "a21477c6991f6a3a93cbc812e08bc12daf1d28e4949d8c5b1587e6f227811795"
   },
   {
     "step": "06",

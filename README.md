@@ -32,7 +32,7 @@
 | **AI营销意图洞察专家** | [02Brand Discover](skills/geo-intent-discovery/) | 购买场景、业务范围和已有客户问法 | 意图地图报告（HTML）、AI 监测题单（TXT） | 本地免费 |
 | **AI营销平台监测专家** | [03Brand Checker](skills/ai-marketing-platform-monitor-expert/) | 品牌、监测题单和目标平台 | 四平台完整原答、逐次引用、任务与结算回执 | 初始化免费 · 实采按积分 |
 | **AI营销声誉评估专家** | [04Brand Assessment](skills/ai-marketing-reputation-evaluation-expert/) | 首次监测的原题、完整回答和逐次引用 | 蓝光版品牌声誉初监报告（HTML）、负面舆情主题排行、六项优先工作 | 本地免费 |
-| **AI营销内容策划专家** | [05Brand Create](guides/05-brand-create.md) | 内容目标、发布平台、读者问题及可用资料 | 按任务选择文章类、豆包非文章类或刺激平台内容生产子技能 | 本地免费 |
+| **AI营销内容策划专家** | [05Brand Create](guides/05-brand-create.md) | 内容目标、发布平台、读者问题及可用资料 | 按平台与内容形式选择子技能：豆包文章、豆包非文章，或 Deepseek／元宝／千问内容 | 本地免费 |
 | **AI营销阶段监测专家** | [06Brand Tracker](skills/ai-marketing-stage-monitor-expert/) | 本期豆包采集原表、固定题库、最新发布台账 | 绿金 AI 营销周报（HTML）、核对 CSV 和 ZIP；可按需跨期累计 | 本地免费 |
 | **AI营销官网架构专家** | [07Brand Website](skills/ai-marketing-website-architecture-expert/) | 经审核的品牌、服务、证据和联系资料 | 响应式官网 HTML、`llms.txt`、`schema.jsonld` | 本地免费 |
 | **AI营销小程序架构专家** | [08Brand Miniapp](skills/ai-marketing-miniapp-architecture-expert/) | 品牌与业务资料、视觉参考、关键操作和交付要求 | 白底鲜明、基于真实品牌素材的小程序 Demo、源码与素材；按需交付微信原生工程 | 本地免费 |
@@ -109,7 +109,7 @@
 
 进入 **05Brand Create** 后按任务选择子技能。目前第一款已上线，可在子技能详情页复制安装提示词和写稿工作流；第二、第三款待上传。
 
-[进入 05Brand Create · 查看三款子技能](guides/05-brand-create.md)
+[进入 05Brand Create · 查看三款子技能](guides/05-brand-create.md) · [复制文章类安装提示词](guides/05-brand-create.md#install-05-1)
 
 ### 06 · AI营销阶段监测专家
 
