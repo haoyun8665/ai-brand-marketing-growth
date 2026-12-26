@@ -2,7 +2,7 @@
 
 # WorkBuddy 安装与升级
 
-每个 Skill 都有独立安装包，可按需单独安装，也可全部装齐串联使用。第一次使用 WorkBuddy 的同学，请先下载并安装桌面客户端：[前往 WorkBuddy 官网下载](https://www.workbuddy.cn/)。
+这套系统有 8 个工作环节、10 个可独立安装的 Skill。先选要做的任务，只安装这一项即可开始。第一次使用，请先下载并安装桌面客户端。[前往 WorkBuddy 官网下载](https://www.workbuddy.cn/)
 
 | 角色 | Skill（点击进入下载页） | 第一次装好能做什么 | 运行与费用 |
 | --- | --- | --- | --- |
@@ -10,7 +10,7 @@
 | AI营销意图洞察专家 | [02Brand Discover](../skills/geo-intent-discovery/) | 整理客户怎么问，拿到意图地图和监测题单。 | 本地免费 |
 | AI营销平台监测专家 | [03Brand Checker](../skills/ai-marketing-platform-monitor-expert/) | 实测选定平台的回答和引用。首次使用先做免扣点初始化。 | 初始化免费 · 实采按积分 |
 | AI营销声誉评估专家 | [04Brand Assessment](../skills/ai-marketing-reputation-evaluation-expert/) | 用首次监测原答生成品牌声誉初监报告。 | 本地免费 |
-| AI营销内容策划专家 | [05Brand Create](05-brand-create.md) | 从三款子技能中选择任务，再进入已上线子技能的安装页。 | 本地免费 |
+| AI营销内容策划专家 | [05Brand Create](05-brand-create.md) | 按文章、图集与口播、三平台内容选一款单独安装。 | 本地免费 |
 | AI营销阶段监测专家 | [06Brand Tracker](../skills/ai-marketing-stage-monitor-expert/) | 用本期采集表、固定题库和发布台账生成周报。 | 本地免费 |
 | AI营销官网架构专家 | [07Brand Website](../skills/ai-marketing-website-architecture-expert/) | 把品牌资料做成可预览、可部署的官网文件和 AI 可读资料。 | 本地免费 |
 | AI营销小程序架构专家 | [08Brand Miniapp](../skills/ai-marketing-miniapp-architecture-expert/) | 优先品牌真图与官网素材，制作白底鲜明、可点击的小程序 Demo；按需交付微信原生工程。 | 本地免费 |
@@ -19,16 +19,20 @@
 
 ### 方式一：下载 ZIP 直接上传（最稳妥 · 推荐新手）
 
-1. 点击上表对应的 **Skill**，在详情页的首次安装区下载 ZIP。
+1. 点击上表对应的 **Skill**，在详情页的首次安装区下载 ZIP。选择 05 时，先打开对应子技能的安装区。
 2. 在 WorkBuddy 客户端依次打开「**专家·技能·连接器 → 技能 → 添加技能 → 上传技能**」，选择刚下载的 ZIP。
 3. 打开「**已安装**」，搜索上表对应的 Skill 名称（如 `01Brand Value`）确认启用。
 4. 进入对话框输入 `/`，选中该 Skill；通过「更多操作 → 添加文件」附上所需资料，用自己的话说明任务。需要参考时，展开详情页「安装后怎么用」里的示例。
 
-### 方式二：复制提示词自动安装（免手动上传）
+### 方式二：复制首次安装提示词
 
 打开对应的 Skill 详情页，把「首次安装提示词」整段发到 WorkBuddy 对话框。按该 Skill 的说明完成安装和检查后，到「已安装」确认名称。如果对话无法下载或导入，就按方式一手动上传 ZIP。
 
-想试完整流程，可以用同一份三题题单从首轮诊断练到复测。 [跟做三题示例](../examples/first-project/) · [WorkBuddy 技能导入说明](https://cloud.tencent.com/document/product/1831/134432)
+#### 两种入口的版本怎么选
+
+01、02、03、07 的首次安装提示词锁定各自页面标注的稳定版本，手动 ZIP 提供该页列出的更新版本。按你的需要选一种，导入后在「已安装」核对显示名及实际版本。
+
+[用三题模拟资料练复测](../examples/first-project/) · [WorkBuddy 技能导入说明](https://cloud.tencent.com/document/product/1831/134432)
 
 ## 03 Brand Checker 首次使用
 
