@@ -7,7 +7,7 @@
 | 子技能 | 适用任务 | 状态 |
 | --- | --- | --- |
 | 05-1 · 高收录文章类（豆包）skill | 面向豆包相关问题，把品牌和校区证据写成文章。 | [使用说明](../skills/official-geo-article/) · [安装提示词](#install-05-1) |
-| 05-2 · 高收录非文章类（豆包）skill | 面向豆包的非文章类内容生产。 | 待上传 |
+| 05-2 · 高收录非文章类（豆包）skill | 抖音高清图集、口播与配套官网内容。 | [使用说明](../skills/doubao-nonarticle-studio/) · [安装提示词](#install-05-2) |
 | 05-3 · 高收录内容类（Deepseek、元宝、千问）skill | 面向 Deepseek、元宝、千问的内容生产。 | 待上传 |
 
 ## 05-1 · 高收录文章类（豆包）skill
@@ -49,7 +49,29 @@
 
 ## 05-2 · 高收录非文章类（豆包）skill
 
-用于面向豆包的非文章内容。具体支持的内容形式、输入材料、交付示例和安装提示词，将随这款 Skill 的安装包补齐。
+**适合谁用**　为品牌、产品或校区制作抖音图集、短视频口播，或需要配套官网内容的编辑。
+
+**怎么开始**　给出品牌或校区全称，说明希望读者看完能做什么选择。已有课程表、产品资料、可访问的 IMA 知识库或豆包实测问题，可以随任务附上。
+
+**交付什么**　抖音高清 PNG 图集和可编辑图稿、作品标题、发布文案与话题，以及口播逐字稿。官网可按需生成主体介绍、选型与报价、单题问答或产品线总览。整批交付附发布计划。
+
+<a id="install-05-2"></a>
+
+### 首次安装提示词
+
+复制下面整段到 WorkBuddy 新任务，也可以[直接下载完整 ZIP · v1.0.0](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/doubao-nonarticle-studio-v1.0.0.zip)手动上传。
+
+```text
+请在 WorkBuddy 中安装或升级「高收录非文章类（豆包）skill」v1.0.0。
+完整安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/doubao-nonarticle-studio-v1.0.0.zip
+使用 WorkBuddy 的技能导入入口，保留技能标识 doubao-nonarticle-studio。安装后读取 VERSION 和 SKILL.md，核对版本 1.0.0 和展示名「高收录非文章类（豆包）skill」，告诉我是否已启用。
+```
+
+### 安装后试用
+
+```text
+请使用「高收录非文章类（豆包）skill」，给郑州新东方烹饪学校做一套家长看校用的抖音图集。第一张列出金典总厨六阶段训练，后两张讲到校看什么、怎样核实学生分工。请核对校区资料，直接交付高清图片和作品文案。
+```
 
 ## 05-3 · 高收录内容类（Deepseek、元宝、千问）skill
 

@@ -50,6 +50,16 @@
     "sha256": "a21477c6991f6a3a93cbc812e08bc12daf1d28e4949d8c5b1587e6f227811795"
   },
   {
+    "step": "05-2",
+    "id": "doubao-nonarticle-studio",
+    "title": "高收录非文章类（豆包）skill",
+    "description": "将品牌、产品或校区资料制成抖音高清信息图集、作品文案和口播逐字稿，并生成配套官网页面与发布计划。",
+    "version": "1.0.0",
+    "archive": "doubao-nonarticle-studio-v1.0.0.zip",
+    "files": 18,
+    "sha256": "5c0a8a9ad984e6b05f7636baa2d1b09a0b41f4b3c605721e483037c099dbfae6"
+  },
+  {
     "step": "06",
     "id": "ai-marketing-stage-monitor-expert",
     "title": "06Brand Tracker",

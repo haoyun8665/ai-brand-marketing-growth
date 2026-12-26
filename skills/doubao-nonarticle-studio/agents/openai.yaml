@@ -1,0 +1,4 @@
+interface:
+  display_name: "高收录非文章类（豆包）skill"
+  short_description: "制作抖音高清信息图集、口播与配套官网内容"
+  default_prompt: "使用 $doubao-nonarticle-studio，根据本次品牌和选题制作抖音与官网内容。"
