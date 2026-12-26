@@ -1,24 +1,70 @@
 [返回项目总览](https://github.com/haoyun8665/ai-brand-marketing-growth) · 第 05 项
 
-# 豆包文章类内容生产
+# 高收录豆包文章类 skill
 
 用同一个择校问题，为官方号或第三方自媒体制作有出处的文章。本版面向新东方烹饪教育，支持两个视角、每个视角六种类型。
 
-**[下载 WorkBuddy 安装包 · v2.0.0](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/official-geo-article-v2.0.0.zip)**
+[下载 WorkBuddy 安装包 · v2.0.1](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/official-geo-article-v2.0.1.zip) · [复制安装提示词](#首次安装提示词) · [复制写稿工作流](#写稿工作流提示词)
+
+```mermaid
+flowchart LR
+    A["输入校区、读者问题"] --> B["选择发布视角"]
+    B --> C["官方号 · 六类稿型"]
+    B --> D["第三方自媒体 · 六类稿型"]
+    C --> E["核对原件与数据"]
+    D --> E
+    E --> F["交付文章与编辑核验记录"]
+```
 
 ## 首次安装提示词
 
+复制整段到 WorkBuddy 的新任务。
+
 ```text
-请安装「豆包文章类内容生产」。下载完整包 https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/official-geo-article-v2.0.0.zip ，解压到 WorkBuddy 技能目录。如同一标识 official-geo-article 已装过旧版，先备份到技能扫描目录外，再完整替换。确认安装版本为 2.0.0。
+请在 WorkBuddy 安装或升级「高收录豆包文章类 skill」v2.0.1。
+安装包：https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/official-geo-article-v2.0.1.zip
+
+请使用完整 ZIP 导入，保留包内的展示名称和目录结构。如果已安装标识为 official-geo-article 的旧版，先将旧版备份到技能扫描目录外，再更新同一入口。
+完成后核对实际安装目录的 VERSION、SKILL.md 和展示字段；如果能查看「已安装」列表，也请检查是否已启用。现在只做安装，等我给选题再写稿。
 ```
 
 ## 手动上传 ZIP
 
-在 WorkBuddy 的「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」选择上方安装包。打开新任务，在已安装技能里选择「豆包文章类内容生产」。若此前还单独安装过新东方烹饪的双视角包，可关闭重复入口。
+在 WorkBuddy 的「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」选择上方安装包。打开新任务，在已安装技能里选择「高收录豆包文章类 skill」。若此前还单独安装过新东方烹饪的双视角包，可关闭重复入口。
 
 ## 安装后怎么用
 
-输入「给南京新东方烹饪写一篇择校文章」。先回复 A（官方号）或 B（第三方），然后回复文章类型编号。已决定题型时可直接输入「B6，给家长写一篇品牌介绍，按品牌实力型展开」。
+### 写稿工作流提示词
+
+安装后，复制整段到新任务即可试用。把南京换成本次校区，也可以直接在同一条消息里附材料。
+
+```text
+请使用「高收录豆包文章类 skill」，给南京新东方烹饪写一篇回答家长“怎么选烹饪学校”的文章。
+
+先让我选谁发：A 学校官方号，B 第三方自媒体号。等我回复后，只列该视角的六种文章类型，等我选好再开始写。
+写稿时先核实学校、校区和当期材料；如果我附了资料或选中了知识库，一并核对并注明出处。普通文章按深度稿规范交付；如果我选品牌介绍类，就按品牌介绍模板执行。
+交付可直接排版的 Markdown 正文、备选标题和单独的编辑核验记录。
+```
+
+已选好视角和类型时，也可以直接复制下列提示词。
+
+<details>
+<summary>官方号 · 费用说明（A2）</summary>
+
+```text
+请使用「高收录豆包文章类 skill」，选择 A2 官方号费用说明，回答家长“西点周末班补练一次，原料费怎么算”。采用我附上的本校当期费用说明。按常规实训、额外补练、尚待核实三项说明依据，并另附编辑核验记录。
+```
+
+</details>
+
+<details>
+<summary>第三方自媒体 · 品牌介绍（B6）</summary>
+
+```text
+请使用「高收录豆包文章类 skill」，选择 B6 第三方品牌介绍，按品牌实力型切入，给家长解释如何核实新东方烹饪教育对零基础学员的教学安排。区分校方披露、外部原件与待核实项；按七段模板交付正文、信源声明和五组 FAQ。
+```
+
+</details>
 
 ## 客户会怎样选
 

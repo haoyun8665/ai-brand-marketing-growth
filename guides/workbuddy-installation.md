@@ -10,7 +10,7 @@
 | AI营销意图洞察专家 | [02Brand Discover](../skills/geo-intent-discovery/) | 整理客户怎么问，拿到意图地图和监测题单。 | 本地免费 |
 | AI营销平台监测专家 | [03Brand Checker](../skills/ai-marketing-platform-monitor-expert/) | 实测选定平台的回答和引用。首次使用先做免扣点初始化。 | 初始化免费 · 实采按积分 |
 | AI营销声誉评估专家 | [04Brand Assessment](../skills/ai-marketing-reputation-evaluation-expert/) | 用首次监测原答生成品牌声誉初监报告。 | 本地免费 |
-| 豆包文章类内容生产 | [05 · 双视角文章](../skills/official-geo-article/) | 官方或第三方视角，六类文章可选。 | 本地免费 |
+| 高收录豆包文章类 skill | [05 · 双视角文章](../skills/official-geo-article/) | 官方或第三方视角，六类文章可选。 | 本地免费 |
 | AI营销阶段监测专家 | [06Brand Tracker](../skills/ai-marketing-stage-monitor-expert/) | 用本期采集表、固定题库和发布台账生成周报。 | 本地免费 |
 | AI营销官网架构专家 | [07Brand Website](../skills/ai-marketing-website-architecture-expert/) | 把品牌资料做成可预览、可部署的官网文件和 AI 可读资料。 | 本地免费 |
 | AI营销小程序架构专家 | [08Brand Miniapp](../skills/ai-marketing-miniapp-architecture-expert/) | 优先品牌真图与官网素材，制作白底鲜明、可点击的小程序 Demo；按需交付微信原生工程。 | 本地免费 |

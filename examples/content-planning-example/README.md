@@ -1,6 +1,6 @@
-> 历史示例用于复盘旧版官方号稿件。当前第 05 项请进入[豆包文章类内容生产](../../skills/official-geo-article/)。
+> 历史示例用于复盘旧版官方号稿件。当前第 05 项请进入[高收录豆包文章类 skill](../../skills/official-geo-article/)。
 
-[← 返回八大专家总览](../../README.md) · [前往豆包文章类内容生产下载与用法 →](../../skills/official-geo-article/)
+[← 返回八大专家总览](../../README.md) · [前往高收录豆包文章类 skill下载与用法 →](../../skills/official-geo-article/)
 
 # Skill 示例 · AI营销内容策划专家
 

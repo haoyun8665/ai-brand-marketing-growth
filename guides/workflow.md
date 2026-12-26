@@ -43,9 +43,9 @@
 - **交给 05 / 07 / 06** 每个改进动作至少附原题、原答定位、缺少的事实或资料、优先级。05 用于选题，07 用于安排官网栏目与证据。为 06 保留首轮同题豆包原件和抽样范围作为可选前测。
 - **验收** 在技能目录用 `python3 -B scripts/deliver.py --self-test` 自检。正式报告使用同一入口生成并用 `--check` 复验。Python 3.9 以上版本支持标准库模式，已有 `lxml` 时追加两项结构检查。回到原件抽核推荐判位、台账归属与舆情片段，实测电脑和手机排版。[入口与样例命令](../skills/ai-marketing-reputation-evaluation-expert/) · [数据契约](../skills/ai-marketing-reputation-evaluation-expert/references/data-contract.md) · [报告配置](../skills/ai-marketing-reputation-evaluation-expert/references/render-config.md)
 
-## 05 · 豆包文章类内容生产
+## 05 · 高收录豆包文章类 skill
 
-选择账号视角和稿型后，按授权范围查校区公开资料、知识库和附件，交付正文、FAQ 和编辑复核记录。当前版本使用新东方烹饪教育的行业口径。品牌介绍类另按七段母版审校。实际发布后把文章链接、题号和发布账号记入台账，供 06 复测。[技能与安装](../skills/official-geo-article/)
+选择账号视角和稿型后，按授权范围查校区公开资料、知识库和附件，交付正文、FAQ 和编辑复核记录。当前版本使用新东方烹饪教育的行业口径。品牌介绍类另按七段母版审校。实际发布后把文章链接、题号和发布账号记入台账，供 06 复测。[技能与安装](../skills/official-geo-article/) · [复制完整写稿工作流](../skills/official-geo-article/README.md#写稿工作流提示词)
 
 ## 06 · Brand Tracker
 
