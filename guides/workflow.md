@@ -52,10 +52,9 @@
 
 ## 06 · Brand Tracker
 
-- **客户得到** 各阶段的豆包累计报告、可回查的 CSV 底稿、持续被引用的作品和仍需补证据的问题。团队引用份额按台账命中的引用次数除以全部引用次数计算。做前后比较时使用同一组原题、平台、入口和分母。
-- **输入与处理** 宿主读取原件后组装 `normalized.json`，包含 `questions`、`phases[].answers[]`、`ledger` 与可选 `baseline`。保留稳定回答 ID 和每条引用记录。标明缺正文、其他平台、重叠导出和台账范围。用统计脚本生成 `analysis.json`，以本批证据组织 `editorial.json`，再渲染报告。
-- **交回 05 / 07** 提供题号、代表性原答、命中作品、缺失证据和下一轮验证动作。判断变化时先核对题组、入口、采样设计及分母。缺少对照时可报告阶段样本与引用出现。
-- **验收** 核对全量引用、台账命中、作品记录、问题覆盖与各期累计能勾稽，关键说法可回到原件。用 `verify_report.py` 核验报告与底稿。[入口与自检](../skills/ai-marketing-stage-monitor-expert/) · [数据契约](../skills/ai-marketing-stage-monitor-expert/references/data-contract.md) · [可复现的两期样例](../examples/stage-monitor-example/)
+- **输入**　固定题库、当期豆包采集表、最新发布台账。逐答核对正文和推荐名单，按原链接或平台作品 ID 核对每次引用。
+- **交付**　绿金 HTML 周报、可回查的 CSV 和报告 ZIP。并列展示内容引用率、品牌可见度和前三推荐率，各附实际分母。明确要求跨期累计时再使用分期原件。
+- **验收**　从命中作品回到引用原表，从逐题最佳名次回到 APP／WEB 原答；用缺测入口矩阵核对计划与有效回答数。周报生成时自动运行周报校验。发现竞品领先时，把原题、原答和还需补强的材料交回 05 或 07。[周报工作流](../skills/ai-marketing-stage-monitor-expert/references/weekly-workflow.md) · [多阶段统计](../skills/ai-marketing-stage-monitor-expert/references/data-contract.md)
 
 ## 07 · Brand Website
 

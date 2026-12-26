@@ -11,7 +11,7 @@
 | AI营销平台监测专家 | [03Brand Checker](../skills/ai-marketing-platform-monitor-expert/) | 实测选定平台的回答和引用。首次使用先做免扣点初始化。 | 初始化免费 · 实采按积分 |
 | AI营销声誉评估专家 | [04Brand Assessment](../skills/ai-marketing-reputation-evaluation-expert/) | [下载 v2.1.0](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-reputation-evaluation-expert-v2.1.0.zip) · [安装或升级提示词](../skills/ai-marketing-reputation-evaluation-expert/README.md#安装提示词) · [初监报告提示词](../skills/ai-marketing-reputation-evaluation-expert/README.md#使用提示词) | 本地免费 |
 | AI营销内容策划专家 | [05Brand Create](../skills/official-geo-article/) | 把一个客户问题写成供审核的官方号 GEO 稿件。 | 本地免费 |
-| AI营销阶段监测专家 | [06Brand Tracker](../skills/ai-marketing-stage-monitor-expert/) | 将分期豆包原答和发布台账核对，定位被引用的作品。 | 本地免费 |
+| AI营销阶段监测专家 | [06Brand Tracker](../skills/ai-marketing-stage-monitor-expert/) | [下载 v1.2.1](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.2.1.zip) · [安装或升级提示词](../skills/ai-marketing-stage-monitor-expert/README.md#workbuddy-install) · [本期周报提示词](../skills/ai-marketing-stage-monitor-expert/README.md#workbuddy-weekly) | 本地免费 |
 | AI营销官网架构专家 | [07Brand Website](../skills/ai-marketing-website-architecture-expert/) | 把品牌资料做成可预览、可部署的官网文件和 AI 可读资料。 | 本地免费 |
 | AI营销小程序架构专家 | [08Brand Miniapp](../skills/ai-marketing-miniapp-architecture-expert/) | 优先品牌真图与官网素材，制作白底鲜明、可点击的小程序 Demo；按需交付微信原生工程。 | 本地免费 |
 

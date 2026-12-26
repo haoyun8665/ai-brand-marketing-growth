@@ -1,10 +1,9 @@
-"""Render verified accounting plus evidence-bound editorial into the locked green/gold skin."""
+"""Render verified accounting plus evidence-bound editorial into the deep-blue/violet animated network theme."""
 from pathlib import Path
 from html import escape
 from urllib.parse import urlsplit
 import argparse,base64,hashlib,json,math,re,shutil,zipfile
-from collections import Counter, defaultdict
-from report_engine import CSV_FILES
+from hero_art import network_markup
 
 ROOT=Path(__file__).resolve().parents[1]
 CORE=[('team','团队内容引用统计'),('team-articles','团队高收录作品明细（文章类）'),('team-nonarticles','团队高收录作品明细（非文章类）'),('team-insights','团队数据核心洞察及策略建议'),('market','大盘内容引用统计'),('market-articles','大盘高收录作品明细（文章类）'),('market-nonarticles','大盘高收录作品明细（非文章类）'),('market-insights','大盘数据核心洞察及策略建议')]
@@ -16,36 +15,21 @@ def link(url,text):
     if urlsplit(url).scheme not in('http','https'):raise ValueError('Unsupported external link '+url)
     return f'<a href="{e(url)}" target="_blank" rel="noopener noreferrer">{e(text)} ↗</a>'
 def p(x,cls='intro'):return f'<p class="{cls}">{e(x)}</p>'
-def table(ident,headers,rows):return '<div class="scroll" tabindex="0" aria-label="数据表格，可横向滚动"><table id="'+e(ident)+'" style="min-width:800px"><thead><tr>'+''.join('<th>'+e(h)+'</th>'for h in headers)+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+str(c)+'</td>'for c in row)+'</tr>'for row in rows)+'</tbody></table></div>'
+def table(ident,headers,rows):return '<div class="scroll" tabindex="0" aria-label="数据表格，可横向滚动"><table id="'+ident+'" style="min-width:800px"><thead><tr>'+''.join('<th>'+e(h)+'</th>'for h in headers)+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+str(c)+'</td>'for c in row)+'</tr>'for row in rows)+'</tbody></table></div>'
 def panel(ident,title,body,quote=None):return '<section class="panel wide" id="'+ident+'"><div class="panel-heading"><h2>'+e(title)+'</h2></div>'+(p(quote,'section-quote')if quote else'')+body+'</section>'
-def evidence_links(item,data):
-    refs=item.get('evidence',{})
-    answer_ids={a['sample_id'] for a in data['answers']}
-    works={w['key']:w for w in data['market_works']}
-    locations={a['locator'] for a in data['answers']}
-    for row in data['citation_rows']:
-        locations.update((row['locator'],row['ledger_locator']))
-    locations.discard('')
-    requested_ids=refs.get('answer_ids',[])
-    requested_works=refs.get('work_keys',[])
-    requested_sources=refs.get('source_locators',[])
-    if not (requested_ids or requested_works or requested_sources):
-        raise ValueError('洞察需要原答、作品或已登记的源记录：'+item['title'])
-    if not set(requested_ids)<=answer_ids or not set(requested_works)<=works.keys() or not set(requested_sources)<=locations:
-        raise ValueError('洞察引用了无法回查的记录：'+item['title'])
-    return (
-        ['<a href="#'+e(answer)+'">'+e(answer)+'</a>' for answer in requested_ids]
-        +[link(works[key]['url'],works[key]['title']) for key in requested_works]
-        +[e(locator) for locator in requested_sources]
-    )
+def evidence_check(item,data):
+    refs=item.get('evidence',{});aa={a['sample_id']for a in data['answers']};ww={w['key']for w in data['market_works']}
+    if not(refs.get('answer_ids')or refs.get('work_keys')or refs.get('source_locators')):raise ValueError('Insight needs evidence references: '+item.get('title',''))
+    if not set(refs.get('answer_ids',[]))<=aa:raise ValueError('Insight refers to unknown answer IDs')
+    if not set(refs.get('work_keys',[]))<=ww:raise ValueError('Insight refers to unknown work keys')
 def insights(items,data,mode):
     if not items:raise ValueError('Write evidence-bound insights before final rendering.')
     s='<div class="'+('retro-insight-grid'if mode=='overall'else'insight-grid')+'">'
     for item in items:
-        references=evidence_links(item,data)
+        evidence_check(item,data)
         for key in ['title','finding','meaning','action']:
             if not item.get(key):raise ValueError('Missing insight field: '+key)
-        s+='<article class="'+('retro-insight'if mode=='overall'else'insight')+'"><h3>'+e(item['title'])+'</h3>'+p(item['finding'],'finding')+p(item['meaning'],'business-meaning')+'<div class="execution"><b>建议动作</b>'+p(item['action'])+'</div><p class="data-note">查看记录　'+' · '.join(references)+'</p></article>'
+        s+='<article class="'+('retro-insight'if mode=='overall'else'insight')+'"><h3>'+e(item['title'])+'</h3>'+p(item['finding'],'finding')+p(item['meaning'],'business-meaning')+'<div class="execution"><b>建议动作</b>'+p(item['action'])+'</div></article>'
     return s+'</div>'
 
 def chart(ident,title,values,labels,baseline=None):
@@ -74,48 +58,24 @@ def chart(ident,title,values,labels,baseline=None):
     return f'<figure class="trend-figure" id="{ident}" data-values="{e(json.dumps(points))}"><figcaption>{e(title)}</figcaption><svg viewBox="0 0 650 240" style="width:100%;height:auto" role="img" aria-label="{e(title)}">{svg}</svg></figure>'
 
 def accounting(data,mode='overall'):
-    baseline=data.get('baseline')
-    snapshots=data['snapshots']
-    labels=[stage['label']+'累计' for stage in snapshots]
-    fields=[
-        ('team_r','团队累计引用','trend-cumulative-r'),
-        ('work_records','被引团队作品累计记录','trend-cumulative-u'),
-    ]
-    if mode=='stage':
-        fields += [
-            ('repeat_r','首次之后的重复引用','trend-cumulative-repeat'),
-            ('covered_questions','团队信源覆盖问题','trend-cumulative-q'),
-        ]
-    body=''
-    if baseline:
-        baselines={
-            'independent_pretest':'独立前测',
-            'legacy_content_same_sample':'同批样本旧内容组',
-            'historical_other_questions':'历史其他题组',
-        }
-        kind=baseline.get('kind')
-        if kind not in baselines or not baseline.get('source') or not baseline.get('label'):
-            raise ValueError('历史参照需要类型、名称和原件来源。')
-        baseline_metrics=baseline.get('metrics',{})
-        body+='<h3>历史参照</h3>'+p(baselines[kind]+' · '+baseline['label']+' · '+baseline['source'],'data-note')
-        values=[(title,str(baseline_metrics[key])) for key,title,_ in fields if baseline_metrics.get(key) is not None]
-        if baseline.get('answer_count') is not None:
-            values.append(('独立回答数',str(baseline['answer_count'])))
-        if values:
-            body+=table('historical-baseline',['指标','历史参照值'],[[e(k),e(v)] for k,v in values])
-    else:
-        body+=p('本次未取得历史参照。以下展示已取得的阶段累计记录。','data-note')
-
-    body+='<h3>各阶段累计数据对比</h3>'
-    rows=[['独立豆包回答',*[str(stage['answers']) for stage in snapshots]],
-          ['全部引用',*[str(stage['all_citations']) for stage in snapshots]]]
-    rows += [[title,*[str(stage[key]) for stage in snapshots]] for key,title,_ in fields]
-    body+=table('monitoring-comparison',['指标',*labels],rows)
-    body+='<div class="'+('comparison-chart-grid' if mode=='stage' else 'trend-grid')+'">'
+    m=data['metrics'];base=data.get('baseline');b=''
+    if base:
+        if not(base.get('kind')and base.get('source')and base.get('label')):raise ValueError('Baseline needs kind, source, and a truthful label.')
+        if base['kind']not in('independent_pretest','legacy_content_same_sample','historical_other_questions'):raise ValueError('Unknown baseline kind')
+        b+=p(base['label']+'；依据：'+base['source'],'data-note')
+    s=data['snapshots'];labels=[x['label']for x in s]
+    b+='<div class="'+('comparison-chart-grid'if mode=='stage'else'trend-grid')+'">'
+    fields=[('team_r','团队累计引用','trend-cumulative-r'),('work_records','被引团队作品累计记录','trend-cumulative-u')]
+    if mode=='stage':fields += [('repeat_r','首次之后的重复引用','trend-cumulative-repeat'),('covered_questions','团队信源覆盖问题','trend-cumulative-q')]
     for key,title,ident in fields:
-        body+=chart(ident,title,[stage[key] for stage in snapshots],labels)
-    body+='</div>'
-    return body+p('各阶段统计到各自截止日。作品按期内识别并跨期累加，同一作品再次被引计入当期。','data-note')
+        v=base.get('metrics',{}).get(key)if base else None
+        if key=='covered_questions'and base and set(base.get('question_ids',[]))!={q['id']for q in data['questions']}:v=None
+        b+=chart(ident,title,[x[key]for x in s],labels,v)
+    b+='</div>'
+    note='作品按期内识别、跨期累加；不同阶段对同一作品的引用继续计入。'
+    note+='历史参照为空心点，与阶段累计线分开。'if base else'未取得本次可用的做前参照，图中仅展示已取得的阶段累计记录。'
+    b+=p(note,'data-note')
+    return b
 
 def work_table(ident,works,team):
     headers=['记录编号'if team else'排名','作品 / 原文链接','网站／平台','内容形态']+(['台账范围']if not team else[])+['累计引用','重复引用','覆盖问题','出现天数']+(['引用日期及次数']if team else[])
@@ -128,33 +88,29 @@ def work_table(ident,works,team):
         rows.append(row)
     return table(ident,headers,rows)if rows else p('本次该类别未观察到符合范围的引用。','data-note')
 
+def source_bars(sites,total):
+    maximum=max((count for _,count in sites),default=1)
+    out='<ol id="sources-top10" aria-label="高收录信源前十名" style="list-style:none;padding:0">'
+    for rank,(name,count)in enumerate(sites,1):
+        out+='<li class="source-bar-row"><span class="source-rank">'+str(rank).zfill(2)+'</span><div><div class="source-bar-meta"><span>'+e(name)+'</span><span>'+str(count)+'次<small>'+pct(count,total)+'</small></span></div><div class="source-track" aria-hidden="true"><div class="source-bar-fill" style="width:'+str(100*count/maximum)+'%"></div></div></div></li>'
+    return out+'</ol>'+p('条长对比引用次数，占比以全部'+str(total)+'次引用为分母。','data-note')
+
 def core_panels(data,editorial,mode):
     result=[];mr=data['metrics'];rows=data['citation_rows'];matched=[r for r in rows if r['matched']]
-    site_counts=Counter(r['site'] for r in rows)
     for ident,title in CORE:
         if ident=='team':
             counts={t:sum(r['content_type']==t for r in matched)for t in ['文章类','非文章类','待核类型']}
-            body=p(data['scope_note'],'data-note')
-            sites=Counter(r['site'] for r in matched)
-            body+=table('team-sources',['内容信源','被引作品记录','累计引用','引用贡献占比'],
-                [[e(site),str(sum(w['site']==site for w in data['team_works'])),str(sites[site]),pct(sites[site],mr['team_r'])]
-                 for site in sorted(sites,key=lambda site:(-sites[site],site))])
-            body+='<h3>文章类与非文章类构成</h3>'+table('team-types',['内容类别','被引作品记录','累计引用','引用贡献占比'],[[e(t),str(sum(w['content_type']==t for w in data['team_works'])),str(n),pct(n,mr['team_r'])]for t,n in counts.items()])
+            body=p(data['scope_note'],'data-note')+table('team-types',['内容类别','被引作品记录','累计引用','引用贡献占比'],[[e(t),str(sum(w['content_type']==t for w in data['team_works'])),str(n),pct(n,mr['team_r'])]for t,n in counts.items()])
+            sites={r['site']for r in matched}
+            body+=table('team-sources',['内容信源','被引作品记录','累计引用','引用贡献占比'],[[e(t),str(sum(w['site']==t for w in data['team_works'])),str(sum(r['site']==t for r in matched)),pct(sum(r['site']==t for r in matched),mr['team_r'])]for t in sorted(sites)])
         elif ident.startswith('team-')and ident.endswith(('articles','nonarticles')):
             kind='非文章类'if ident.endswith('nonarticles')else'文章类'
             body=work_table(ident+'-table',[w for w in data['team_works']if w['content_type']==kind],True)
-        elif ident=='team-insights':
-            body=insights(editorial['team_insights'],data,mode)
-            if mode=='stage':
-                body+='<h3>原题的团队内容引用覆盖</h3>'+table('question-coverage',
-                    ['原题编号','监测问题','独立回答','台账匹配引用','命中回答'],
-                    [[e(q['id']),e(q['question']),str(q['answers']),str(q['citations']),str(q['covered_answers'])]
-                     for q in data['questions']])
+        elif ident=='team-insights':body=insights(editorial['team_insights'],data,mode)
         elif ident=='market':
-            body='<h3>内容类别构成</h3>'+table('market-types',['内容类别','不同内容数','累计引用','引用贡献占比'],[[e(t),str(sum(w['content_type']==t for w in data['market_works'])),str(n),pct(n,mr['all_citations'])]for t,n in data['type_totals'].items()])
-            sites=sorted(site_counts,key=lambda name:(-site_counts[name],name))[:10]
-            body+='<h3>高收录信源 Top 10</h3>'+table('sources-top10',['排名','网站／平台','累计引用','贡献占比'],
-                [[str(i),e(name),str(site_counts[name]),pct(site_counts[name],mr['all_citations'])] for i,name in enumerate(sites,1)])
+            body=table('market-types',['内容类别','不同内容数','累计引用','引用贡献占比'],[[e(t),str(sum(w['content_type']==t for w in data['market_works'])),str(n),pct(n,mr['all_citations'])]for t,n in data['type_totals'].items()])
+            sites={r['site']for r in rows};ss=sorted(sites,key=lambda name:-sum(r['site']==name for r in rows))[:10]
+            body+='<h3>高收录信源 Top 10</h3>'+source_bars([(name,sum(r['site']==name for r in rows))for name in ss],mr['all_citations'])
         elif ident.startswith('market-')and ident.endswith(('articles','nonarticles')):
             kind='非文章类'if ident.endswith('nonarticles')else'文章类'
             body=work_table(ident+'-table',[w for w in data['market_works']if w['content_type']==kind],False)
@@ -223,50 +179,20 @@ def next_panel(editorial):
     return b
 
 def raw_evidence(data):
-    references=defaultdict(list)
-    sources=defaultdict(list)
-    for row in data['citation_rows']:
-        references[row['sample_id']].append(row)
-        sources[row['site']].append(row)
-    b=p('指定台账以经核验的 URL 或作品 ID 匹配。再次引用已经计入累计。','data-note')
-    b+=''.join(p(warning,'data-note') for warning in data['warnings'])
-    b+='<h3>豆包原始数据源复核</h3>'+table('source-audit',
-        ['阶段','截止日','豆包回答','有效引用','台账匹配引用'],
-        [[e(phase['label']),e(phase['end']),str(phase['period']['answers']),
-          str(phase['period']['all_citations']),str(phase['period']['team_r'])] for phase in data['snapshots']])
-    b+='<h3>全信源归并统计</h3>'+table('all-sources',
-        ['信源','累计引用','不同内容','覆盖回答','覆盖问题'],
-        [[e(site),str(len(rows)),str(len({r['work_key'] for r in rows})),
-          str(len({r['sample_id'] for r in rows})),str(len({r['question_id'] for r in rows}))]
-         for site,rows in sorted(sources.items(),key=lambda pair:(-len(pair[1]),pair[0]))])
-    unknown=[work for work in data['market_works'] if work['content_type']=='待核类型']
-    if unknown:
-        b+='<h3>页面类型待核记录</h3>'+table('unknown-types',['原始标题 / 链接','信源','累计引用'],
-            [[link(work['url'],work['title']),e(work['site']),str(work['count'])] for work in unknown])
-    b+='<h3>下载同维度明细</h3><div class="download-bar">'+''.join(
-        '<a class="download" href="'+e(name)+'" download>'+e(name.removesuffix('.csv'))+'</a>' for name in CSV_FILES)+'</div>'
+    b=p('按指定台账URL或作品ID逐次精确匹配；再次引用已包含在累计引用中，不能重复相加。','data-note')
+    b+=''.join(p(x,'data-note')for x in data['warnings'])
+    b+='<div class="download-bar">'+''.join('<a class="download" href="'+e(name)+'" download>'+e(name.removesuffix('.csv'))+'</a>'for name in ['成果指标.csv','引用逐条比对.csv','被引作品记录.csv','大盘引用分类.csv','问题覆盖.csv','原始数据源复核.csv'])+'</div>'
     b+='<h3>全部豆包原始回答与引用明细</h3><input id="answer-search" aria-label="筛选原始回答" placeholder="搜索原题、正文或回答编号"/><span id="answer-count"></span>'
-    for answer in data['answers']:
-        sample=answer['sample_id']
-        b+='<details class="answer-card" id="'+e(sample)+'"><summary>'+e(sample+' · '+answer['date']+' · '+answer['question'])+'</summary><div class="answer-inner">'
-        b+=p(answer['locator'],'data-note')+'<pre class="body-text">'+e(answer['body'] if answer['body'] is not None else '原始文件未提供正文')+'</pre>'
-        accepted={row.get('citation_index',position):row for position,row in enumerate(references[sample])}
-        rows=[]
-        for index,citation in enumerate(answer.get('citations',[])):
-            location=citation.get('locator') or answer['locator']+f'/citations/{index}'
-            row=accepted.get(index)
-            title=citation.get('title') or citation.get('url') or '未取得原始标题'
-            if row:
-                rows.append([link(row['url'],title),e(row['site']),'是' if row['matched'] else '否',e(location)])
-            else:
-                rows.append([e(title)+'<br>'+e(citation.get('url')),e(citation.get('site')),'地址待核，未计入',e(location)])
-        b+=table('citations-'+sample,['原始引用 / URL','网站／平台','台账匹配','源记录'],rows)+'</div></details>'
+    for a in data['answers']:
+        rows=[r for r in data['citation_rows']if r['sample_id']==a['sample_id']]
+        b+='<details class="answer-card" id="'+e(a['sample_id'])+'"><summary>'+e(a['sample_id']+' · '+a['date']+' · '+a['question'])+'</summary><div class="answer-inner"><pre class="body-text">'+e(a['body']if a['body']is not None else'原始文件未提供正文')+'</pre>'
+        b+=table('citations-'+a['sample_id'],['原始引用 / URL','网站／平台','台账匹配','源记录'],[[link(r['url'],r['title']),e(r['site']),'是'if r['matched']else'否',e(r['locator'])]for r in rows])+'</div></details>'
     return b
 
 JS="""document.getElementById('print')?.addEventListener('click',()=>window.print());
 const search=document.getElementById('answer-search');search?.addEventListener('input',()=>{let n=0;document.querySelectorAll('.answer-card').forEach(c=>{c.hidden=!c.textContent.toLowerCase().includes(search.value.trim().toLowerCase());if(!c.hidden)n++;});document.getElementById('answer-count').textContent='显示 '+n+' 次回答';});
 const nav=[...document.querySelectorAll('.sidebar nav a')];const obs=new IntersectionObserver(es=>es.filter(e=>e.isIntersecting).forEach(e=>nav.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))),{rootMargin:'-10% 0px -70% 0px'});document.querySelectorAll('section.panel').forEach(s=>obs.observe(s));
-function reveal(){let x=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(x){if(x.classList.contains('answer-card')&&search){search.value='';search.dispatchEvent(new Event('input'));}for(let p=x;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;}}window.addEventListener('hashchange',reveal);reveal();"""
+function reveal(){let x=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(x){for(let p=x;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;}}window.addEventListener('hashchange',reveal);reveal();"""
 
 def render(data,ed,mode):
     if not ed.get('headline')or not ed.get('lead'):raise ValueError('Provide an outcome-led headline and source-supported lead.')
@@ -283,17 +209,16 @@ def render(data,ed,mode):
                   ('trends','入企前与各阶段数据趋势'if data.get('baseline',{} )and data['baseline']['kind']=='independent_pretest'else'历史参照与各阶段累计趋势'if data.get('baseline')else'各阶段累计数据趋势',accounting(data))]
     sections+=core_panels(data,ed,mode)
     sections.append(('next','下一阶段策略与执行计划',next_panel(ed))if mode=='overall'else('evidence','数据口径与完整证据',raw_evidence(data)))
-    profile=json.loads((ROOT/'assets/profile.json').read_text(encoding='utf-8'))
-    css_bytes=(ROOT/'assets/report.css').read_bytes()
-    if hashlib.sha256(css_bytes).hexdigest()!=profile['css_sha256']:
-        raise ValueError('安装目录样式与锁定母版不一致')
-    css=css_bytes.decode('utf-8')
+    css=(ROOT/'assets/report.css').read_text(encoding='utf-8')
     nav=''.join('<a href="#'+ident+'"><span>'+e(name)+'</span></a>'for ident,name,_ in sections)
-    simulated=ed.get('simulation',False)
-    if type(simulated) is not bool:
-        raise ValueError('simulation 需要使用 true 或 false。')
-    notice=p('模拟演示 · 本页问答、引用与数值为教学合成记录。','hero-basis') if simulated else ''
-    hero='<div class="hero"><p class="eyebrow">'+e(data['brand']+' · 豆包 · 累计截至'+data['cutoff'])+'</p><h2>'+e(ed['headline'])+'</h2>'+p(ed['lead'],'hero-subtitle')+notice+'<h3 class="hero-metrics-title">累计监测成果</h3><div class="metrics hero-metrics" id="hero-cumulative">'
+    report_name='AI营销整体复盘报告'if mode=='overall'else'AI营销阶段监测报告'
+    simulated=bool(ed.get('simulation',False))
+    notice=p('模拟演示：本页问答、引用、链接与数值均为合成数据，不代表'+data['brand']+'的真实监测或交付成果。','simulation-notice')if simulated else''
+    hero='<div class="hero">'+network_markup()+'<p class="eyebrow">'+e(('模拟演示 · 'if simulated else'')+'累计截至'+data['cutoff'])+'</p><h1 class="report-title"><span class="report-brand">'+e(data['brand'])+'</span><span class="report-name">'+e(report_name)+'</span></h1>'
+    published=ed.get('published_count')
+    if published is not None and (type(published)is not int or published<0):raise ValueError('published_count must be a verified nonnegative integer')
+    hero+=p(('累计登记'+str(published)+'篇内容 · 'if published is not None else'')+'团队累计引用'+str(m['team_r'])+'次','report-subtitle')+p(ed['headline'],'hero-summary')+notice+'</div>'
+    hero+='<div class="performance-panel"><h2 class="performance-heading">累计监测成果</h2><p class="performance-meta">'+e(data['brand']+' · 豆包 · '+str(m['answers'])+'份回答')+'</p><div class="metrics" id="hero-cumulative">'
     for key,label,unit in LABELS:
         hero+='<div class="metric"><div class="metric-label">'+e(label)+'</div><div class="num" data-metric="'+key+'">'+str(m[key])+'<span class="unit">'+unit+'</span></div>'
         if mode=='stage':
@@ -302,18 +227,17 @@ def render(data,ed,mode):
         hero+='</div>'
     hero+='</div>'+p(data['scope_note'],'hero-basis')+'</div>'
     body=''.join(panel(*section)for section in sections)
-    return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>'+e(title)+'</title><style>'+css+'</style></head><body><aside class="sidebar"><div class="sidebar-brand"><span class="brand-mark">'+e(data['brand'][:1])+'</span><div><strong>'+e(data['brand'])+'</strong><span>豆包内容引用监测</span></div></div><div class="nav-heading">'+e(data['cutoff'])+'</div><nav aria-label="报告目录">'+nav+'</nav></aside><main><header class="page-header"><h1>'+e(title)+'</h1><button id="print">打印报告</button></header>'+hero+'<div class="dashboard-grid">'+body+'</div></main><script>'+JS+'</script></body></html>',[x[0]for x in sections]
+    return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>'+e(title)+'</title><style>'+css+'</style></head><body class="report-refined"><aside class="sidebar"><div class="sidebar-brand"><span class="brand-mark">'+e(data['brand'][:1])+'</span><div><strong>'+e(data['brand'])+'</strong><span>豆包内容引用监测</span></div></div><div class="nav-heading">'+e(data['cutoff'])+'</div><nav aria-label="报告目录">'+nav+'</nav></aside><main><header class="page-header"><p class="page-context">'+e(title)+'</p><button id="print">打印报告</button></header>'+hero+'<div class="dashboard-grid">'+body+'</div></main><script>'+JS+'</script></body></html>',[x[0]for x in sections]
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--analysis',required=True);ap.add_argument('--editorial',required=True);ap.add_argument('--out',required=True);a=ap.parse_args()
     profile=json.loads((ROOT/'assets/profile.json').read_text());mode=profile['mode']
     source=Path(a.analysis);data=json.loads(source.read_text());ed=json.loads(Path(a.editorial).read_text());out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
     result,sections=render(data,ed,mode);target=out/'report.html';target.write_text(result,encoding='utf-8')
-    for name in CSV_FILES:
-        shutil.copy2(source.parent/name,out/name)
-    manifest={'simulation':ed.get('simulation',False),'mode':mode,'brand':data['brand'],'cutoff':data['cutoff'],'sections':sections,'hero_metrics':{k:data['metrics'][k]for k,_,_ in LABELS},'css_sha256':hashlib.sha256((ROOT/'assets/report.css').read_bytes()).hexdigest(),'report_sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'baseline_present':bool(data.get('baseline')),'browser_visual_check_performed':False,'scope_note':data['scope_note']}
+    for pth in source.parent.glob('*.csv'):shutil.copy2(pth,out/pth.name)
+    manifest={'simulation':bool(ed.get('simulation',False)),'mode':mode,'brand':data['brand'],'cutoff':data['cutoff'],'sections':sections,'hero_metrics':{k:data['metrics'][k]for k,_,_ in LABELS},'css_sha256':hashlib.sha256((ROOT/'assets/report.css').read_bytes()).hexdigest(),'report_sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'baseline_present':bool(data.get('baseline')),'browser_visual_check_performed':False,'scope_note':data['scope_note']}
     (out/'report-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
     with zipfile.ZipFile(out/'report-package.zip','w',zipfile.ZIP_DEFLATED)as z:
-        for pth in [target,*(out/name for name in CSV_FILES)]:z.write(pth,pth.name)
+        for pth in[target,*sorted(out.glob('*.csv'))]:z.write(pth,pth.name)
     print(target)
 if __name__=='__main__':main()

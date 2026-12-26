@@ -33,7 +33,7 @@
 | **AI营销平台监测专家** | [03Brand Checker](skills/ai-marketing-platform-monitor-expert/) | 品牌、监测题单和目标平台 | 四平台完整原答、逐次引用、任务与结算回执 | 初始化免费 · 实采按积分 |
 | **AI营销声誉评估专家** | [04Brand Assessment](skills/ai-marketing-reputation-evaluation-expert/) | 首次监测的原题、完整回答和逐次引用 | 蓝光版品牌声誉初监报告（HTML）、负面舆情主题排行、六项优先工作 | 本地免费 |
 | **AI营销内容策划专家** | [05Brand Create](skills/official-geo-article/) | 优先回答的客户问题和经核实的品牌证据 | 同题五种选型、七段式官方号审阅稿、信源与 FAQ | 本地免费 |
-| **AI营销阶段监测专家** | [06Brand Tracker](skills/ai-marketing-stage-monitor-expert/) | 分阶段的豆包原答、原题和实际发布台账 | 阶段累计监测报告（HTML）、引用与作品 CSV 底稿 | 本地免费 |
+| **AI营销阶段监测专家** | [06Brand Tracker](skills/ai-marketing-stage-monitor-expert/) | 本期豆包采集原表、固定题库、最新发布台账 | 绿金 AI 营销周报（HTML）、核对 CSV 和 ZIP；可按需跨期累计 | 本地免费 |
 | **AI营销官网架构专家** | [07Brand Website](skills/ai-marketing-website-architecture-expert/) | 经审核的品牌、服务、证据和联系资料 | 响应式官网 HTML、`llms.txt`、`schema.jsonld` | 本地免费 |
 | **AI营销小程序架构专家** | [08Brand Miniapp](skills/ai-marketing-miniapp-architecture-expert/) | 品牌与业务资料、视觉参考、关键操作和交付要求 | 白底鲜明、基于真实品牌素材的小程序 Demo、源码与素材；按需交付微信原生工程 | 本地免费 |
 
@@ -115,11 +115,11 @@
 
 ### 06 · AI营销阶段监测专家
 
-内容上线后，用同题的豆包原答与实际发布台账逐条匹配，精准核对哪篇作品在哪道题、哪个阶段被引用，同时定位仍缺资料的问题。团队引用份额按命中台账的引用次数除以全部引用次数计算；有同口径前测时可继续对比前后变化。
+用当期豆包原答逐条匹配最新发布台账，核对内容引用率、品牌可见度和前三推荐率。报告可回查每条作品链接和 APP／WEB 原答，也能看出哪些问题有竞品排在前面。要求跨期累计时，可追踪作品在哪些阶段反复被引用。
 
 ![准备豆包原答与发布台账，逐次匹配引用，查看阶段表现，交付阶段报告与 CSV](skills/ai-marketing-stage-monitor-expert/assets/guide-workflow.png)
 
-[安装与用法](skills/ai-marketing-stage-monitor-expert/) · [查看阶段报告和 CSV 底稿示例（合成数据）](examples/stage-monitor-example/)
+[下载 WorkBuddy v1.2.1](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/ai-marketing-stage-monitor-expert-v1.2.1.zip) · [安装或升级提示词](skills/ai-marketing-stage-monitor-expert/README.md#workbuddy-install) · [生成周报提示词](skills/ai-marketing-stage-monitor-expert/README.md#workbuddy-weekly) · [查看两期累计示例（合成数据）](examples/stage-monitor-example/)
 
 ### 07 · AI营销官网架构专家
 
