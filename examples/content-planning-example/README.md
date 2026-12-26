@@ -1,4 +1,6 @@
-[← 返回八大专家总览](../../README.md) · [前往 05Brand Create 下载与用法 →](../../skills/official-geo-article/)
+> 历史示例用于复盘旧版官方号稿件。当前第 05 项请进入[豆包文章类内容生产](../../skills/official-geo-article/)。
+
+[← 返回八大专家总览](../../README.md) · [前往豆包文章类内容生产下载与用法 →](../../skills/official-geo-article/)
 
 # Skill 示例 · AI营销内容策划专家
 
@@ -47,5 +49,5 @@
 正式稿核对前先按[技能验收表](../../skills/official-geo-article/SKILL.md)逐项核对主张和模拟原件。示例[项目词表](project.json)可直接复现脚本结果。在仓库根目录运行：
 
 ```bash
-python3 skills/official-geo-article/scripts/check_official_geo.py examples/content-planning-example/article.md --profile examples/content-planning-example/project.json
+python3 skills/official-geo-article/references/brand-v103/scripts/check_official_geo.py examples/content-planning-example/article.md --profile examples/content-planning-example/project.json
 ```

@@ -16,7 +16,7 @@
 
 ## 30 秒找到你的起点
 
-- **企业负责人 / 品牌市场总监（先看做成什么样）**：直接浏览真实交付样件 👉 [01 价值场景卡](examples/skill-example/) · [02 星辰汇真实意图报告](examples/starlink-intent-discovery/) · [04 星辰汇真实初监报告](examples/reputation-evaluation-example/) · [05 官方号选型与成稿](examples/content-planning-example/) · [06 阶段累计引用报告](examples/stage-monitor-example/) · [07 响应式官网样站](examples/website-architecture-example/) · [08 小程序交互示例](examples/miniapp-architecture-example/)
+- **企业负责人 / 品牌市场总监（先看做成什么样）**：直接浏览真实交付样件 👉 [01 价值场景卡](examples/skill-example/) · [02 星辰汇真实意图报告](examples/starlink-intent-discovery/) · [04 星辰汇真实初监报告](examples/reputation-evaluation-example/) · [05 豆包文章类内容生产](skills/official-geo-article/) · [06 阶段累计引用报告](examples/stage-monitor-example/) · [07 响应式官网样站](examples/website-architecture-example/) · [08 小程序交互示例](examples/miniapp-architecture-example/)
 - **品牌内容 / 增长运营（零基础马上动手）**：首次使用先看 [WorkBuddy 安装与升级](guides/workbuddy-installation.md)（[下载 WorkBuddy 客户端](https://www.workbuddy.cn/)），再跟着 [三题同题练习（澄栖协作）](examples/first-project/) 跑通从定题、初监、写稿到复测的完整闭环。
 - **GEO 服务团队 / 技术集成（数据契约与多端运行）**：完整包含离线校验脚本与结构化交付模板，支持 WorkBuddy 导入及 Codex 等标准 `SKILL.md` 目录加载 👉 [完整工作流程与工作台验收契约](guides/workflow.md)
 
@@ -32,7 +32,7 @@
 | **AI营销意图洞察专家** | [02Brand Discover](skills/geo-intent-discovery/) | 购买场景、业务范围和已有客户问法 | 意图地图报告（HTML）、AI 监测题单（TXT） | 本地免费 |
 | **AI营销平台监测专家** | [03Brand Checker](skills/ai-marketing-platform-monitor-expert/) | 品牌、监测题单和目标平台 | 四平台完整原答、逐次引用、任务与结算回执 | 初始化免费 · 实采按积分 |
 | **AI营销声誉评估专家** | [04Brand Assessment](skills/ai-marketing-reputation-evaluation-expert/) | 首次监测的原题、完整回答和逐次引用 | 蓝光版品牌声誉初监报告（HTML）、负面舆情主题排行、六项优先工作 | 本地免费 |
-| **AI营销内容策划专家** | [05Brand Create](skills/official-geo-article/) | 优先回答的客户问题和经核实的品牌证据 | 同题五种选型、七段式官方号审阅稿、信源与 FAQ | 本地免费 |
+| **豆包文章类内容生产** | [05 · 双视角文章](skills/official-geo-article/) | 读者问题、目标校区及可用资料 | 官方或第三方视角，六类文章、FAQ 与编辑核验记录 | 本地免费 |
 | **AI营销阶段监测专家** | [06Brand Tracker](skills/ai-marketing-stage-monitor-expert/) | 本期豆包采集原表、固定题库、最新发布台账 | 绿金 AI 营销周报（HTML）、核对 CSV 和 ZIP；可按需跨期累计 | 本地免费 |
 | **AI营销官网架构专家** | [07Brand Website](skills/ai-marketing-website-architecture-expert/) | 经审核的品牌、服务、证据和联系资料 | 响应式官网 HTML、`llms.txt`、`schema.jsonld` | 本地免费 |
 | **AI营销小程序架构专家** | [08Brand Miniapp](skills/ai-marketing-miniapp-architecture-expert/) | 品牌与业务资料、视觉参考、关键操作和交付要求 | 白底鲜明、基于真实品牌素材的小程序 Demo、源码与素材；按需交付微信原生工程 | 本地免费 |
@@ -45,7 +45,7 @@
 
 1. **01 → 02，确定要测什么。** 先梳理客户在哪些购买决定中会比较方案（`01`），再把真实公开问法与品牌核验问题整理成可直接导入的监测题单（`02`）。
 2. **03 → 04，做首次实测和基线诊断。** 保存各平台的完整原答和逐次引用（`03`），复算品牌自然可见度、是否进入前三推荐，以及点名查品牌时缺哪些关键证据（`04`）。
-3. **04 → 05、07（及按需 08），针对缺口补齐内容、官网与操作承接。** 用 `05` 围绕优先问题写出有据可查的官方号科普/选型稿，用 `07` 搭建客户易读、AI 易抓取的响应式官网与 `llms.txt`（需手机端预约、选型或下单承接时，可并行用 `08` 制作小程序 Demo）。内容与官网审阅发布后，将正式 URL、发布时间和发布主体记入台账。
+3. **04 → 05、07（及按需 08），针对缺口补齐内容、官网与操作承接。** 用 `05` 围绕优先问题制作官方或自媒体视角的文章，用 `07` 搭建客户易读、AI 易抓取的响应式官网与 `llms.txt`（需手机端预约、选型或下单承接时，可并行用 `08` 制作小程序 Demo）。内容与官网审阅发布后，将正式 URL、发布时间和发布主体记入台账。
 4. **03 同题复测 → 06，核对发布后的真实引用。** 冻结核心题单做复测，将分期豆包原答（引用链接完整可溯源）与发布台账逐条匹配（`06`），看清哪篇作品在持续被引用、哪些问题仍缺材料，再交回 `05` 和 `07` 进入下一轮迭代。新问题可以另建题组。
 
 **按手头资料灵活切入**：已有题单，可从 **03** 开始 · 已有首次监测原答，可直接用 **04** · 已有分期豆包原答和发布台账，可直接用 **06** · 带着经核实的品牌、服务和联系资料可单独用 **07** 制作官网 · 需要预约、选型、商品选择等手机操作体验时，可单独用 **08** 制作小程序 Demo（它与官网可并行，不把小程序演示当作可公开检索的官网资料）。
@@ -105,13 +105,11 @@
 
 [安装与用法](skills/ai-marketing-reputation-evaluation-expert/) · [新版电脑与手机截图](skills/ai-marketing-reputation-evaluation-expert/README.md#新版示例) · [查看星辰汇真实初监报告和截图解读](examples/reputation-evaluation-example/)
 
-### 05 · AI营销内容策划专家
+### 05 · 豆包文章类内容生产
 
-确定一个值得优先回答的客户问题后，先用现有证据横向比较五种文章写法（避坑、价格透明、维度对比、品牌实力、机制实测）；选定角度并通过 13 项反软文校验后，产出供品牌审阅的官方号 GEO 稿件。
+这次提供新东方烹饪教育双视角版。先选官方号或第三方自媒体，再选报读避坑、费用、路径比较、办学服务、实训观察或品牌介绍。成稿附来源和编辑核验记录。
 
-![提供品牌资料，同题选定写法，核实证据写七段，审校后交付稿件](skills/official-geo-article/assets/guide-workflow.png)
-
-[安装与用法](skills/official-geo-article/) · [查看五种选型和完整示例稿](examples/content-planning-example/)
+[安装与用法](skills/official-geo-article/) · [下载 WorkBuddy ZIP](https://github.com/haoyun8665/ai-brand-marketing-growth/raw/refs/heads/main/dist/official-geo-article-v2.0.0.zip)
 
 ### 06 · AI营销阶段监测专家
 

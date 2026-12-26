@@ -42,12 +42,12 @@
   {
     "step": "05",
     "id": "official-geo-article",
-    "title": "05Brand Create",
-    "description": "AI营销内容策划专家：把客户问题和品牌证据写成供审核的官方号 GEO 稿件。",
-    "version": "1.0.3",
-    "archive": "official-geo-article-v1.0.3.zip",
-    "files": 15,
-    "sha256": "3f4f181d4dce87ac2386321d4b4c5caf6144a0b49b26665b8009074bf8f35944"
+    "title": "豆包文章类内容生产",
+    "description": "围绕豆包用户关注的择校问题，先选官方号或自媒体号，再从六种文章类型中选稿。当前内容适配新东方烹饪教育。",
+    "version": "2.0.0",
+    "archive": "official-geo-article-v2.0.0.zip",
+    "files": 20,
+    "sha256": "879a987b710f93514b0afd930188c0573be1a9077d524014c1fcb4d5a9e73662"
   },
   {
     "step": "06",
