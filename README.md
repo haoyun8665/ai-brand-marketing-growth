@@ -107,9 +107,9 @@
 
 ### 05 · AI营销内容策划专家
 
-进入 **05Brand Create** 后按任务选择子技能。第 1、2 款已上线，可在详情页复制各自的安装提示词。第 3 款待上传。
+进入 **05Brand Create** 后按任务选择子技能。三款均已上线，可在详情页按目标平台复制相应的安装提示词。
 
-[进入 05Brand Create · 查看三款子技能](guides/05-brand-create.md) · [复制文章类安装提示词](guides/05-brand-create.md#install-05-1) · [复制非文章类安装提示词](guides/05-brand-create.md#install-05-2)
+[进入 05Brand Create · 查看三款子技能](guides/05-brand-create.md) · [复制文章类安装提示词](guides/05-brand-create.md#install-05-1) · [复制非文章类安装提示词](guides/05-brand-create.md#install-05-2) · [复制三平台内容安装提示词](guides/05-brand-create.md#install-05-3)
 
 ### 06 · AI营销阶段监测专家
 

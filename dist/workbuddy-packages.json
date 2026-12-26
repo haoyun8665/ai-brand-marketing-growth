@@ -60,6 +60,16 @@
     "sha256": "5c0a8a9ad984e6b05f7636baa2d1b09a0b41f4b3c605721e483037c099dbfae6"
   },
   {
+    "step": "05-3",
+    "id": "geo-three-platform-content",
+    "title": "高收录内容类（Deepseek、元宝、千问）skill",
+    "description": "围绕品牌和用户问题，分别制作 DeepSeek 对应的知乎内容、元宝对应的公众号与垂类攻略，以及千问对应的资讯与选型稿，生成发布计划并按平台核验打包。",
+    "version": "1.0.0",
+    "archive": "geo-three-platform-content-v1.0.0.zip",
+    "files": 16,
+    "sha256": "06160c22eb83443cc3f1a92ab8434a797d7266ca0944100b90fee967ca4b8abf"
+  },
+  {
     "step": "06",
     "id": "ai-marketing-stage-monitor-expert",
     "title": "06Brand Tracker",

@@ -1,0 +1,4 @@
+interface:
+  display_name: "高收录内容类（Deepseek、元宝、千问）skill"
+  short_description: "按三平台用户问题制作知乎、公众号和资讯内容"
+  default_prompt: "使用 $geo-three-platform-content 为所选品牌制作三平台内容，并给出发布计划。"
