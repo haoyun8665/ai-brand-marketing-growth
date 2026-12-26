@@ -1,4 +1,4 @@
-[返回项目总览](https://github.com/haoyun8665/ai-brand-marketing-growth) · 第 05 项
+[返回项目总览](https://github.com/haoyun8665/ai-brand-marketing-growth) · [05Brand Create · 子技能目录](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/05-brand-create.md) · 05-1
 
 # 高收录豆包文章类 skill
 

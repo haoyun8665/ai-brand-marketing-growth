@@ -1,4 +1,4 @@
-[返回八大专家总览](../../README.md) · [05 内容策划](../official-geo-article/) · [07 官网架构](../ai-marketing-website-architecture-expert/)
+[返回八大专家总览](../../README.md) · [05 内容策划](../../guides/05-brand-create.md) · [07 官网架构](../ai-marketing-website-architecture-expert/)
 
 # AI营销阶段监测专家
 

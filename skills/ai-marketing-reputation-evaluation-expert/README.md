@@ -1,4 +1,4 @@
-[← 上一步：03 平台监测](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-platform-monitor-expert/) · [🏠 返回总览](https://github.com/haoyun8665/ai-brand-marketing-growth) · **当前：04 声誉评估** · [下一步：05 内容策划 →](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/official-geo-article/) · [或并行：07 官网架构 →](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-website-architecture-expert/)
+[← 上一步：03 平台监测](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-platform-monitor-expert/) · [🏠 返回总览](https://github.com/haoyun8665/ai-brand-marketing-growth) · **当前：04 声誉评估** · [下一步：05 内容策划 →](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/05-brand-create.md) · [或并行：07 官网架构 →](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-website-architecture-expert/)
 
 # AI营销声誉评估专家
 
@@ -109,4 +109,4 @@ Codex 用户可使用本仓库中该专家的完整源码目录。WorkBuddy 请�
 
 ---
 
-[← 上一步：03 平台监测](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-platform-monitor-expert/) · [🏠 返回八大专家总览](https://github.com/haoyun8665/ai-brand-marketing-growth) · [下一步：05 内容策划 →](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/official-geo-article/) · [或并行：07 官网架构 →](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-website-architecture-expert/)
+[← 上一步：03 平台监测](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-platform-monitor-expert/) · [🏠 返回八大专家总览](https://github.com/haoyun8665/ai-brand-marketing-growth) · [下一步：05 内容策划 →](https://github.com/haoyun8665/ai-brand-marketing-growth/blob/main/guides/05-brand-create.md) · [或并行：07 官网架构 →](https://github.com/haoyun8665/ai-brand-marketing-growth/tree/main/skills/ai-marketing-website-architecture-expert/)
